@@ -54,21 +54,15 @@ export default function Footer() {
             <Link
               to="/"
               aria-label="WIZMAVEN Technologies LLP Home"
-              className="inline-flex items-center gap-3"
+              className="inline-flex items-center"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-2xl font-extrabold text-cyan-300">
-                W
-              </span>
-
-              <span>
-                <span className="block text-xl font-extrabold tracking-[0.12em]">
-                  WIZMAVEN
-                </span>
-
-                <span className="mt-1 block text-[10px] uppercase tracking-[0.16em] text-slate-400">
-                  Technologies LLP
-                </span>
-              </span>
+              <img
+                src="/images/wizmaven-logo.png"
+                alt=""
+                width={1583}
+                height={344}
+                className="h-12 w-auto object-contain"
+              />
             </Link>
 
             <p className="mt-7 max-w-sm text-sm leading-8 text-slate-400">

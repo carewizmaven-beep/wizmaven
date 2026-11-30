@@ -74,20 +74,15 @@ export default function Navbar() {
         <Link
           to="/"
           aria-label="WIZMAVEN Technologies LLP Home"
-          className="group flex shrink-0 items-center gap-3"
+          className="flex shrink-0 items-center"
         >
-          <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-cyan-400/40 bg-cyan-400/10 text-2xl font-extrabold text-cyan-300 transition-all duration-300 group-hover:bg-cyan-400 group-hover:text-slate-950">
-            W
-          </span>
-
-          <span className="flex flex-col">
-            <span className="text-lg font-extrabold tracking-[0.12em] text-white">
-              WIZMAVEN
-            </span>
-            <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-slate-400">
-              Technologies LLP
-            </span>
-          </span>
+          <img
+            src="/images/wizmaven-logo.png"
+            alt=""
+            width={1583}
+            height={344}
+            className="h-10 w-auto object-contain sm:h-11"
+          />
         </Link>
 
         {/* DESKTOP NAVIGATION - RIGHT SIDE */}
