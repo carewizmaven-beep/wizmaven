@@ -1,0 +1,294 @@
+import PageHeroArtwork from "../../../components/PageHeroArtwork";
+
+import { motion } from "framer-motion";
+import {
+  ArrowUpRight,
+  BadgeCheck,
+  Blocks,
+  BrainCircuit,
+  CheckCircle2,
+  Compass,
+  Layers3,
+  ShieldCheck,
+  Target,
+  Workflow,
+  Zap,
+} from "lucide-react";
+
+import Container from "../../../components/Container";
+import SectionHeading from "../../../components/SectionHeading";
+import { company } from "../../../data/company";
+
+const reasons = [
+  {
+    icon: BrainCircuit,
+    number: "01",
+    title: "Accountability",
+    description:
+      "One accountable partner from design through support, with a clear escalation path.",
+  },
+  {
+    icon: Blocks,
+    number: "02",
+    title: "Technology Advice",
+    description:
+      "Vendor-neutral advice backed by multi-OEM alliances, not a single-brand sales pitch.",
+  },
+  {
+    icon: Target,
+    number: "03",
+    title: "Transition",
+    description:
+      "Phased handover with shadowing, handholding and sign-offs helps reduce downtime risk.",
+  },
+  {
+    icon: Workflow,
+    number: "04",
+    title: "Support",
+    description:
+      "24x7x365 helpdesk on demand, supported by SLAs and an escalation matrix.",
+  },
+  {
+    icon: ShieldCheck,
+    number: "05",
+    title: "Maintenance",
+    description:
+      "Pre-emptive maintenance and continuous monitoring instead of break-fix after a failure.",
+  },
+  {
+    icon: Zap,
+    number: "06",
+    title: "Cost & Value",
+    description:
+      "Right-sized, cost-effective solutions with clear scope and no surprise costs.",
+  },
+];
+
+export default function WhyChooseUs() {
+  return (
+    <main className="overflow-hidden bg-white">
+      {/* Hero Section */}
+      <section className="relative isolate overflow-hidden bg-[#111827] py-24 text-white md:py-32 page-hero">
+        <PageHeroArtwork variant="why-us" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
+
+        <Container>
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+            className="max-w-4xl"
+          >
+            
+
+            <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
+              Why Choose
+              <span className="block bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
+                WIZMAVEN?
+              </span>
+            </h1>
+
+            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
+              Choosing the right technology partner means finding the right
+              balance of expertise, practical thinking and business
+              understanding. Discover the approach that defines our work.
+            </p>
+
+            <a
+              href="/contact"
+              className="mt-9 inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 font-semibold text-slate-950 transition hover:bg-cyan-300"
+            >
+              Discuss Your Requirements
+              <ArrowUpRight size={19} />
+            </a>
+          </motion.div>
+        </Container>
+
+        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />
+        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-cyan-300/10" />
+      </section>
+
+      {/* Introduction */}
+      <section className="py-20 md:py-28">
+        <Container>
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
+            <div>
+              <SectionHeading
+                title="Technology Should Create Real Business Value."
+                description="At WIZMAVEN Technologies LLP, we believe technology should do more than solve immediate problems. It should create opportunities for improvement, efficiency and sustainable progress."
+              />
+
+              <p className="mt-6 text-base leading-8 text-slate-600">
+                We listen to your goals, plan a right-sized approach and build
+                with ownership, drawing on experience across IT and business
+                processes.
+              </p>
+
+              <div className="mt-8 flex items-start gap-3">
+                <CheckCircle2
+                  size={21}
+                  className="mt-1 shrink-0 text-cyan-600"
+                />
+                <p className="text-sm leading-7 text-slate-600">
+                  A practical, connected and forward-looking approach to
+                  technology.
+                </p>
+              </div>
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+              className="relative"
+            >
+              <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-cyan-100 to-blue-100 blur-xl opacity-70" />
+
+              <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-11">
+                <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-cyan-500/20 blur-3xl" />
+
+                <div className="relative z-10">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-400/10 text-cyan-300">
+                    <BrainCircuit size={29} />
+                  </div>
+
+                  
+
+                  <h2 className="text-3xl font-semibold leading-tight md:text-4xl">
+                    From Concept to Creation.
+                  </h2>
+
+                  <p className="mt-6 text-base leading-8 text-slate-300">
+                    We combine thoughtful engineering with an understanding
+                    of business needs to shape technology solutions that
+                    support progress.
+                  </p>
+
+                  <div className="mt-9 h-px bg-white/15" />
+
+                  <p className="mt-6 text-sm leading-7 text-slate-400">
+                    {company.brand.identity}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Reasons */}
+      <section className="bg-slate-50 py-20 md:py-28">
+        <Container>
+          <SectionHeading
+            title="What Makes Our Approach Different."
+            description="A combination of technology understanding, connected capabilities and a focus on meaningful business outcomes."
+            align="center"
+          />
+
+          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {reasons.map((reason, index) => {
+              const Icon = reason.icon;
+
+              return (
+                <motion.article
+                  key={reason.number}
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.07 }}
+                  whileHover={{ y: -7 }}
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:border-cyan-200 hover:shadow-xl md:p-8"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-cyan-700 transition-colors group-hover:bg-slate-950 group-hover:text-cyan-300">
+                      <Icon size={24} />
+                    </div>
+
+                    <span className="text-sm font-semibold tracking-widest text-slate-300">
+                      {reason.number}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-7 text-xl font-semibold text-slate-950">
+                    {reason.title}
+                  </h3>
+
+                  <p className="mt-4 text-sm leading-7 text-slate-600">
+                    {reason.description}
+                  </p>
+
+                  <div className="mt-7 h-1 w-10 rounded-full bg-cyan-500 transition-all duration-300 group-hover:w-20" />
+                </motion.article>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* Advantages */}
+      <section className="py-20 md:py-28">
+        <Container>
+          <SectionHeading
+            title="Our Commitment to You."
+            description="A clear and accountable service relationship throughout the engagement."
+            align="center"
+          />
+
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {company.commitments.map((item, index) => {
+              const Icon =
+                [Compass, Layers3, Workflow, BadgeCheck][index] ?? BadgeCheck;
+
+              return (
+                <motion.div
+                  key={item.title}
+                  initial={{ opacity: 0, y: 22 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                  className="rounded-2xl border border-slate-200 p-8 transition-all hover:-translate-y-2 hover:shadow-xl"
+                >
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-cyan-300">
+                    <Icon size={24} />
+                  </div>
+
+                  <h3 className="mt-6 text-xl font-semibold text-slate-950">
+                    {item.title}
+                  </h3>
+
+                  <p className="mt-4 text-sm leading-7 text-slate-600">
+                    {item.description}
+                  </p>
+                </motion.div>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* Discovery Discussion */}
+      <section className="bg-slate-50 py-20 md:py-24">
+        <Container>
+          <div className="mx-auto max-w-4xl text-center">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-cyan-300">
+              <BadgeCheck size={28} />
+            </div>
+
+            
+
+            <h2 className="text-3xl font-semibold leading-tight text-slate-950 md:text-5xl">
+              {company.commitment.heading}
+            </h2>
+
+            <p className="mt-6 text-base leading-8 text-slate-600 md:text-lg">
+              {company.commitment.description}
+            </p>
+          </div>
+        </Container>
+      </section>
+
+      
+    </main>
+  );
+}

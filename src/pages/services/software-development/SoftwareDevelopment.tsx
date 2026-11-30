@@ -1,0 +1,372 @@
+import PageHeroArtwork from "../../../components/PageHeroArtwork";
+import RequestQuoteButton from "../../../components/RequestQuoteButton";
+
+import { motion } from "framer-motion";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CheckCircle2,
+  Code2,
+  Database,
+  Layers3,
+  MonitorCog,
+  ShieldCheck,
+  Workflow,
+} from "lucide-react";
+import { Link } from "react-router-dom";
+
+import Container from "../../../components/Container";
+import SectionHeading from "../../../components/SectionHeading";
+import { services } from "../../../data/services";
+
+const softwareService = services.find(
+  (service) => service.route === "/services/software-development"
+);
+
+const developmentAreas = [
+  {
+    icon: Code2,
+    title: "Custom Software Development",
+    description:
+      "Purpose-built software solutions designed around your business workflows, requirements, and objectives.",
+  },
+  {
+    icon: Layers3,
+    title: "Enterprise Applications",
+    description:
+      "Scalable applications that help connect teams, streamline operations, and support complex business processes.",
+  },
+  {
+    icon: Database,
+    title: "Database Solutions",
+    description:
+      "Structured data solutions designed to support reliable storage, efficient access, and informed decisions.",
+  },
+  {
+    icon: Workflow,
+    title: "System Integration",
+    description:
+      "Connect applications and business systems to create smoother workflows and a more unified technology environment.",
+  },
+];
+
+const developmentBenefits = [
+  "Solutions tailored to your business requirements",
+  "Scalable architecture for evolving needs",
+  "Improved workflow and operational efficiency",
+  "Better integration between business systems",
+  "Focus on reliability, security, and maintainability",
+  "Technology designed to support long-term growth",
+];
+
+const developmentProcess = [
+  {
+    number: "01",
+    title: "Discover",
+    description:
+      "We understand your business goals, user needs, workflows, and software requirements.",
+  },
+  {
+    number: "02",
+    title: "Design",
+    description:
+      "We plan the solution architecture, user experience, features, and development roadmap.",
+  },
+  {
+    number: "03",
+    title: "Develop",
+    description:
+      "We build the solution with a focus on functionality, quality, performance, and security.",
+  },
+  {
+    number: "04",
+    title: "Deliver",
+    description:
+      "We test the application, prepare deployment, and support the next stages of improvement.",
+  },
+];
+
+export default function SoftwareDevelopment() {
+  if (!softwareService) {
+    return (
+      <Container className="py-24">
+        <div className="text-center">
+          <h1 className="text-3xl font-bold text-slate-900">
+            Service information unavailable
+          </h1>
+          <p className="mt-4 text-slate-600">
+            Please check the software development service entry in services.ts.
+          </p>
+          <Link
+            to="/services"
+            className="mt-6 inline-flex items-center gap-2 font-semibold text-blue-600"
+          >
+            Back to Services <ArrowRight size={18} />
+          </Link>
+        </div>
+      </Container>
+    );
+  }
+
+  return (
+    <main className="overflow-hidden">
+      {/* Hero Section */}
+      <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
+        <PageHeroArtwork variant="software-development" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.28),transparent_55%)]" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
+        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+
+        <Container>
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+            className="max-w-4xl"
+          >
+            <Link
+              to="/services"
+              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
+            >
+              <ArrowRight className="rotate-180" size={16} />
+              Back to Services
+            </Link>
+
+            
+
+            <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
+              {softwareService.title}
+            </h1>
+
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
+              {softwareService.tagline}
+            </p>
+
+            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
+              {softwareService.description}
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-3 rounded-full bg-blue-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500"
+              >
+                Discuss Your Project
+                <ArrowUpRight size={19} />
+              </Link>
+
+              <RequestQuoteButton
+                className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
+              >
+                Request a Quote
+                <ArrowRight size={18} />
+              </RequestQuoteButton>
+            </div>
+          </motion.div>
+        </Container>
+      </section>
+
+      {/* Overview Section */}
+      <section className="bg-white py-20 md:py-28">
+        <Container>
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <motion.div
+              initial={{ opacity: 0, x: -25 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <SectionHeading
+                title="Software Built Around the Way Your Business Works."
+                description={softwareService.overview}
+              />
+
+              <p className="mt-6 leading-8 text-slate-600">
+                We focus on understanding the problem before building the
+                solution. From planning and design to development and
+                deployment, our approach keeps your business requirements
+                at the center of every decision.
+              </p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 25 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="relative"
+            >
+              <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-xl shadow-slate-200/50 md:p-10">
+                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-600/20">
+                  <MonitorCog size={32} />
+                </div>
+
+                
+
+                <h3 className="text-2xl font-bold leading-snug text-slate-900 md:text-3xl">
+                  Turn complex requirements into practical software.
+                </h3>
+
+                <p className="mt-5 leading-7 text-slate-600">
+                  Every business has different challenges. We help translate
+                  those challenges into software experiences that are useful,
+                  reliable, and ready to evolve.
+                </p>
+
+                <div className="mt-8 flex items-center gap-3 border-t border-slate-200 pt-6">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 text-blue-700">
+                    <Code2 size={20} />
+                  </div>
+                  <span className="font-semibold text-slate-800">
+                    Software aligned with business goals
+                  </span>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Development Areas */}
+      <section className="bg-slate-50 py-20 md:py-28">
+        <Container>
+          <SectionHeading
+            title="Software Solutions for Real Business Needs."
+            description="From custom applications to connected enterprise systems, we focus on building technology that solves practical problems and supports business operations."
+            align="center"
+          />
+
+          <div className="mt-14 grid gap-6 sm:grid-cols-2">
+            {developmentAreas.map((area, index) => {
+              const Icon = area.icon;
+
+              return (
+                <motion.div
+                  key={area.title}
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.08 }}
+                  className="group rounded-2xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-900/5"
+                >
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
+                    <Icon size={27} />
+                  </div>
+
+                  <h3 className="mt-6 text-xl font-bold text-slate-900">
+                    {area.title}
+                  </h3>
+
+                  <p className="mt-3 leading-7 text-slate-600">
+                    {area.description}
+                  </p>
+
+                  <div className="mt-6 flex items-center gap-2 text-sm font-semibold text-blue-600">
+                    Explore possibilities
+                    <ArrowRight
+                      size={16}
+                      className="transition group-hover:translate-x-1"
+                    />
+                  </div>
+                </motion.div>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="bg-white py-20 md:py-28">
+        <Container>
+          <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+            <div>
+              <SectionHeading
+                title="Technology That Adapts to Your Business."
+                description="The right software should simplify work, support your people, and provide a foundation that can grow with your organization."
+              />
+
+              <div className="mt-9 space-y-5">
+                {developmentBenefits.map((benefit) => (
+                  <div key={benefit} className="flex items-start gap-3">
+                    <CheckCircle2
+                      size={21}
+                      className="mt-0.5 shrink-0 text-blue-600"
+                    />
+                    <p className="leading-7 text-slate-700">{benefit}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-10">
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-blue-600/20 blur-3xl" />
+
+              <div className="relative">
+                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-blue-300">
+                  <ShieldCheck size={28} />
+                </div>
+
+                
+
+                <h3 className="text-3xl font-bold leading-snug">
+                  Built for reliability. Designed for evolution.
+                </h3>
+
+                <p className="mt-5 leading-8 text-slate-300">
+                  Good software is more than a collection of features. It
+                  needs a thoughtful structure, dependable functionality,
+                  and the flexibility to respond to changing business needs.
+                </p>
+
+                <Link
+                  to="/contact"
+                  className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-300 transition hover:text-white"
+                >
+                  Start a Conversation <ArrowUpRight size={18} />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Development Process */}
+      <section className="bg-slate-50 py-20 md:py-28">
+        <Container>
+          <SectionHeading
+            title="From Idea to Working Software."
+            description="A structured development process helps keep the project aligned with your requirements at every stage."
+            align="center"
+          />
+
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {developmentProcess.map((step, index) => (
+              <motion.div
+                key={step.number}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.08 }}
+                className="rounded-2xl border border-slate-200 bg-white p-7"
+              >
+                <span className="text-4xl font-bold text-blue-100">
+                  {step.number}
+                </span>
+
+                <h3 className="mt-5 text-xl font-bold text-slate-900">
+                  {step.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  {step.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      
+    </main>
+  );
+}
