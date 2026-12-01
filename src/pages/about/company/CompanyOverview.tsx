@@ -12,6 +12,8 @@ import {
 import Container from "../../../components/Container";
 import CompanyAssociations from "../../../components/CompanyAssociations";
 import SectionHeading from "../../../components/SectionHeading";
+import Button from "../../../components/Button";
+import { useTalkModal } from "../../../components/TalkModalContext";
 import { company } from "../../../data/company";
 
 const highlights = [
@@ -42,6 +44,8 @@ const highlights = [
 ];
 
 export default function CompanyOverview() {
+  const { openTalkModal } = useTalkModal();
+
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
@@ -69,6 +73,20 @@ export default function CompanyOverview() {
               Discover the vision, capabilities and technology-led approach
               behind {company.name}.
             </p>
+
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Button to="/about/mission-vision" showArrow>
+                Explore Mission & Vision
+              </Button>
+              <Button
+                onClick={openTalkModal}
+                variant="outline"
+                showArrow
+                className="border-cyan-300/70"
+              >
+                Let&apos;s Talk
+              </Button>
+            </div>
           </motion.div>
         </Container>
         <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />

@@ -73,7 +73,7 @@ export const productsSection = {
   },
   secondaryCta: {
     label: "Discuss Your Requirements",
-    route: "/contact/quote",
+    route: "/contact#contact-form",
   },
 };
 
@@ -83,14 +83,7 @@ export const productInquiry = {
     "Tell us what your business needs. Our team can help you explore suitable software and hardware options.",
   cta: {
     label: "Enquire Now",
-    route: "/contact/quote",
+    route: "/contact#contact-form",
   },
 };
 
-export const productDetailsConfig = {
-  title: "Product Details",
-  description:
-    "Find product information, features and specifications. Contact our team for availability and requirement-based enquiries.",
-  backRoute: "/products",
-  inquiryRoute: "/contact/quote",
-};

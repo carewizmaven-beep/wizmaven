@@ -51,9 +51,9 @@ export default function HardwareSupport() {
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="hardware-subpage" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
+        <PageHeroArtwork variant="hardware-support" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-cyan-600/20 blur-3xl" />
         <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
 
         <Container>
@@ -66,7 +66,7 @@ export default function HardwareSupport() {
                 className="mt-7 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
               >
                 Support That Keeps
-                <span className="block bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
+                <span className="block bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent">
                   Technology Moving.
                 </span>
               </motion.h1>
@@ -113,7 +113,7 @@ export default function HardwareSupport() {
               className="relative mx-auto flex aspect-square w-full max-w-md items-center justify-center"
             >
               <div className="absolute inset-8 rounded-full border border-cyan-300/20" />
-              <div className="absolute inset-16 rounded-full border border-blue-400/20" />
+              <div className="absolute inset-16 rounded-full border border-cyan-400/20" />
               <div className="absolute inset-24 rounded-full border border-cyan-300/20" />
               <div className="absolute h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl" />
 
@@ -126,7 +126,7 @@ export default function HardwareSupport() {
               </div>
 
               <div className="absolute right-8 top-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <ShieldCheck size={27} className="text-blue-300" />
+                <ShieldCheck size={27} className="text-cyan-300" />
               </div>
 
               <div className="absolute bottom-12 left-5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">

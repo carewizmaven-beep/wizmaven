@@ -220,7 +220,6 @@ export default function Navbar() {
           <button
             type="button"
             onClick={openTalkModal}
-            aria-haspopup="dialog"
             className="ml-2 inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-cyan-400 px-4 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/20 xl:px-5"
           >
             {contactNavigation.label}
@@ -355,7 +354,6 @@ export default function Navbar() {
                 setMobileMenuOpen(false);
                 openTalkModal();
               }}
-              aria-haspopup="dialog"
               className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-cyan-300"
             >
               {contactNavigation.label}

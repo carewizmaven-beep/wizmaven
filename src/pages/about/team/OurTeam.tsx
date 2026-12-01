@@ -12,6 +12,8 @@ import {
 
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
+import Button from "../../../components/Button";
+import { useTalkModal } from "../../../components/TalkModalContext";
 
 const teamPillars = [
   {
@@ -62,6 +64,8 @@ const capabilities = [
 ];
 
 export default function OurTeam() {
+  const { openTalkModal } = useTalkModal();
+
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
@@ -90,6 +94,20 @@ export default function OurTeam() {
               collaboration come together. Our approach places these
               principles at the heart of every solution.
             </p>
+
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Button to="/about/why-us" showArrow>
+                Why Choose Us
+              </Button>
+              <Button
+                onClick={openTalkModal}
+                variant="outline"
+                showArrow
+                className="border-cyan-300/70"
+              >
+                Let&apos;s Talk
+              </Button>
+            </div>
           </motion.div>
         </Container>
         <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />

@@ -20,6 +20,7 @@ import { Link } from "react-router-dom";
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { services } from "../../../data/services";
+import { useTalkModal } from "../../../components/TalkModalContext";
 
 const supportService = services.find(
   (service) => service.route === "/services/technical-support"
@@ -131,6 +132,7 @@ const supportProcess = [
 ];
 
 export default function TechnicalSupport() {
+  const { openTalkModal } = useTalkModal();
   if (!supportService) {
     return (
       <Container className="py-24">
@@ -143,7 +145,7 @@ export default function TechnicalSupport() {
           </p>
           <Link
             to="/services"
-            className="mt-6 inline-flex items-center gap-2 font-semibold text-blue-600"
+            className="mt-6 inline-flex items-center gap-2 font-semibold text-cyan-600"
           >
             Back to Services <ArrowRight size={18} />
           </Link>
@@ -157,8 +159,8 @@ export default function TechnicalSupport() {
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
         <PageHeroArtwork variant="technical-support" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.28),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.28),transparent_55%)]" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-cyan-600/20 blur-3xl" />
         <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
 
         <Container>
@@ -170,7 +172,7 @@ export default function TechnicalSupport() {
           >
             <Link
               to="/services"
-              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
+              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
               Back to Services
@@ -191,18 +193,19 @@ export default function TechnicalSupport() {
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
-              <Link
-                to="/contact/support"
-                className="inline-flex items-center gap-3 rounded-full bg-blue-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500"
+              <button
+                type="button"
+                onClick={openTalkModal}
+                className="inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300"
               >
-                Get Technical Support
+                Let's Talk
                 <ArrowUpRight size={19} />
-              </Link>
+              </button>
 
               <RequestQuoteButton
-                className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
+                className="inline-flex items-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
-                Request a Quote
+                Let's Talk
                 <ArrowRight size={18} />
               </RequestQuoteButton>
             </div>
@@ -241,7 +244,7 @@ export default function TechnicalSupport() {
               className="relative"
             >
               <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-xl shadow-slate-200/50 md:p-10">
-                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-600/20">
+                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-600 text-white shadow-lg shadow-cyan-600/20">
                   <LifeBuoy size={32} />
                 </div>
 
@@ -258,7 +261,7 @@ export default function TechnicalSupport() {
                 </p>
 
                 <div className="mt-8 flex items-center gap-3 border-t border-slate-200 pt-6">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 text-blue-700">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-cyan-100 text-cyan-700">
                     <Wrench size={20} />
                   </div>
                   <span className="font-semibold text-slate-800">
@@ -291,9 +294,9 @@ export default function TechnicalSupport() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-900/5"
+                  className="group rounded-2xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl hover:shadow-cyan-900/5"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600 transition group-hover:bg-cyan-600 group-hover:text-white">
                     <Icon size={27} />
                   </div>
 
@@ -327,7 +330,7 @@ export default function TechnicalSupport() {
                   <div key={benefit} className="flex items-start gap-3">
                     <CheckCircle2
                       size={21}
-                      className="mt-0.5 shrink-0 text-blue-600"
+                      className="mt-0.5 shrink-0 text-cyan-600"
                     />
                     <p className="leading-7 text-slate-700">{benefit}</p>
                   </div>
@@ -336,10 +339,10 @@ export default function TechnicalSupport() {
             </div>
 
             <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-10">
-              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-blue-600/20 blur-3xl" />
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-cyan-600/20 blur-3xl" />
 
               <div className="relative">
-                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-blue-300">
+                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-cyan-300">
                   <Clock3 size={28} />
                 </div>
 
@@ -355,12 +358,13 @@ export default function TechnicalSupport() {
                   operations.
                 </p>
 
-                <Link
-                  to="/contact/support"
-                  className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-300 transition hover:text-white"
+                <button
+                  type="button"
+                  onClick={openTalkModal}
+                  className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
                 >
-                  Request Support <ArrowUpRight size={18} />
-                </Link>
+                  Let's Talk <ArrowUpRight size={18} />
+                </button>
               </div>
             </div>
           </div>
@@ -386,7 +390,7 @@ export default function TechnicalSupport() {
                 transition={{ duration: 0.5, delay: index * 0.08 }}
                 className="rounded-2xl border border-slate-200 bg-white p-7"
               >
-                <span className="text-4xl font-bold text-blue-100">
+                <span className="text-4xl font-bold text-cyan-100">
                   {step.number}
                 </span>
 
@@ -408,7 +412,7 @@ export default function TechnicalSupport() {
         <Container>
           <div className="grid gap-8 md:grid-cols-3">
             <div className="rounded-2xl border border-slate-200 p-8">
-              <Headphones size={30} className="text-blue-600" />
+              <Headphones size={30} className="text-cyan-600" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 User Assistance
               </h3>
@@ -419,7 +423,7 @@ export default function TechnicalSupport() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 p-8">
-              <Settings size={30} className="text-blue-600" />
+              <Settings size={30} className="text-cyan-600" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 System Care
               </h3>
@@ -430,7 +434,7 @@ export default function TechnicalSupport() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 p-8">
-              <MonitorCog size={30} className="text-blue-600" />
+              <MonitorCog size={30} className="text-cyan-600" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 IT Management
               </h3>

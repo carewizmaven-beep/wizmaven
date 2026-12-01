@@ -167,9 +167,6 @@ export default function WhyChooseUs() {
 
                   <div className="mt-9 h-px bg-white/15" />
 
-                  <p className="mt-6 text-sm leading-7 text-slate-400">
-                    {company.brand.identity}
-                  </p>
                 </div>
               </div>
             </motion.div>

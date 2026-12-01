@@ -44,7 +44,7 @@ export const contactMethods: ContactMethod[] = [
     title: "Our Location",
     description: "Corporate Office",
     value:
-      "Plot No. 113, 31, 34/433, Office No. 24, Veer Savarkar Block, Main Road, Vikash Marg, New Delhi, East Delhi, DL 110092",
+      "Office No. 722, Galaxy Diamond Plaza, Sector 4, Greater Noida West, Uttar Pradesh, India.",
     icon: "map-pin",
   },
 ];
@@ -165,5 +165,5 @@ export const contactCTA = {
 
 export const contactRoutes = {
   main: "/contact",
-  support: "/contact/support",
+  support: "/contact#contact-form",
 };

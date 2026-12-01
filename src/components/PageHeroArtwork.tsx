@@ -12,7 +12,7 @@ export default function PageHeroArtwork({ variant }: PageHeroArtworkProps) {
       <svg
         viewBox="0 0 640 480"
         fill="none"
-        className="absolute right-0 top-0 h-full w-full"
+        className="hero-orbit-art absolute right-0 top-0 h-full w-full"
         preserveAspectRatio="xMidYMid slice"
       >
         <circle

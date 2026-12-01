@@ -38,7 +38,6 @@ import Enterprise from "./pages/industries/enterprise/Enterprise";
 import Products from "./pages/products/Products";
 import SoftwareProducts from "./pages/products/software/SoftwareProducts";
 import PortfolioHardwareProducts from "./pages/products/hardware/HardwareProducts";
-import ProductDetails from "./pages/products/details/ProductDetails";
 
 // Hardware
 import Hardware from "./pages/hardware/Hardware";
@@ -49,9 +48,6 @@ import HardwareSupport from "./pages/hardware/support/HardwareSupport";
 
 // Contact
 import Contact from "./pages/contact/Contact";
-import RequestQuote from "./pages/contact/quote/RequestQuote";
-import ContactSupport from "./pages/contact/support/ContactSupport";
-
 function App() {
   return (
     <BrowserRouter>
@@ -142,14 +138,6 @@ function App() {
             path="/products/hardware"
             element={<PortfolioHardwareProducts />}
           />
-          <Route
-            path="/products/details"
-            element={<ProductDetails />}
-          />
-          <Route
-            path="/products/details/:slug"
-            element={<ProductDetails />}
-          />
 
           {/* Hardware */}
           <Route path="/hardware" element={<Hardware />} />
@@ -172,14 +160,8 @@ function App() {
 
           {/* Contact */}
           <Route path="/contact" element={<Contact />} />
-          <Route
-            path="/contact/quote"
-            element={<RequestQuote />}
-          />
-          <Route
-            path="/contact/support"
-            element={<ContactSupport />}
-          />
+          <Route path="/contact/quote" element={<Navigate to="/contact#contact-form" replace />} />
+          <Route path="/contact/support" element={<Navigate to="/contact#contact-form" replace />} />
 
           {/* Unknown Routes */}
           <Route path="*" element={<Navigate to="/" replace />} />

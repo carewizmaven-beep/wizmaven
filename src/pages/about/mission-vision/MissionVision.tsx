@@ -14,6 +14,8 @@ import type { LucideIcon } from "lucide-react";
 
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
+import Button from "../../../components/Button";
+import { useTalkModal } from "../../../components/TalkModalContext";
 import { company } from "../../../data/company";
 
 const valueIcons: Record<string, LucideIcon> = {
@@ -25,6 +27,8 @@ const valueIcons: Record<string, LucideIcon> = {
 };
 
 export default function MissionVision() {
+  const { openTalkModal } = useTalkModal();
+
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero */}
@@ -52,6 +56,20 @@ export default function MissionVision() {
               Our mission and vision define how we approach technology,
               innovation and the evolving needs of businesses.
             </p>
+
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Button to="/about/company" showArrow>
+                Explore Company Overview
+              </Button>
+              <Button
+                onClick={openTalkModal}
+                variant="outline"
+                showArrow
+                className="border-cyan-300/70"
+              >
+                Let&apos;s Talk
+              </Button>
+            </div>
           </motion.div>
         </Container>
         <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />

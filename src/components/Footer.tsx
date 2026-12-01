@@ -10,6 +10,7 @@ import { Link } from "react-router-dom";
 import Container from "./Container";
 import { navigation, contactNavigation } from "../data/navigation";
 import { company } from "../data/company";
+import { contactMethods } from "../data/contact";
 import { useTalkModal } from "./TalkModalContext";
 
 const currentYear = new Date().getFullYear();
@@ -46,10 +47,10 @@ export default function Footer() {
       <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
 
       <Container>
-        <div className="grid grid-cols-1 gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10 lg:py-20">
+        <div className="grid grid-cols-1 gap-10 py-16 sm:grid-cols-2 lg:grid-cols-5 lg:gap-10 lg:py-20">
 
           {/* WIZMAVEN Brand */}
-          <div className="lg:col-span-4">
+          <div>
             <Link
               to="/"
               aria-label="WIZMAVEN Home"
@@ -79,7 +80,7 @@ export default function Footer() {
 
           {/* Footer Navigation */}
           {footerLinks.map((group) => (
-            <div key={group.title} className="lg:col-span-2">
+            <div key={group.title}>
               <h3 className="mb-6 text-sm font-semibold tracking-wide text-white">
                 {group.title}
               </h3>
@@ -89,7 +90,7 @@ export default function Footer() {
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="text-sm text-slate-400 transition-colors duration-300 hover:text-cyan-300"
+                      className="block text-sm leading-6 text-slate-400 transition-colors duration-300 hover:text-cyan-300"
                     >
                       {link.label}
                     </Link>
@@ -100,47 +101,52 @@ export default function Footer() {
           ))}
 
           {/* Contact Information */}
-          <div className="lg:col-span-2">
+          <div>
             <h3 className="mb-6 text-sm font-semibold tracking-wide text-white">
               Get in Touch
             </h3>
 
-            <ul className="space-y-5">
-              <li className="flex items-start gap-3">
-                <Mail
-                  size={17}
-                  className="mt-1 shrink-0 text-cyan-400"
-                />
-                <span className="text-sm leading-6 text-slate-400">
-                  Contact us through our enquiry form.
-                </span>
-              </li>
+            <ul className="space-y-4">
+              {contactMethods.map((method) => {
+                const Icon =
+                  method.icon === "mail"
+                    ? Mail
+                    : method.icon === "phone"
+                      ? Phone
+                      : MapPin;
+                const href =
+                  method.icon === "mail"
+                    ? `mailto:${method.value}`
+                    : method.icon === "phone"
+                      ? `tel:${method.value.replace(/[^\d+]/g, "")}`
+                      : undefined;
 
-              <li className="flex items-start gap-3">
-                <Phone
-                  size={17}
-                  className="mt-1 shrink-0 text-cyan-400"
-                />
-                <span className="text-sm leading-6 text-slate-400">
-                  Speak with our team about your requirements.
-                </span>
-              </li>
-
-              <li className="flex items-start gap-3">
-                <MapPin
-                  size={17}
-                  className="mt-1 shrink-0 text-cyan-400"
-                />
-                <span className="text-sm leading-6 text-slate-400">
-                  Connect with us for business enquiries.
-                </span>
-              </li>
+                return (
+                  <li key={method.id} className="flex items-start gap-3">
+                    <Icon
+                      size={16}
+                      className="mt-1 shrink-0 text-cyan-400"
+                    />
+                    {href ? (
+                      <a
+                        href={href}
+                        className="text-sm leading-6 text-slate-400 transition-colors hover:text-cyan-300"
+                      >
+                        {method.value}
+                      </a>
+                    ) : (
+                      <span className="whitespace-pre-line text-sm leading-6 text-slate-400">
+                        {method.value}
+                      </span>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
 
             <button
               type="button"
               onClick={openTalkModal}
-              aria-haspopup="dialog"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-white"
             >
               {contactNavigation.label}

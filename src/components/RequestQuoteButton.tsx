@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { useTalkModal } from "./TalkModalContext";
 
 interface RequestQuoteButtonProps {
   children: ReactNode;
@@ -10,9 +10,11 @@ export default function RequestQuoteButton({
   children,
   className = "",
 }: RequestQuoteButtonProps) {
+  const { openTalkModal } = useTalkModal();
+
   return (
-    <Link to="/contact/quote" className={className}>
+    <button type="button" onClick={openTalkModal} className={className}>
       {children}
-    </Link>
+    </button>
   );
 }

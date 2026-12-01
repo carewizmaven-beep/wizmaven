@@ -9,7 +9,7 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 
 import Container from "../../components/Container";
@@ -18,11 +18,11 @@ import SectionHeading from "../../components/SectionHeading";
 import AnimatedSection from "../../components/AnimatedSection";
 import ServiceCard from "../../components/ServiceCard";
 import IndustryCard from "../../components/IndustryCard";
-import { useTalkModal } from "../../components/TalkModalContext";
 
 import { company } from "../../data/company";
 import { services } from "../../data/services";
 import { industries } from "../../data/industries";
+import { useTalkModal } from "../../components/TalkModalContext";
 
 const capabilityIcons = [
   BrainCircuit,
@@ -34,6 +34,7 @@ const capabilityIcons = [
 ];
 
 export default function Home() {
+  const reduceMotion = useReducedMotion();
   const { openTalkModal } = useTalkModal();
   const featuredServices = services.slice(0, 3);
   const featuredIndustries = industries.slice(0, 3);
@@ -50,30 +51,114 @@ export default function Home() {
           aria-hidden="true"
           width={1365}
           height={768}
-          className="absolute inset-0 h-full w-full object-cover object-center"
+          className="hero-banner-image absolute inset-0 h-full w-full object-cover object-center"
         />
+        <div
+          aria-hidden="true"
+          className="hero-aurora pointer-events-none absolute inset-0 z-[1]"
+        />
+        <div
+          aria-hidden="true"
+          className="hero-light-band hero-light-band-one pointer-events-none absolute z-[2]"
+        />
+        <div
+          aria-hidden="true"
+          className="hero-light-band hero-light-band-two pointer-events-none absolute z-[2]"
+        />
+        <div
+          aria-hidden="true"
+          className="hero-particles pointer-events-none absolute inset-0 z-[3]"
+        >
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+        </div>
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
+          transition={{ duration: reduceMotion ? 0 : 0.7 }}
           className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
           <div className="max-w-2xl">
-            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Smarter Technology
-              <span className="block text-cyan-300">
-                Better Possibilities.
+            <h1
+              aria-label="Smarter Technology. Better Possibilities."
+              className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
+            >
+              <span aria-hidden="true" className="block">
+                {"Smarter Technology".split("").map((character, index) => (
+                  <motion.span
+                    key={`title-first-${index}`}
+                    className="inline-block"
+                    style={{ whiteSpace: "pre" }}
+                    initial={reduceMotion ? false : { opacity: 0, y: 18, filter: "blur(5px)" }}
+                    animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    transition={{
+                      duration: reduceMotion ? 0 : 0.28,
+                      delay: reduceMotion ? 0 : index * 0.045,
+                      ease: "easeOut",
+                    }}
+                  >
+                    {character}
+                  </motion.span>
+                ))}
+              </span>
+              <span aria-hidden="true" className="block text-cyan-300">
+                {"Better Possibilities.".split("").map((character, index) => (
+                  <motion.span
+                    key={`title-second-${index}`}
+                    className="inline-block"
+                    style={{ whiteSpace: "pre" }}
+                    initial={reduceMotion ? false : { opacity: 0, y: 18, filter: "blur(5px)" }}
+                    animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    transition={{
+                      duration: reduceMotion ? 0 : 0.28,
+                      delay: reduceMotion ? 0 : 0.95 + index * 0.045,
+                      ease: "easeOut",
+                    }}
+                  >
+                    {character}
+                  </motion.span>
+                ))}
+                {!reduceMotion && (
+                  <motion.span
+                    aria-hidden="true"
+                    className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] bg-cyan-200 align-baseline"
+                    animate={{ opacity: [1, 0, 1] }}
+                    transition={{ duration: 0.9, repeat: Infinity, ease: "linear" }}
+                  />
+                )}
               </span>
             </h1>
-            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
+            <motion.p
+              initial={reduceMotion ? false : { opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: reduceMotion ? 0 : 0.6,
+                delay: reduceMotion ? 0 : 1.9,
+              }}
+              className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl"
+            >
               WIZMAVEN delivers intelligent, integrated and future-ready
               technology solutions that simplify complexity, strengthen
               business capabilities and accelerate digital transformation. We
               combine IT infrastructure, system integration and emerging
               technologies to create smarter, connected and scalable business
               ecosystems.
-            </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+            </motion.p>
+            <motion.div
+              initial={reduceMotion ? false : { opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: reduceMotion ? 0 : 0.6,
+                delay: reduceMotion ? 0 : 2.15,
+              }}
+              className="mt-7 flex flex-col gap-3 sm:flex-row"
+            >
               <Button to="/services" showArrow className="shadow-lg shadow-cyan-950/30">
                 Explore Our Services
               </Button>
@@ -85,7 +170,7 @@ export default function Home() {
               >
                 Let&apos;s Talk
               </Button>
-            </div>
+            </motion.div>
           </div>
         </motion.div>
       </section>

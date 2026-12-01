@@ -7,7 +7,6 @@ import { useTalkModal } from "./TalkModalContext";
 
 export default function CTASection() {
   const { openTalkModal } = useTalkModal();
-
   return (
     <section className="bg-white py-12 sm:py-16 lg:py-20">
       <Container>

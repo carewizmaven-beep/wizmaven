@@ -73,10 +73,6 @@ const About = () => {
                 {company.positioning}
               </p>
 
-              <p className="mt-4 max-w-2xl leading-7 text-slate-400">
-                {company.brand.identity}
-              </p>
-
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/about/company"

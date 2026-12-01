@@ -89,7 +89,7 @@ export default function HardwareProducts() {
                 <RequestQuoteButton
                   className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-300 hover:text-cyan-300"
                 >
-                  Request a Quote
+                  Let's Talk
                   <ArrowUpRight size={17} />
                 </RequestQuoteButton>
               </motion.div>

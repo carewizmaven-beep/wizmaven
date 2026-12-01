@@ -67,6 +67,7 @@ const Contact = () => {
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [errors, setErrors] = useState<Record<string, string>>({});
 
   const handleChange = (
     event: React.ChangeEvent<
@@ -79,24 +80,69 @@ const Contact = () => {
       ...previous,
       [name]: value,
     }));
+    setErrors((previous) => {
+      if (!previous[name]) return previous;
+      const next = { ...previous };
+      delete next[name];
+      return next;
+    });
   };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+
+    const nextErrors: Record<string, string> = {};
+    const name = formData.name.trim();
+    const email = formData.email.trim();
+    const phone = formData.phone.trim();
+    const company = formData.company.trim();
+    const message = formData.message.trim();
+
+    if (name.length < 2) {
+      nextErrors.name = "Please enter at least 2 characters.";
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i.test(email)) {
+      nextErrors.email = "Please enter a valid email address.";
+    }
+    if (
+      phone &&
+      (!/^\+?[0-9\s()-]+$/.test(phone) ||
+        phone.replace(/\D/g, "").length < 7 ||
+        phone.replace(/\D/g, "").length > 15)
+    ) {
+      nextErrors.phone = "Please enter a valid 7 to 15 digit phone number.";
+    }
+    if (!formData.enquiry) {
+      nextErrors.enquiry = "Please select an enquiry type.";
+    }
+    if (message.length < 10) {
+      nextErrors.message = "Please enter at least 10 characters.";
+    }
+
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length > 0) {
+      const firstField = Object.keys(nextErrors)[0];
+      document
+        .querySelector<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>(
+          `[name="${firstField}"]`,
+        )
+        ?.focus();
+      return;
+    }
 
     const subject = encodeURIComponent(
       `Website Enquiry - ${formData.enquiry}`
     );
 
     const body = encodeURIComponent(
-      `Name: ${formData.name}
-Email: ${formData.email}
-Phone: ${formData.phone}
-Company: ${formData.company}
+      `      Name: ${name}
+      Email: ${email}
+      Phone: ${phone || "Not provided"}
+      Company: ${company || "Not provided"}
 Enquiry Type: ${formData.enquiry}
 
 Message:
-${formData.message}`
+${message}`
     );
 
     window.location.href = `mailto:contact@wizmaven.com?subject=${subject}&body=${body}`;
@@ -378,11 +424,25 @@ ${formData.message}`
                         name="name"
                         type="text"
                         required
+                        minLength={2}
+                        maxLength={100}
+                        autoComplete="name"
                         value={formData.name}
                         onChange={handleChange}
+                        aria-invalid={Boolean(errors.name)}
+                        aria-describedby={errors.name ? "name-error" : undefined}
                         placeholder="Your full name"
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                        className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
+                          errors.name
+                            ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
+                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                        }`}
                       />
+                      {errors.name && (
+                        <p id="name-error" className="mt-2 text-xs font-medium text-red-600">
+                          {errors.name}
+                        </p>
+                      )}
                     </div>
 
                     <div>
@@ -397,11 +457,24 @@ ${formData.message}`
                         name="email"
                         type="email"
                         required
+                        maxLength={254}
+                        autoComplete="email"
                         value={formData.email}
                         onChange={handleChange}
+                        aria-invalid={Boolean(errors.email)}
+                        aria-describedby={errors.email ? "email-error" : undefined}
                         placeholder="you@company.com"
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                        className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
+                          errors.email
+                            ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
+                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                        }`}
                       />
+                      {errors.email && (
+                        <p id="email-error" className="mt-2 text-xs font-medium text-red-600">
+                          {errors.email}
+                        </p>
+                      )}
                     </div>
 
                     <div>
@@ -415,11 +488,24 @@ ${formData.message}`
                         id="phone"
                         name="phone"
                         type="tel"
+                        maxLength={20}
+                        autoComplete="tel"
                         value={formData.phone}
                         onChange={handleChange}
+                        aria-invalid={Boolean(errors.phone)}
+                        aria-describedby={errors.phone ? "phone-error" : undefined}
                         placeholder="+91 XXXXX XXXXX"
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                        className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
+                          errors.phone
+                            ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
+                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                        }`}
                       />
+                      {errors.phone && (
+                        <p id="phone-error" className="mt-2 text-xs font-medium text-red-600">
+                          {errors.phone}
+                        </p>
+                      )}
                     </div>
 
                     <div>
@@ -433,6 +519,8 @@ ${formData.message}`
                         id="company"
                         name="company"
                         type="text"
+                        maxLength={150}
+                        autoComplete="organization"
                         value={formData.company}
                         onChange={handleChange}
                         placeholder="Your organization"
@@ -454,7 +542,13 @@ ${formData.message}`
                       required
                       value={formData.enquiry}
                       onChange={handleChange}
-                      className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-700 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                      aria-invalid={Boolean(errors.enquiry)}
+                      aria-describedby={errors.enquiry ? "enquiry-error" : undefined}
+                      className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-700 outline-none transition focus:bg-white focus:ring-4 ${
+                        errors.enquiry
+                          ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
+                          : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                      }`}
                     >
                       <option value="">Select an enquiry type</option>
                       {enquiryTypes.map((type) => (
@@ -463,6 +557,11 @@ ${formData.message}`
                         </option>
                       ))}
                     </select>
+                    {errors.enquiry && (
+                      <p id="enquiry-error" className="mt-2 text-xs font-medium text-red-600">
+                        {errors.enquiry}
+                      </p>
+                    )}
                   </div>
 
                   <div>
@@ -476,12 +575,25 @@ ${formData.message}`
                       id="message"
                       name="message"
                       required
+                      minLength={10}
+                      maxLength={2000}
                       rows={5}
                       value={formData.message}
                       onChange={handleChange}
+                      aria-invalid={Boolean(errors.message)}
+                      aria-describedby={errors.message ? "message-error" : undefined}
                       placeholder="Tell us about your project, requirements, or questions..."
-                      className="w-full resize-y rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                      className={`w-full resize-y rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
+                        errors.message
+                          ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
+                          : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                      }`}
                     />
+                    {errors.message && (
+                      <p id="message-error" className="mt-2 text-xs font-medium text-red-600">
+                        {errors.message}
+                      </p>
+                    )}
                   </div>
 
                   <button

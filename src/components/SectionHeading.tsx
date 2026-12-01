@@ -35,9 +35,9 @@ export default function SectionHeading({
       <h2
         className={`
           global-heading
-          text-3xl font-semibold leading-tight tracking-tight
+          text-3xl font-bold leading-[1.12] tracking-[-0.035em]
           sm:text-4xl lg:text-5xl
-          ${light ? "text-white" : "text-slate-950"}
+          ${light ? "heading-light text-white" : "text-slate-950"}
         `}
       >
         {title}

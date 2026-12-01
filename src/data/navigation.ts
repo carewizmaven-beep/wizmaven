@@ -152,10 +152,6 @@ export const navigation: NavItem[] = [
         label: "Hardware Products",
         path: "/products/hardware",
       },
-      {
-        label: "Product Details",
-        path: "/products/details",
-      },
     ],
   },
   {

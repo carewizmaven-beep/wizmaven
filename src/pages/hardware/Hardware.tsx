@@ -15,6 +15,7 @@ import { Link } from "react-router-dom";
 import Container from "../../components/Container";
 import SectionHeading from "../../components/SectionHeading";
 import { hardwareCategories } from "../../data/hardware";
+import { useTalkModal } from "../../components/TalkModalContext";
 
 const hardwareHighlights = [
   {
@@ -53,6 +54,8 @@ const hardwareBenefits = [
 ];
 
 export default function Hardware() {
+  const { openTalkModal } = useTalkModal();
+
   return (
     <main className="overflow-hidden">
       {/* Hero Section */}
@@ -91,13 +94,14 @@ export default function Hardware() {
                 Explore Categories
                 <ArrowRight size={18} />
               </Link>
-              <Link
-                to="/contact/quote"
+              <button
+                type="button"
+                onClick={openTalkModal}
                 className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
-                Request a Quote
+                Let's Talk
                 <ArrowRight size={18} />
-              </Link>
+              </button>
             </div>
           </div>
         </motion.div>
@@ -122,7 +126,7 @@ export default function Hardware() {
 
               <Link
                 to="/hardware/solutions"
-                className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-600 transition hover:text-blue-800"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:text-cyan-800"
               >
                 Discover Our Solutions
                 <ArrowRight size={18} />
@@ -136,10 +140,10 @@ export default function Hardware() {
               transition={{ duration: 0.6 }}
               className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-10"
             >
-              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-blue-600/20 blur-3xl" />
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-cyan-600/20 blur-3xl" />
 
               <div className="relative">
-                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-600">
+                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-600">
                   <Boxes size={32} />
                 </div>
 
@@ -177,9 +181,9 @@ export default function Hardware() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.07 }}
-                className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-900/5"
+                className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl hover:shadow-cyan-900/5"
               >
-                <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
+                <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600 transition group-hover:bg-cyan-600 group-hover:text-white">
                   <Boxes size={27} />
                 </div>
 
@@ -193,7 +197,7 @@ export default function Hardware() {
 
                 <Link
                   to="/hardware/categories"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-600"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-600"
                 >
                   Explore Category
                   <ArrowRight
@@ -208,7 +212,7 @@ export default function Hardware() {
           <div className="mt-10 text-center">
             <Link
               to="/hardware/categories"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-7 py-3 font-semibold text-slate-800 transition hover:border-blue-600 hover:text-blue-600"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-7 py-3 font-semibold text-slate-800 transition hover:border-cyan-600 hover:text-cyan-600"
             >
               View All Categories
               <ArrowUpRight size={18} />
@@ -237,9 +241,9 @@ export default function Hardware() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="rounded-2xl border border-slate-200 p-8 transition hover:border-blue-200 hover:shadow-lg"
+                  className="rounded-2xl border border-slate-200 p-8 transition hover:border-cyan-200 hover:shadow-lg"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600">
                     <Icon size={27} />
                   </div>
 
@@ -272,7 +276,7 @@ export default function Hardware() {
                   <div key={benefit} className="flex items-start gap-3">
                     <CheckCircle2
                       size={21}
-                      className="mt-0.5 shrink-0 text-blue-600"
+                      className="mt-0.5 shrink-0 text-cyan-600"
                     />
                     <p className="leading-7 text-slate-700">{benefit}</p>
                   </div>
@@ -281,7 +285,7 @@ export default function Hardware() {
             </div>
 
             <div className="rounded-3xl bg-slate-950 p-8 text-white md:p-10">
-              <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-blue-300">
+              <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-cyan-300">
                 <Building2 size={28} />
               </div>
 
@@ -299,7 +303,7 @@ export default function Hardware() {
 
               <Link
                 to="/contact"
-                className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-300 transition hover:text-white"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
               >
                 Discuss Your Requirements
                 <ArrowUpRight size={18} />
@@ -329,7 +333,7 @@ export default function Hardware() {
 
             <Link
               to="/hardware/support"
-              className="mt-8 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-blue-600 px-7 py-4 font-semibold text-white transition hover:bg-blue-500 md:mt-0"
+              className="mt-8 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-cyan-600 px-7 py-4 font-semibold text-white transition hover:bg-cyan-500 md:mt-0"
             >
               Explore Hardware Support
               <ArrowUpRight size={19} />

@@ -4,7 +4,6 @@ export const company = {
 
   brand: {
     name: "WIZMAVEN",
-    identity: "Technologies LLP",
     tagline: "From Insight to Lasting Impact.",
   },
 
