@@ -44,53 +44,53 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-slate-950 text-white">
-      <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-[100px]" />
 
       <Container>
-        <div className="grid grid-cols-1 gap-10 py-16 sm:grid-cols-2 lg:grid-cols-5 lg:gap-10 lg:py-20">
+        <div className="grid grid-cols-1 gap-6 py-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6 lg:py-10">
 
           {/* WIZMAVEN Brand */}
           <div>
             <Link
               to="/"
               aria-label="WIZMAVEN Home"
-              className="inline-flex items-center"
+              className="inline-flex items-center transition-transform duration-300 hover:scale-[1.03]"
             >
               <img
                 src="/images/wizmaven-logo.png"
                 alt=""
                 width={1583}
                 height={344}
-                className="h-12 w-auto object-contain"
+                className="h-8 w-auto object-contain"
               />
             </Link>
 
-            <p className="mt-7 max-w-sm text-sm leading-8 text-slate-400">
+            <p className="mt-3 max-w-sm text-xs leading-6 text-slate-400">
               {company.overview.description}
             </p>
 
             <Link
               to={contactNavigation.path}
-              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 transition-colors hover:text-white"
+              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-cyan-300 transition-colors duration-200 hover:text-white"
             >
               Start a Conversation
-              <ArrowUpRight size={17} />
+              <ArrowUpRight size={15} className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </div>
 
           {/* Footer Navigation */}
           {footerLinks.map((group) => (
             <div key={group.title}>
-              <h3 className="mb-6 text-sm font-semibold tracking-wide text-white">
+              <h3 className="mb-3 text-xs font-semibold tracking-wide text-white">
                 {group.title}
               </h3>
 
-              <ul className="space-y-4">
+              <ul className="space-y-2">
                 {group.links.map((link) => (
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="block text-sm leading-6 text-slate-400 transition-colors duration-300 hover:text-cyan-300"
+                      className="block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-cyan-300"
                     >
                       {link.label}
                     </Link>
@@ -102,11 +102,11 @@ export default function Footer() {
 
           {/* Contact Information */}
           <div>
-            <h3 className="mb-6 text-sm font-semibold tracking-wide text-white">
+            <h3 className="mb-3 text-xs font-semibold tracking-wide text-white">
               Get in Touch
             </h3>
 
-            <ul className="space-y-4">
+            <ul className="space-y-2">
               {contactMethods.map((method) => {
                 const Icon =
                   method.icon === "mail"
@@ -123,19 +123,16 @@ export default function Footer() {
 
                 return (
                   <li key={method.id} className="flex items-start gap-3">
-                    <Icon
-                      size={16}
-                      className="mt-1 shrink-0 text-cyan-400"
-                    />
+                    <Icon size={14} className="mt-1 shrink-0 text-cyan-400" />
                     {href ? (
                       <a
                         href={href}
-                        className="text-sm leading-6 text-slate-400 transition-colors hover:text-cyan-300"
+                        className="inline-block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-cyan-300"
                       >
                         {method.value}
                       </a>
                     ) : (
-                      <span className="whitespace-pre-line text-sm leading-6 text-slate-400">
+                      <span className="whitespace-pre-line text-xs leading-5 text-slate-400">
                         {method.value}
                       </span>
                     )}
@@ -147,27 +144,27 @@ export default function Footer() {
             <button
               type="button"
               onClick={openTalkModal}
-              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-white"
+              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-cyan-300 transition-colors duration-200 hover:text-white"
             >
               {contactNavigation.label}
-              <ArrowUpRight size={16} />
+              <ArrowUpRight size={14} className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </button>
           </div>
         </div>
 
         {/* Bottom Footer */}
-        <div className="flex flex-col items-center justify-between gap-5 border-t border-white/10 py-7 text-center sm:flex-row sm:text-left">
-          <p className="text-xs leading-6 text-slate-500">
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-3 text-center sm:flex-row sm:text-left">
+          <p className="text-[11px] leading-5 text-slate-500">
             © {currentYear} WIZMAVEN. All rights reserved.
           </p>
 
-          <p className="text-xs text-slate-500">
+          <p className="text-[11px] text-slate-500">
             From Concept to Creation.
           </p>
 
           <Link
             to="/contact"
-            className="text-xs text-slate-400 transition-colors hover:text-cyan-300"
+            className="text-[11px] text-slate-400 transition-colors duration-200 hover:text-cyan-300"
           >
             Contact & Enquiries
           </Link>

@@ -81,7 +81,7 @@ export default function Navbar() {
         <Link
           to="/"
           aria-label="WIZMAVEN Home"
-          className="flex shrink-0 items-center"
+          className="flex shrink-0 items-center transition-transform duration-300 hover:scale-[1.04]"
         >
           <img
             src="/images/wizmaven-logo.png"
@@ -111,10 +111,10 @@ export default function Navbar() {
                   to={item.path}
                   end={item.path === "/"}
                   className={({ isActive }) =>
-                    `whitespace-nowrap rounded-lg px-2.5 py-2.5 text-sm font-semibold transition-colors xl:px-3 ${
+                    `whitespace-nowrap rounded-lg px-2.5 py-2.5 text-sm font-semibold transition-all duration-200 xl:px-3 ${
                       isActive
                         ? "bg-cyan-400/10 text-cyan-300"
-                        : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
+                        : "text-slate-300 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300"
                     }`
                   }
                 >
@@ -130,10 +130,10 @@ export default function Navbar() {
                   <NavLink
                     to={item.path}
                     className={({ isActive }) =>
-                      `rounded-l-lg py-2.5 pl-2.5 pr-1 text-sm font-semibold transition-colors xl:pl-3 ${
+                      `rounded-l-lg py-2.5 pl-2.5 pr-1 text-sm font-semibold transition-all duration-200 xl:pl-3 ${
                         isActive || isNavItemActive(item, location.pathname)
                           ? "text-cyan-300"
-                          : "text-slate-300 hover:text-cyan-300"
+                          : "text-slate-300 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300"
                       }`
                     }
                   >
@@ -146,7 +146,7 @@ export default function Navbar() {
                     aria-label={`Show ${item.label} subpages`}
                     aria-expanded={isOpen}
                     onClick={() => toggleDropdown(item.label)}
-                    className="rounded-r-lg py-2.5 pl-1 pr-2.5 text-slate-300 transition-colors hover:text-cyan-300 xl:pr-3"
+                    className="rounded-r-lg py-2.5 pl-1 pr-2.5 text-slate-300 transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300 xl:pr-3"
                   >
                     <ChevronDown
                       size={15}
@@ -178,11 +178,11 @@ export default function Navbar() {
                         <NavLink
                           to={child.path}
                           className={({ isActive }) =>
-                            `block rounded-lg px-3 py-2.5 text-sm transition-colors ${
+                            `block rounded-lg px-3 py-2.5 text-sm transition-all duration-200 ${
                               isActive ||
                               isNavItemActive(child, location.pathname)
                                 ? "bg-cyan-400/10 font-semibold text-cyan-300"
-                                : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
+                                : "text-slate-300 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
                             }`
                           }
                         >
@@ -196,10 +196,10 @@ export default function Navbar() {
                                 key={nestedChild.path}
                                 to={nestedChild.path}
                                 className={({ isActive }) =>
-                                  `block rounded-lg px-2 py-2 text-sm transition-colors ${
+                                  `block rounded-lg px-2 py-2 text-sm transition-all duration-200 ${
                                     isActive
                                       ? "bg-cyan-400/10 font-semibold text-cyan-300"
-                                      : "text-slate-400 hover:bg-white/5 hover:text-cyan-300"
+                                      : "text-slate-400 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
                                   }`
                                 }
                               >
@@ -262,7 +262,7 @@ export default function Navbar() {
                       `rounded-lg px-4 py-3 text-sm font-semibold transition-colors ${
                         isActive
                           ? "bg-cyan-400/10 text-cyan-300"
-                          : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
+                          : "text-slate-300 transition-all duration-200 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
                       }`
                     }
                   >
@@ -277,10 +277,10 @@ export default function Navbar() {
                     <NavLink
                       to={item.path}
                       className={({ isActive }) =>
-                        `flex-1 px-4 py-3 text-sm font-semibold transition-colors ${
+                        `flex-1 rounded-l-lg px-4 py-3 text-sm font-semibold transition-all duration-200 ${
                           isActive || isNavItemActive(item, location.pathname)
                             ? "text-cyan-300"
-                            : "text-slate-300 hover:text-cyan-300"
+                            : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
                         }`
                       }
                     >
@@ -292,7 +292,7 @@ export default function Navbar() {
                       aria-label={`Show ${item.label} subpages`}
                       aria-expanded={isOpen}
                       onClick={() => toggleDropdown(item.label)}
-                      className="px-4 py-3 text-slate-300 hover:text-cyan-300"
+                      className="rounded-r-lg px-4 py-3 text-slate-300 transition-colors duration-200 hover:bg-white/5 hover:text-cyan-300"
                     >
                       <ChevronDown
                         size={17}
@@ -310,11 +310,11 @@ export default function Navbar() {
                           <NavLink
                             to={child.path}
                             className={({ isActive }) =>
-                              `block rounded-lg px-4 py-2.5 text-sm transition-colors ${
+                              `block rounded-lg px-4 py-2.5 text-sm transition-all duration-200 ${
                                 isActive ||
                                 isNavItemActive(child, location.pathname)
                                   ? "font-semibold text-cyan-300"
-                                  : "text-slate-400 hover:text-cyan-300"
+                                  : "text-slate-400 hover:translate-x-1 hover:text-cyan-300"
                               }`
                             }
                           >
@@ -328,10 +328,10 @@ export default function Navbar() {
                                   key={nestedChild.path}
                                   to={nestedChild.path}
                                   className={({ isActive }) =>
-                                    `block rounded-lg px-3 py-2 text-sm transition-colors ${
+                                    `block rounded-lg px-3 py-2 text-sm transition-all duration-200 ${
                                       isActive
                                         ? "font-semibold text-cyan-300"
-                                        : "text-slate-500 hover:text-cyan-300"
+                                        : "text-slate-500 hover:translate-x-1 hover:text-cyan-300"
                                     }`
                                   }
                                 >
@@ -354,7 +354,7 @@ export default function Navbar() {
                 setMobileMenuOpen(false);
                 openTalkModal();
               }}
-              className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-cyan-300"
+              className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/20"
             >
               {contactNavigation.label}
             </button>
