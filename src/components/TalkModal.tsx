@@ -242,7 +242,7 @@ export default function TalkModalProvider({
                             event.currentTarget.setCustomValidity("")
                           }
                           className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
-                          placeholder="+91 98765 43210"
+                          placeholder="+91 120 654 6094"
                         />
                       </label>
 

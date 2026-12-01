@@ -28,10 +28,9 @@ const contactDetails = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 11-45070507",
-    description:
-      "+91 99115 81222 | +91 99115 81333 | +91 97189 22333 | +91 77038 83223",
-    href: "tel:+911145070507",
+    value: "+91 120 654 6094",
+    description: "+91 120 654 6094",
+    href: "tel:+911206546094",
   },
   {
     icon: MapPin,

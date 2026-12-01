@@ -34,9 +34,8 @@ export const contactMethods: ContactMethod[] = [
   {
     id: "phone",
     title: "Call Us",
-    description:
-      "+91 99115 81222 | +91 99115 81333 | +91 97189 22333 | +91 77038 83223",
-    value: "+91 11-45070507",
+    description: "+91 120 654 6094",
+    value: "+91 120 654 6094",
     icon: "phone",
   },
   {
