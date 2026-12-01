@@ -80,7 +80,7 @@ export const industries: Industry[] = [
     id: "education",
     title: "Education",
     shortTitle: "Education",
-    tagline: "Building connected and technology-enabled learning environments.",
+    tagline: "Connected, technology-enabled learning environments.",
     description:
       "Digital solutions that support modern education, institutional operations, and connected learning experiences.",
     overview:
@@ -308,7 +308,7 @@ export const industries: Industry[] = [
     id: "enterprise",
     title: "Private Corporates",
     shortTitle: "Corporate",
-    tagline: "Engineering technology ecosystems for modern enterprises.",
+    tagline: "Creating technology ecosystems for modern enterprises.",
     description:
       "Integrated technology capabilities supporting enterprise operations, digital transformation, and scalable business environments.",
     overview:

@@ -63,7 +63,7 @@ export default function MissionVision() {
         <Container>
           <SectionHeading
             title="A Clear Purpose. A Forward-Looking Vision."
-            description="The principles that guide our decisions, shape our solutions and influence the value we aim to create."
+            description="The principles that guide our decisions, shape our solutions and influence the value we aim to deliver."
             align="center"
           />
 

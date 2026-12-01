@@ -179,7 +179,7 @@ export default function CloudSolution() {
               transition={{ duration: 0.6 }}
             >
               <SectionHeading
-                title="Build a More Flexible Digital Foundation."
+                title="A More Flexible Foundation for Your Digital Future."
                 description={cloudService.overview}
               />
 

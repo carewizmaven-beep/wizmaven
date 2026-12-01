@@ -37,6 +37,7 @@ import Enterprise from "./pages/industries/enterprise/Enterprise";
 // Products
 import Products from "./pages/products/Products";
 import SoftwareProducts from "./pages/products/software/SoftwareProducts";
+import PortfolioHardwareProducts from "./pages/products/hardware/HardwareProducts";
 import ProductDetails from "./pages/products/details/ProductDetails";
 
 // Hardware
@@ -136,6 +137,10 @@ function App() {
           <Route
             path="/products/software"
             element={<SoftwareProducts />}
+          />
+          <Route
+            path="/products/hardware"
+            element={<PortfolioHardwareProducts />}
           />
           <Route
             path="/products/details"

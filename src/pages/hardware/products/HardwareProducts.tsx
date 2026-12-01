@@ -51,7 +51,7 @@ export default function HardwareProucts() {
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
-              Back to Hardware
+              Back to Hardware & Infrastructure
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
@@ -93,7 +93,7 @@ export default function HardwareProucts() {
         <Container>
           <SectionHeading
             title="Technology Equipment for Modern Businesses."
-            description="Explore different types of hardware used to build, operate, and maintain business technology environments."
+            description="Explore the hardware that supports, operates and maintains modern business technology environments."
             align="center"
           />
 

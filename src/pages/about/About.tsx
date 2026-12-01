@@ -1,5 +1,3 @@
-import PageHeroArtwork from "../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -27,7 +25,7 @@ const principles = [
     icon: ShieldCheck,
     title: "Reliability",
     description:
-      "Building trust through dependable solutions and a responsible approach to technology.",
+      "Earning trust through dependable solutions and a responsible approach to technology.",
   },
   {
     icon: Workflow,
@@ -41,15 +39,22 @@ const About = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#111827] py-24 text-white sm:py-32 page-hero">
-        <PageHeroArtwork variant="about" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
+      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#111827] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/our-story-hero-background.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          className="absolute inset-0 h-full w-full object-cover object-[70%_center] sm:object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-r from-[#031027]/90 via-[#031027]/65 to-[#031027]/15"
+        />
 
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-cyan-300/10" />
-
-        <Container>
-          <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28">
+          <div className="grid w-full items-start gap-14 lg:grid-cols-[1.15fr_0.85fr]">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -58,13 +63,13 @@ const About = () => {
               
 
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-                Building Technology for a{" "}
+                Technology That Empowers a{" "}
                 <span className="bg-gradient-to-r from-cyan-300 to-cyan-300 bg-clip-text text-transparent">
                   Smarter Tomorrow.
                 </span>
               </h1>
 
-              <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
+              <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-300">
                 {company.positioning}
               </p>
 
@@ -72,7 +77,7 @@ const About = () => {
                 {company.brand.identity}
               </p>
 
-              <div className="mt-9 flex flex-wrap gap-4">
+              <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/about/company"
                   className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-400"
@@ -93,7 +98,7 @@ const About = () => {
 
            
           </div>
-        </Container>
+        </div>
       </section>
 
       {/* Company Overview */}
@@ -153,8 +158,8 @@ const About = () => {
       <section className="bg-slate-50 py-24">
         <Container>
           <SectionHeading
-            title="We Listen Better. Plan Better. Build Better."
-            description="Technology should serve people and business. These habits guide every project we take up."
+            title="We Listen. We Plan. We Deliver."
+            description="Technology should serve people and business. These principles guide every project we undertake."
           />
 
           <div className="mx-auto mt-14 grid max-w-6xl gap-6 md:grid-cols-3">
@@ -205,7 +210,7 @@ const About = () => {
         <Container>
           <SectionHeading
             title="Principles Behind Our Technology Approach."
-            description="The way we think, build and collaborate is shaped by a commitment to purposeful and dependable technology."
+            description="The way we think, collaborate and deliver is grounded in purposeful, dependable technology."
           />
 
           <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -247,7 +252,7 @@ const About = () => {
           <div className="relative mx-auto max-w-6xl">
             <SectionHeading
               title="Where We Are Heading."
-              description="Our next chapter is about going deeper with technology, wider with reach and stronger with people."
+              description="Our next chapter is focused on deepening our technology expertise, expanding our reach and investing in our people."
               align="center"
               light
             />

@@ -121,7 +121,7 @@ const Healthcare = () => {
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Building Connected Healthcare Experiences"
+                title="Connected Healthcare Experiences"
                 description={healthcare.overview}
                 align="left"
               />
@@ -238,7 +238,7 @@ const Healthcare = () => {
           <div className="grid gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Creating a Stronger Technology Foundation"
+                title="A Stronger Healthcare Technology Foundation"
                 description="The right technology approach can help healthcare organizations improve operational visibility, strengthen system reliability, and support better coordination."
                 align="left"
                 light

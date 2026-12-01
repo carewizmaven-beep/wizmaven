@@ -28,7 +28,7 @@ const mobileCapabilities = [
     icon: Smartphone,
     title: "Mobile App Development",
     description:
-      "Build mobile application experiences around your business requirements, users, and product goals.",
+      "Mobile applications tailored to your business requirements, users and product goals.",
   },
   {
     icon: TabletSmartphone,
@@ -76,7 +76,7 @@ const mobileProcess = [
     number: "03",
     title: "Develop",
     description:
-      "We build the application and integrate the required services and functionality.",
+      "We develop the application and integrate the required services and functionality.",
   },
   {
     number: "04",
@@ -183,7 +183,7 @@ export default function MobileAppDevelopment() {
 
               <p className="mt-6 leading-8 text-slate-600">
                 Mobile applications can make services more accessible and
-                create convenient ways for people to interact with your
+                offer convenient ways for people to interact with your
                 business. We focus on practical functionality, thoughtful
                 user experiences, and dependable application foundations.
               </p>
@@ -281,8 +281,8 @@ export default function MobileAppDevelopment() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Create More Connected User Experiences."
-                description="A thoughtfully developed mobile application can make your services easier to access and help create more direct interactions with your users."
+                title="Deliver More Connected User Experiences."
+                description="A thoughtfully developed mobile application can make your services easier to access and enable more direct interactions with your users."
               />
 
               <div className="mt-9 space-y-5">

@@ -27,7 +27,7 @@ const consultingAreas = [
     icon: Target,
     title: "IT Strategy & Planning",
     description:
-      "Build a clear technology roadmap aligned with your business goals, priorities, and long-term vision.",
+      "Develop a clear technology roadmap aligned with your business goals, priorities and long-term vision.",
   },
   {
     icon: Workflow,
@@ -45,7 +45,7 @@ const consultingAreas = [
     icon: TrendingUp,
     title: "IT Optimization",
     description:
-      "Improve technology investments, streamline workflows, and create a more efficient IT environment.",
+      "Improve technology investments, streamline workflows and establish a more efficient IT environment.",
   },
 ];
 
@@ -229,8 +229,8 @@ export default function ITConsulting() {
       <section className="bg-slate-50 py-20 md:py-28">
         <Container>
           <SectionHeading
-            title="Consulting That Creates Direction."
-            description="We help you understand your technology landscape and identify the right opportunities to build a stronger, smarter, and more efficient business."
+            title="Strategic Consulting. Clear Direction."
+            description="We help you understand your technology landscape and identify opportunities to make your business stronger, smarter and more efficient."
             align="center"
           />
 
@@ -279,7 +279,7 @@ export default function ITConsulting() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Build a Stronger Technology Foundation."
+                title="Strengthen Your Technology Foundation."
                 description="A well-planned IT strategy helps your business move beyond short-term fixes and focus on sustainable progress."
               />
 

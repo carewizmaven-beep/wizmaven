@@ -124,7 +124,7 @@ const Education = () => {
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Building Smarter Learning Environments"
+                title="Smarter, More Connected Learning Environments"
                 description={education.overview}
                 align="left"
               />
@@ -146,7 +146,7 @@ const Education = () => {
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
-                We help educational institutions build dependable digital
+                We help educational institutions establish dependable digital
                 foundations through connected systems, modern infrastructure,
                 secure networks, and technology-enabled learning environments.
               </p>
@@ -241,8 +241,8 @@ const Education = () => {
           <div className="grid gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Creating Better Digital Learning Experiences"
-                description="A strong technology foundation helps educational institutions improve connectivity, streamline administration, and create more accessible learning environments."
+                title="Enhancing Digital Learning Experiences"
+                description="A strong technology foundation helps educational institutions improve connectivity, streamline administration and make learning more accessible."
                 align="left"
                 light
               />

@@ -103,7 +103,7 @@ export default function OurTeam() {
             <div>
               <SectionHeading
                 title="Different Perspectives. One Shared Direction."
-                description="At WIZMAVEN Technologies LLP, we believe meaningful technology solutions begin with people who understand challenges, exchange ideas and work towards a common objective."
+                description="At WIZMAVEN, we believe meaningful technology solutions begin with people who understand challenges, exchange ideas and work towards a common objective."
               />
 
               <p className="mt-6 text-base leading-8 text-slate-600">
@@ -130,7 +130,7 @@ export default function OurTeam() {
                 
 
                 <h2 className="text-3xl font-semibold leading-tight md:text-4xl">
-                  Great technology is built through shared thinking.
+                  Great technology starts with shared ideas.
                 </h2>
 
                 <p className="mt-6 leading-8 text-slate-300">
@@ -190,7 +190,7 @@ export default function OurTeam() {
         <Container>
           <SectionHeading
             title="Connected Capabilities. Comprehensive Thinking."
-            description="Our work spans key technology areas that help businesses build, connect and strengthen their digital environments."
+            description="Our work spans key technology areas that help businesses develop, connect and strengthen their digital environments."
             align="center"
           />
 

@@ -42,78 +42,56 @@ export default function Industries() {
   return (
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="page-hero-banner relative isolate aspect-[1672/941] w-full overflow-hidden bg-[#020d22] text-white">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          className="absolute inset-0"
-        >
-        <div className="hero-banner-shift absolute inset-0">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020d22] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
-          src="/images/technology-solutions-across-industries.png"
+          src="/images/industries-hero-background.png"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 h-full w-full object-fill"
+          width={1365}
+          height={768}
+          loading="eager"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        <h1 className="sr-only">Technology Solutions Across Industries.</h1>
-        <p className="sr-only">
-          Every industry has distinct challenges and opportunities. We bring
-          technology, digital capabilities, and IT solutions together to
-          support evolving business requirements.
-        </p>
-
-        <a
-          href="#industry-list"
-          aria-label="Explore Industries"
-          className="absolute left-[4%] top-[72.8%] z-10 h-[max(44px,8.35%)] w-[20.5%] -translate-y-1/2 cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-        />
-        <Link
-          to="/contact"
-          aria-label="Discuss Your Needs"
-          className="absolute left-[26.2%] top-[72.8%] z-10 h-[max(44px,8.35%)] w-[20.2%] -translate-y-1/2 cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
-          <span className="sr-only">Discuss Your Needs</span>
-        </Link>
-
-        <Link
-          to="/industries/banking-finance"
-          aria-label="Explore Banking and Finance"
-          className="absolute left-[53.5%] top-[42%] z-10 h-[40%] w-[8.1%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        <Link
-          to="/industries/education"
-          aria-label="Explore Education"
-          className="absolute left-[62.4%] top-[40.5%] z-10 h-[41%] w-[7.8%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        <Link
-          to="/industries/manufacturing"
-          aria-label="Explore Manufacturing"
-          className="absolute left-[70.4%] top-[40%] z-10 h-[42%] w-[7.8%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        <Link
-          to="/industries/healthcare"
-          aria-label="Explore Healthcare"
-          className="absolute left-[78.7%] top-[39%] z-10 h-[42%] w-[7.8%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        <Link
-          to="/industries/retail"
-          aria-label="Explore Retail"
-          className="absolute left-[85.6%] top-[40.5%] z-10 h-[41%] w-[6.4%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        <Link
-          to="/industries/enterprise"
-          aria-label="Explore Enterprises"
-          className="absolute left-[92.5%] top-[43%] z-10 h-[38%] w-[4.4%] -translate-y-1/2 rounded-lg hover:bg-cyan-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
-        />
-        </div>
+          <div className="max-w-2xl">
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              Technology Solutions Across{" "}
+              <span className="text-cyan-300">Industries.</span>
+            </h1>
+            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
+              Every industry has distinct challenges and opportunities. We
+              bring technology, digital capabilities, and IT solutions together
+              to support evolving business requirements.
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#industry-list"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
+                Explore Industries
+                <ArrowRight size={18} />
+              </a>
+              <Link
+                to="/contact"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
+                Discuss Your Needs
+                <ArrowRight size={18} />
+              </Link>
+            </div>
+          </div>
         </motion.div>
       </section>
       {/* Industries Grid */}
       <section id="industry-list" className="py-24 md:py-32">
         <Container>
           <SectionHeading
-            title="Technology Built Around Industry Needs"
+            title="Technology Tailored to Every Industry."
             description="Explore the sectors we support with adaptable technology solutions, digital capabilities, and business-focused IT services."
           />
 
@@ -236,7 +214,7 @@ export default function Industries() {
                 {
                   icon: ShieldCheck,
                   title: "Evolve",
-                  description: "Build adaptable and dependable environments.",
+                  description: "Adaptable, dependable environments designed for evolving needs.",
                 },
               ].map((item) => {
                 const Icon = item.icon;

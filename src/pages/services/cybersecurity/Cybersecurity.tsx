@@ -220,7 +220,7 @@ export default function Cybersecurity() {
                     <LockKeyhole size={20} />
                   </div>
                   <span className="font-semibold text-slate-800">
-                    Protection built into technology decisions
+                    Make security an integral part of every technology decision
                   </span>
                 </div>
               </div>
@@ -283,7 +283,7 @@ export default function Cybersecurity() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Build a More Security-Conscious Environment."
+                title="Foster a More Security-Conscious Organization."
                 description="Security is an ongoing business consideration. A structured approach helps organizations understand risks and make more informed technology decisions."
               />
 

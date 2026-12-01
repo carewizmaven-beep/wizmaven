@@ -1,43 +1,43 @@
 
 export const company = {
-  name: "WIZMAVEN Technologies LLP",
+  name: "WIZMAVEN",
 
   brand: {
     name: "WIZMAVEN",
     identity: "Technologies LLP",
-    tagline: "From Concept to Creation.",
+    tagline: "From Insight to Lasting Impact.",
   },
 
   positioning:
-    "We manage infrastructure implementations, migrations, development, consolidations and technology refreshes with proven methodologies that deliver high-quality, cost-effective solutions in support of your business strategy.",
+    "We manage infrastructure deployments, migrations, development, consolidations and technology refreshes through proven methodologies—delivering high-quality, cost-effective solutions aligned with your business strategy.",
 
   overview: {
     eyebrow: "WHO WE ARE",
     heading: "IT Solutions Since 2018.",
     description:
-      "WIZMAVEN Technologies LLP is an IT solutions company helping organisations automate, scale and save through innovative, cost-effective technology.",
+      "WIZMAVEN helps organisations automate processes, scale operations and reduce costs through innovative, cost-effective technology solutions.",
     secondaryDescription:
-      "Our young, dynamic team brings experience across varied industry verticals and both IT and business processes, so every solution is designed to improve efficiency, productivity and cost.",
+      "Our young, dynamic team combines experience across diverse industries, IT and business processes to deliver solutions that enhance efficiency, productivity and cost-effectiveness.",
   },
 
   vision: {
     eyebrow: "OUR VISION",
-    heading: "Meet the Needs of Every Industry.",
+    heading: "Technology for Every Industry. Progress for Every Business.",
     description:
-      "Build a strong working environment that brings people together across boundaries, meets the needs of every industry vertical, creates employment and develops talent, with a strong will to win in the marketplace.",
+      "We aspire to foster a collaborative environment that brings people together across boundaries, meets the needs of every industry, creates employment and develops talent—with a strong drive to succeed in the marketplace.",
   },
 
   mission: {
     eyebrow: "OUR MISSION",
     heading: "Innovative IT Solutions. Lasting Customer Relationships.",
     description:
-      "Deliver innovative IT solutions that combine the latest technology and performance with substantial cost savings, building successful customer relationships and a sustained leadership position in IT services.",
+      "We deliver innovative IT solutions that pair advanced technology and strong performance with meaningful cost savings, foster lasting customer relationships and strengthen our position in IT services.",
   },
 
   aim: {
     heading: "The Right Solution. Integrity. Accountability.",
     description:
-      "Work together for quality of solution and service, earning customer confidence through the Right Solution, Integrity and Accountability.",
+      "We work together to deliver quality solutions and services, earning customer confidence through the right solutions, integrity and accountability.",
   },
 
   purpose: {
@@ -50,13 +50,13 @@ export const company = {
     {
       title: "Right Solution",
       description:
-        "Understand each requirement and deliver the solution that best fits the need.",
+        "Listen closely to every requirement and deliver the solution best suited to your needs.",
       icon: "target",
     },
     {
       title: "Integrity",
       description:
-        "Build lasting customer relationships through honest and dependable work.",
+        "Earn lasting customer trust through honest advice and dependable delivery.",
       icon: "shield-check",
     },
     {
@@ -68,19 +68,19 @@ export const company = {
     {
       title: "People First",
       description:
-        "Create employment, develop talent and bring people together across boundaries.",
+        "Expand employment opportunities, develop talent and bring people together across boundaries.",
       icon: "users",
     },
     {
       title: "Innovation",
       description:
-        "Apply the latest technology to create practical solutions for customers.",
+        "Apply the latest technology to deliver practical solutions for our customers.",
       icon: "lightbulb",
     },
     {
       title: "Cost Efficiency",
       description:
-        "Combine technology and performance with substantial cost savings.",
+        "Pair strong technology performance with substantial cost savings.",
       icon: "circle-dollar-sign",
     },
   ],
@@ -97,9 +97,9 @@ export const company = {
         "Design right-sized, scalable and cost-effective solutions with clear scope, SLAs, risks and timelines.",
     },
     {
-      title: "Build Better",
+      title: "Deliver Better",
       description:
-        "Deploy, integrate, train and support with ownership, prioritising quality and long-term customer confidence.",
+        "Deliver, integrate, train and support with ownership—prioritising quality and lasting customer confidence.",
     },
   ],
 
@@ -200,7 +200,7 @@ export const company = {
 
   capabilities: [
     {
-      title: "Software Engineering",
+      title: "Software Development",
       description:
         "Designing and developing software solutions aligned with business requirements.",
     },
@@ -260,7 +260,7 @@ export const company = {
     },
     {
       step: "03",
-      title: "Engineer",
+      title: "Develop",
       description:
         "Develop and integrate solutions with a focus on quality and functionality.",
     },

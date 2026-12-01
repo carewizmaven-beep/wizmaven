@@ -118,7 +118,7 @@ const Retail = () => {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Building Connected and Customer-Centric Retail Experiences."
+                title="Connected, Customer-Centric Retail Experiences."
                 align="left"
               />
             </div>
@@ -216,7 +216,7 @@ const Retail = () => {
           <div className="relative grid gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Creating Value Beyond the Point of Sale."
+                title="Technology That Delivers Value Beyond the Point of Sale."
                 description="A connected technology foundation helps retail businesses improve customer experiences, strengthen operations and make informed decisions."
                 align="left"
                 light

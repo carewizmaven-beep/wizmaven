@@ -18,6 +18,10 @@
 
   font-optical-sizing: auto;
   scroll-behavior: smooth;
+  --section-space-y: 3.5rem;
+  --section-space-y-wide: 4.5rem;
+  --card-grid-gap: 1.5rem;
+  --section-content-gap: 2.5rem;
 }
 
 * {
@@ -78,43 +82,94 @@ svg {
   background: #0891b2;
 }
 
-/* Compact shared section spacing */
-[class~="py-24"] {
-  padding-top: 3.5rem !important;
-  padding-bottom: 3.5rem !important;
-}
-
-[class~="lg:py-32"] {
-  padding-top: 4.5rem !important;
-  padding-bottom: 4.5rem !important;
-}
-
-[class~="py-20"] {
-  padding-top: 3.5rem !important;
-  padding-bottom: 3.5rem !important;
-}
-
-[class~="lg:py-24"] {
-  padding-top: 4rem !important;
-  padding-bottom: 4rem !important;
-}
-
-[class~="mt-14"] {
-  margin-top: 2.25rem !important;
-}
-
-[class~="mt-16"] {
-  margin-top: 2.5rem !important;
+/* Shared spacing across page sections and card grids */
+[class~="py-20"],
+[class~="py-24"],
+[class~="py-28"],
+[class~="py-32"] {
+  padding-block: var(--section-space-y) !important;
 }
 
 [class~="mt-12"] {
   margin-top: 2rem !important;
 }
 
-.site-main
-  > :is(main, div)
-  > section:first-child[class~="text-white"]:not(.page-hero-banner) {
-  padding-top: 1rem !important;
+[class~="mt-14"],
+[class~="mt-16"] {
+  margin-top: var(--section-content-gap) !important;
+}
+
+.site-main section .grid[class~="gap-5"],
+.site-main section .grid[class~="gap-6"],
+.site-main section .grid[class~="gap-7"],
+.site-main section .grid[class~="gap-8"] {
+  gap: var(--card-grid-gap) !important;
+}
+
+@media (min-width: 640px) {
+  [class~="sm:py-20"],
+  [class~="sm:py-24"],
+  [class~="sm:py-28"],
+  [class~="sm:py-32"] {
+    padding-block: var(--section-space-y-wide) !important;
+  }
+
+}
+
+@media (min-width: 768px) {
+  [class~="md:py-20"],
+  [class~="md:py-24"],
+  [class~="md:py-28"],
+  [class~="md:py-32"] {
+    padding-block: var(--section-space-y-wide) !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  [class~="lg:py-20"],
+  [class~="lg:py-24"],
+  [class~="lg:py-28"],
+  [class~="lg:py-32"] {
+    padding-block: var(--section-space-y-wide) !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  [class~="xl:py-20"],
+  [class~="xl:py-24"],
+  [class~="xl:py-28"],
+  [class~="xl:py-32"] {
+    padding-block: var(--section-space-y-wide) !important;
+  }
+}
+
+.page-hero {
+  min-height: 31.25rem;
+  padding-top: 6rem !important;
+  padding-bottom: 3rem !important;
+}
+
+.page-hero > div[class*="max-w-"] {
+  max-width: 80rem !important;
+  padding-inline: 1.5rem !important;
+}
+
+@media (min-width: 640px) {
+  .page-hero {
+    min-height: 35rem;
+    padding-top: 7rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+
+  .page-hero > div[class*="max-w-"] {
+    padding-inline: 2rem !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-hero {
+    aspect-ratio: 2 / 1;
+  }
 }
 
 .site-main > :is(main, div) > section:first-child[class~="text-white"] h1 {

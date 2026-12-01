@@ -47,14 +47,7 @@ export default function HardwareProducts() {
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div>
-              <motion.span
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                className="inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300"
-              >
-                Hardware Products
-              </motion.span>
+             
 
               <motion.h1
                 initial={{ opacity: 0, y: 25 }}
@@ -102,37 +95,7 @@ export default function HardwareProducts() {
               </motion.div>
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8 }}
-              className="relative mx-auto flex aspect-square w-full max-w-md items-center justify-center"
-            >
-              <div className="absolute inset-8 rounded-full border border-cyan-300/20" />
-              <div className="absolute inset-16 rounded-full border border-blue-400/20" />
-              <div className="absolute inset-24 rounded-full border border-cyan-300/20" />
-              <div className="absolute h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl" />
-
-              <div className="relative flex h-44 w-44 items-center justify-center rounded-[2rem] border border-cyan-300/30 bg-gradient-to-br from-slate-800 to-slate-950 shadow-[0_0_80px_rgba(6,182,212,0.15)]">
-                <Cpu
-                  size={88}
-                  strokeWidth={1}
-                  className="text-cyan-300"
-                />
-              </div>
-
-              <div className="absolute right-8 top-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <Network size={27} className="text-blue-300" />
-              </div>
-
-              <div className="absolute bottom-12 left-5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <HardDrive size={27} className="text-cyan-300" />
-              </div>
-
-              <div className="absolute bottom-8 right-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <ShieldCheck size={27} className="text-cyan-300" />
-              </div>
-            </motion.div>
+            
           </div>
         </Container>
       </section>
@@ -142,7 +105,7 @@ export default function HardwareProducts() {
         <Container>
           <SectionHeading
             title="Hardware Categories"
-            description="Discover essential hardware categories designed to build capable, connected, and dependable IT environments."
+            description="Discover essential hardware categories for capable, connected and dependable IT environments."
           />
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

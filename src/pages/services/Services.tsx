@@ -9,7 +9,6 @@ import {
   CodeXml,
   Headphones,
   Network,
-  Settings,
   ShieldCheck,
   Smartphone,
   Sparkles,
@@ -30,14 +29,6 @@ const iconMap: Record<string, React.ElementType> = {
   cybersecurity: ShieldCheck,
   "technical-support": Headphones,
 };
-
-const heroServices = [
-  { icon: Cloud, label: "Cloud Solutions" },
-  { icon: ShieldCheck, label: "Cybersecurity" },
-  { icon: CodeXml, label: "Custom Software" },
-  { icon: Headphones, label: "IT Consulting" },
-  { icon: Settings, label: "Digital Transformation" },
-];
 
 const serviceBenefits = [
   {
@@ -64,112 +55,48 @@ const Services = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="page-hero-banner relative isolate overflow-hidden bg-[#071426] text-white">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/technology-solutions-hero-background.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="relative hidden aspect-[1672/941] w-full lg:block"
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
-          <div className="hero-banner-shift absolute inset-0">
-            <img
-              src="/images/technology-solutions-business-growth.png"
-              alt=""
-              aria-hidden="true"
-              className="hero-banner-image absolute inset-0 h-full w-full object-fill"
-            />
-            <div
-              aria-hidden="true"
-              className="hero-banner-sweep pointer-events-none absolute inset-y-0 left-[-30%] z-[1] w-[28%] rotate-12 bg-gradient-to-r from-transparent via-cyan-200/10 to-transparent"
-            />
-
-            <h1 className="sr-only">
-              Technology Solutions Built Around Your Business
-            </h1>
-            <p className="sr-only">
-              From strategic IT consulting to custom software, cloud
-              infrastructure and cybersecurity, explore technology services
-              designed to help businesses evolve with confidence.
-            </p>
-
-            <a
-              href="#all-services"
-              aria-label="Explore Our Services"
-              className="absolute bottom-[27.8%] left-[4.1%] z-10 h-[7.9%] w-[21.6%] cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            />
-            <RequestQuoteButton className="absolute bottom-[27.8%] left-[27.7%] z-10 h-[7.9%] w-[19.6%] cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
-              <span className="sr-only">Request a Quote</span>
-            </RequestQuoteButton>
-          </div>
-        </motion.div>
-
-        <div className="relative overflow-hidden px-6 pt-4 pb-12 sm:px-8 sm:pb-16 lg:hidden">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-28 top-0 h-80 w-80 rounded-full bg-cyan-500/20 blur-[100px]"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -bottom-40 -left-28 h-80 w-80 rounded-full bg-blue-600/20 blur-[100px]"
-          />
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65 }}
-            className="relative mx-auto max-w-2xl"
-          >
-            <div className="mb-5 h-1 w-20 bg-cyan-400" />
-            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl">
-              <span className="text-cyan-400"># </span>
-              Technology Solutions
-              <span className="mt-1 block">
-                Built Around{" "}
-                <span className="text-cyan-400">Your Business.</span>
+          <div className="max-w-2xl">
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              Technology Solutions{" "}
+              <span className="text-cyan-300">
+                Designed Around Your Business.
               </span>
             </h1>
-
-            <p className="mt-6 max-w-xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
+            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
               From strategic IT consulting to custom software, cloud
               infrastructure and cybersecurity, explore technology services
               designed to help businesses evolve with confidence.
             </p>
-
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#all-services"
-                className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-4 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 sm:px-7"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 Explore Our Services
                 <ArrowRight size={18} />
               </a>
-
-              <RequestQuoteButton className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full border border-cyan-400 px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 sm:px-7">
+              <RequestQuoteButton className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
                 Request a Quote
                 <ArrowRight size={18} />
               </RequestQuoteButton>
             </div>
-
-            <div className="mt-9 grid grid-cols-3 gap-y-6 border-t border-cyan-400/30 pt-6 sm:grid-cols-5 sm:gap-4">
-              {heroServices.map(({ icon: Icon, label }, index) => (
-                <motion.div
-                  key={label}
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: 0.2 + index * 0.08 }}
-                  className="flex flex-col items-center gap-2 text-center text-xs font-medium text-slate-200 sm:text-sm"
-                >
-                  <Icon
-                    size={30}
-                    strokeWidth={1.8}
-                    className="text-cyan-400"
-                  />
-                  <span>{label}</span>
-                </motion.div>
-              ))}
-            </div>
-          </motion.div>
-        </div>
+          </div>
+        </motion.div>
       </section>
 
       {/* Introduction */}
@@ -315,7 +242,7 @@ const Services = () => {
               },
               {
                 number: "03",
-                title: "Build",
+                title: "Develop",
                 description:
                   "Deploy resources, provide training and integrate components.",
               },

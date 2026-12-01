@@ -52,7 +52,7 @@ const Manufacturing = () => {
             
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-7xl">
-              Engineering Smarter
+              Modernizing
               <span className="block bg-gradient-to-r from-cyan-300 to-cyan-300 bg-clip-text text-transparent">
                 Manufacturing Operations.
               </span>
@@ -142,7 +142,7 @@ const Manufacturing = () => {
               </div>
 
               <h3 className="text-2xl font-semibold text-slate-900">
-                Building Connected Industrial Environments
+                Connected Technology for Industrial Operations
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
@@ -160,7 +160,7 @@ const Manufacturing = () => {
         <Container>
           <SectionHeading
             title="Addressing Modern Manufacturing Challenges"
-            description="Manufacturing environments depend on reliable systems, connected operations, and efficient information flow. Technology limitations can create operational complexity and affect productivity."
+            description="Manufacturing environments depend on reliable systems, connected operations and efficient information flow. Technology limitations can introduce complexity and affect productivity."
           />
 
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -241,8 +241,8 @@ const Manufacturing = () => {
           <div className="grid gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Building More Efficient Industrial Operations"
-                description="A dependable technology ecosystem can help manufacturing organizations improve coordination, strengthen system reliability, and create a more connected operational environment."
+                title="Improving Efficiency Across Industrial Operations"
+                description="A dependable technology ecosystem can help manufacturing organizations improve coordination, strengthen system reliability and support more connected operations."
                 align="left"
                 light
               />

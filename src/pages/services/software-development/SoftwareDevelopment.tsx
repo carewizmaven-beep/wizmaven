@@ -28,7 +28,7 @@ const developmentAreas = [
     icon: Code2,
     title: "Custom Software Development",
     description:
-      "Purpose-built software solutions designed around your business workflows, requirements, and objectives.",
+      "Custom software solutions tailored to your workflows, requirements and business objectives.",
   },
   {
     icon: Layers3,
@@ -46,7 +46,7 @@ const developmentAreas = [
     icon: Workflow,
     title: "System Integration",
     description:
-      "Connect applications and business systems to create smoother workflows and a more unified technology environment.",
+      "Connect applications and business systems to streamline workflows and unify your technology environment.",
   },
 ];
 
@@ -76,7 +76,7 @@ const developmentProcess = [
     number: "03",
     title: "Develop",
     description:
-      "We build the solution with a focus on functionality, quality, performance, and security.",
+      "We develop each solution with a focus on functionality, quality, performance and security.",
   },
   {
     number: "04",
@@ -177,12 +177,12 @@ export default function SoftwareDevelopment() {
               transition={{ duration: 0.6 }}
             >
               <SectionHeading
-                title="Software Built Around the Way Your Business Works."
+                title="Software Designed Around the Way Your Business Works."
                 description={softwareService.overview}
               />
 
               <p className="mt-6 leading-8 text-slate-600">
-                We focus on understanding the problem before building the
+                We focus on understanding the problem before designing the
                 solution. From planning and design to development and
                 deployment, our approach keeps your business requirements
                 at the center of every decision.
@@ -232,7 +232,7 @@ export default function SoftwareDevelopment() {
         <Container>
           <SectionHeading
             title="Software Solutions for Real Business Needs."
-            description="From custom applications to connected enterprise systems, we focus on building technology that solves practical problems and supports business operations."
+            description="From custom applications to connected enterprise systems, we deliver technology that addresses practical challenges and supports business operations."
             align="center"
           />
 
@@ -309,7 +309,7 @@ export default function SoftwareDevelopment() {
                 
 
                 <h3 className="text-3xl font-bold leading-snug">
-                  Built for reliability. Designed for evolution.
+                  Reliable by Design. Ready to Evolve.
                 </h3>
 
                 <p className="mt-5 leading-8 text-slate-300">

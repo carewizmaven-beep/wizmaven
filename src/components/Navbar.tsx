@@ -14,7 +14,14 @@ import {
   navigation,
   contactNavigation,
 } from "../data/navigation";
+import type { NavItem } from "../data/navigation";
 import { useTalkModal } from "./TalkModalContext";
+
+const isNavItemActive = (item: NavItem, pathname: string): boolean =>
+  item.path === pathname ||
+  Boolean(
+    item.children?.some((child) => isNavItemActive(child, pathname))
+  );
 
 export default function Navbar() {
   const { openTalkModal } = useTalkModal();
@@ -73,7 +80,7 @@ export default function Navbar() {
         {/* LOGO - LEFT SIDE */}
         <Link
           to="/"
-          aria-label="WIZMAVEN Technologies LLP Home"
+          aria-label="WIZMAVEN Home"
           className="flex shrink-0 items-center"
         >
           <img
@@ -124,10 +131,7 @@ export default function Navbar() {
                     to={item.path}
                     className={({ isActive }) =>
                       `rounded-l-lg py-2.5 pl-2.5 pr-1 text-sm font-semibold transition-colors xl:pl-3 ${
-                        isActive ||
-                        item.children?.some(
-                          (child) => location.pathname === child.path
-                        )
+                        isActive || isNavItemActive(item, location.pathname)
                           ? "text-cyan-300"
                           : "text-slate-300 hover:text-cyan-300"
                       }`
@@ -155,7 +159,7 @@ export default function Navbar() {
 
                 {/* DROPDOWN */}
                 {isOpen && (
-                  <div className="absolute right-0 top-full z-[1100] mt-3 w-72 overflow-hidden rounded-xl border border-white/10 bg-slate-900 p-2 shadow-2xl shadow-black/40">
+                  <div className="absolute right-0 top-full z-[1100] mt-3 max-h-[75vh] w-72 overflow-y-auto rounded-xl border border-white/10 bg-slate-900 p-2 shadow-2xl shadow-black/40">
                     <div className="px-3 py-2">
                       <p className="text-xs font-bold uppercase tracking-wider text-cyan-300">
                         {item.label}
@@ -170,19 +174,41 @@ export default function Navbar() {
                     <div className="my-1 border-t border-white/10" />
 
                     {item.children?.map((child) => (
-                      <NavLink
-                        key={child.path}
-                        to={child.path}
-                        className={({ isActive }) =>
-                          `block rounded-lg px-3 py-2.5 text-sm transition-colors ${
-                            isActive
-                              ? "bg-cyan-400/10 font-semibold text-cyan-300"
-                              : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
-                          }`
-                        }
-                      >
-                        {child.label}
-                      </NavLink>
+                      <div key={child.path}>
+                        <NavLink
+                          to={child.path}
+                          className={({ isActive }) =>
+                            `block rounded-lg px-3 py-2.5 text-sm transition-colors ${
+                              isActive ||
+                              isNavItemActive(child, location.pathname)
+                                ? "bg-cyan-400/10 font-semibold text-cyan-300"
+                                : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
+                            }`
+                          }
+                        >
+                          {child.label}
+                        </NavLink>
+
+                        {child.children?.length ? (
+                          <div className="mb-1 ml-3 border-l border-cyan-400/20 pl-2">
+                            {child.children.map((nestedChild) => (
+                              <NavLink
+                                key={nestedChild.path}
+                                to={nestedChild.path}
+                                className={({ isActive }) =>
+                                  `block rounded-lg px-2 py-2 text-sm transition-colors ${
+                                    isActive
+                                      ? "bg-cyan-400/10 font-semibold text-cyan-300"
+                                      : "text-slate-400 hover:bg-white/5 hover:text-cyan-300"
+                                  }`
+                                }
+                              >
+                                {nestedChild.label}
+                              </NavLink>
+                            ))}
+                          </div>
+                        ) : null}
+                      </div>
                     ))}
                   </div>
                 )}
@@ -253,7 +279,7 @@ export default function Navbar() {
                       to={item.path}
                       className={({ isActive }) =>
                         `flex-1 px-4 py-3 text-sm font-semibold transition-colors ${
-                          isActive
+                          isActive || isNavItemActive(item, location.pathname)
                             ? "text-cyan-300"
                             : "text-slate-300 hover:text-cyan-300"
                         }`
@@ -281,19 +307,41 @@ export default function Navbar() {
                   {isOpen && (
                     <div className="ml-4 border-l border-cyan-400/30 pb-2 pl-3">
                       {item.children?.map((child) => (
-                        <NavLink
-                          key={child.path}
-                          to={child.path}
-                          className={({ isActive }) =>
-                            `block rounded-lg px-4 py-2.5 text-sm transition-colors ${
-                              isActive
-                                ? "font-semibold text-cyan-300"
-                                : "text-slate-400 hover:text-cyan-300"
-                            }`
-                          }
-                        >
-                          {child.label}
-                        </NavLink>
+                        <div key={child.path}>
+                          <NavLink
+                            to={child.path}
+                            className={({ isActive }) =>
+                              `block rounded-lg px-4 py-2.5 text-sm transition-colors ${
+                                isActive ||
+                                isNavItemActive(child, location.pathname)
+                                  ? "font-semibold text-cyan-300"
+                                  : "text-slate-400 hover:text-cyan-300"
+                              }`
+                            }
+                          >
+                            {child.label}
+                          </NavLink>
+
+                          {child.children?.length ? (
+                            <div className="mb-1 ml-3 border-l border-cyan-400/20 pl-2">
+                              {child.children.map((nestedChild) => (
+                                <NavLink
+                                  key={nestedChild.path}
+                                  to={nestedChild.path}
+                                  className={({ isActive }) =>
+                                    `block rounded-lg px-3 py-2 text-sm transition-colors ${
+                                      isActive
+                                        ? "font-semibold text-cyan-300"
+                                        : "text-slate-500 hover:text-cyan-300"
+                                    }`
+                                  }
+                                >
+                                  {nestedChild.label}
+                                </NavLink>
+                              ))}
+                            </div>
+                          ) : null}
+                        </div>
                       ))}
                     </div>
                   )}

@@ -25,49 +25,53 @@ const Products = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="page-hero-banner relative isolate aspect-[1672/941] w-full overflow-hidden bg-[#071426] text-white">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/technology-portfolio-hero-background.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          loading="eager"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="absolute inset-0"
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
-          <div className="hero-banner-shift absolute inset-0">
-            <img
-              src="/images/technology-that-works-for-business.png"
-              alt=""
-              aria-hidden="true"
-              className="absolute inset-0 h-full w-full object-fill"
-            />
-            <div
-              aria-hidden="true"
-              className="hero-banner-sweep pointer-events-none absolute inset-y-0 left-[-30%] z-[1] w-[28%] rotate-12 bg-gradient-to-r from-transparent via-cyan-200/10 to-transparent"
-            />
-
-            <a
-              href="#product-categories"
-              aria-label={productsSection.primaryCta.label}
-              className="absolute left-[3.9%] top-[67.5%] z-10 h-[max(44px,8.1%)] w-[19.4%] -translate-y-1/2 cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            />
-            <Link
-              to={productsSection.secondaryCta.route}
-              aria-label={productsSection.secondaryCta.label}
-              className="absolute left-[24.7%] top-[67.5%] z-10 h-[max(44px,8.1%)] w-[22.2%] -translate-y-1/2 cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_24px_rgba(34,211,238,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            >
-              <span className="sr-only">
+          <div className="max-w-2xl">
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              {productsSection.title}
+            </h1>
+            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
+              {productsSection.description}
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#product-categories"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
+                {productsSection.primaryCta.label}
+                <ArrowRight size={18} />
+              </a>
+              <Link
+                to={productsSection.secondaryCta.route}
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
                 {productsSection.secondaryCta.label}
-              </span>
-            </Link>
+                <ArrowRight size={18} />
+              </Link>
+            </div>
           </div>
         </motion.div>
-
-        <h1 className="sr-only">{productsSection.title}</h1>
-        <p className="sr-only">{productsSection.description}</p>
       </section>
 
       {/* Product Categories */}
       <section id="product-categories" className="py-24">
         <Container>
+
           <SectionHeading
             title="Technology Solutions for Every Business Need."
             description="Explore our software and hardware offerings, designed to support business operations, digital capabilities and technology infrastructure."
@@ -146,7 +150,7 @@ const Products = () => {
       <section className="bg-slate-50 py-24">
         <Container>
           <SectionHeading
-            title="Purpose-Built Solutions. Practical Business Value."
+            title="Solutions Tailored to Your Business. Value That Matters."
             description="Discover products and technology offerings developed to address real business requirements."
           />
 
@@ -224,7 +228,7 @@ const Products = () => {
             <div>
               <SectionHeading
                 title="More Than Products. A Foundation for Progress."
-                description="We focus on aligning technology choices with practical business needs, creating solutions that support reliability, integration and long-term growth."
+                description="We align technology choices with practical business needs, delivering solutions that support reliability, integration and long-term growth."
                 align="left"
               />
 
@@ -232,7 +236,7 @@ const Products = () => {
                 to="/about/why-us"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:gap-3"
               >
-                Discover Why YANTREVO
+                Discover Why WIZMAVEN
                 <ArrowRight size={18} />
               </Link>
             </div>

@@ -52,7 +52,7 @@ export default function HardwareCategories() {
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
-              Back to Hardware
+              Back to Hardware & Infrastructure
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
@@ -66,7 +66,7 @@ export default function HardwareCategories() {
 
             <p className="mt-5 max-w-2xl leading-8 text-slate-400">
               Explore the different technology areas that help organizations
-              build and maintain their business IT environments.
+              establish and maintain their business IT environments.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

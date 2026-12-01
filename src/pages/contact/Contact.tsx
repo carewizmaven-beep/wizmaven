@@ -1,5 +1,3 @@
-import PageHeroArtwork from "../../components/PageHeroArtwork";
-
 import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import {
@@ -37,10 +35,10 @@ const contactDetails = [
   },
   {
     icon: MapPin,
-    title: "Our Location",
+    title: "Visit Our Office",
     value:
-      "Plot No. 113, 31, 34/433, Office No. 24, Veer Savarkar Block, Main Road, Vikash Marg, New Delhi, East Delhi, DL 110092",
-    description: "Corporate Office",
+      "Office No. 722, Galaxy Diamond Plaza,\nSector 4, Greater Noida West,\nUttar Pradesh, India.",
+    description: "Let's Meet & Connect.",
     href: "",
   },
 ];
@@ -109,37 +107,40 @@ ${formData.message}`
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#071426] pb-24 pt-32 text-white md:pb-32 md:pt-40 page-hero">
-        <PageHeroArtwork variant="contact" />
-        <div className="absolute inset-0 -z-10">
-          <div className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-cyan-500/15 blur-[120px]" />
-          <div className="absolute -bottom-52 -left-32 h-[450px] w-[450px] rounded-full bg-blue-600/20 blur-[120px]" />
-          <div className="absolute inset-0 opacity-[0.08] [background-image:linear-gradient(rgba(255,255,255,0.3)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.3)_1px,transparent_1px)] [background-size:55px_55px]" />
-        </div>
-
-        <Container>
+      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/contact-hero-background.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          className="absolute inset-0 h-full w-full object-cover object-[72%_center] sm:object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-r from-[#031027]/45 via-[#031027]/20 to-transparent"
+        />
+        <div className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            className="mx-auto max-w-4xl text-center"
+            className="max-w-2xl"
           >
-            
-
-            <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-7xl">
-              Let's Build
+            <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              Let's Shape What's Next
               <span className="block bg-gradient-to-r from-cyan-300 via-blue-300 to-cyan-300 bg-clip-text text-transparent">
                 Something Meaningful.
               </span>
             </h1>
 
-            <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
+            <p className="mt-4 max-w-xl text-base leading-8 text-slate-300 md:text-lg">
               Have a challenge to solve or an idea to bring to life? Connect
-              with WIZMAVEN Technologies LLP and discuss how our IT solutions
+              with WIZMAVEN and discuss how our IT solutions
               can support your business.
             </p>
 
-            <div className="mt-9 flex flex-wrap justify-center gap-4">
+            <div className="mt-7 flex flex-wrap gap-3">
               <Button to="#contact-form" variant="primary" showArrow>
                 Start a Conversation
               </Button>
@@ -154,7 +155,7 @@ ${formData.message}`
               </Button>
             </div>
           </motion.div>
-        </Container>
+        </div>
       </section>
 
       {/* Contact Information */}
@@ -166,7 +167,7 @@ ${formData.message}`
             align="center"
           />
 
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
+          <div className="mt-14 grid items-start gap-6 md:grid-cols-3">
             {contactDetails.map((item, index) => {
               const Icon = item.icon;
 
@@ -187,13 +188,37 @@ ${formData.message}`
                     {item.title}
                   </h3>
 
-                  <p className="mt-2 font-semibold text-cyan-700">
-                    {item.value}
-                  </p>
+                  {item.title === "Visit Our Office" ? (
+                    <>
+                      <p className="mt-2 font-semibold text-cyan-700">
+                        {item.description}
+                      </p>
 
-                  <p className="mt-3 text-sm leading-7 text-slate-500">
-                    {item.description}
-                  </p>
+                      <p className="mt-4 text-sm font-bold tracking-wide text-slate-900">
+                        WIZMAVEN
+                      </p>
+
+                      <p className="mt-3 flex items-start gap-2 text-sm leading-7 text-slate-600">
+                        <MapPin
+                          size={18}
+                          aria-hidden="true"
+                          className="mt-1 shrink-0 text-cyan-700"
+                        />
+                        <span className="whitespace-pre-line">{item.value}</span>
+                      </p>
+
+                    </>
+                  ) : (
+                    <>
+                      <p className="mt-2 font-semibold text-cyan-700">
+                        {item.value}
+                      </p>
+
+                      <p className="mt-3 text-sm leading-7 text-slate-500">
+                        {item.description}
+                      </p>
+                    </>
+                  )}
 
                   {item.href && (
                     <a
@@ -207,6 +232,21 @@ ${formData.message}`
               );
             })}
           </div>
+
+          <div className="mt-8 w-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <iframe
+              title="Map showing Galaxy Diamond Plaza, Sector 4, Greater Noida West"
+              src="https://www.google.com/maps?q=Galaxy+Diamond+Plaza%2C+Sector+4%2C+Greater+Noida+West%2C+Uttar+Pradesh%2C+India&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+              className="block h-64 w-full border-0 sm:h-80"
+            />
+          </div>
+
+          <p className="mt-2 text-xs leading-5 text-slate-500">
+            Map shows the location of Galaxy Diamond Plaza.
+          </p>
         </Container>
       </section>
 

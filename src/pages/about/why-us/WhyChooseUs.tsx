@@ -114,12 +114,12 @@ export default function WhyChooseUs() {
           <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
             <div>
               <SectionHeading
-                title="Technology Should Create Real Business Value."
-                description="At WIZMAVEN Technologies LLP, we believe technology should do more than solve immediate problems. It should create opportunities for improvement, efficiency and sustainable progress."
+                title="Technology Should Deliver Lasting Business Value."
+                description="At WIZMAVEN, we believe technology should do more than solve immediate problems. It should unlock opportunities to improve efficiency and achieve sustainable progress."
               />
 
               <p className="mt-6 text-base leading-8 text-slate-600">
-                We listen to your goals, plan a right-sized approach and build
+                We listen to your goals, plan a right-sized approach and deliver
                 with ownership, drawing on experience across IT and business
                 processes.
               </p>
@@ -160,7 +160,7 @@ export default function WhyChooseUs() {
                   </h2>
 
                   <p className="mt-6 text-base leading-8 text-slate-300">
-                    We combine thoughtful engineering with an understanding
+                    We combine technical expertise with an understanding
                     of business needs to shape technology solutions that
                     support progress.
                   </p>

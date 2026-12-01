@@ -84,7 +84,7 @@ const hardwareSolutions = [
     number: "06",
     title: "Workplace Hardware Solutions",
     description:
-      "Hardware and peripheral equipment that helps create functional and productive business workspaces.",
+      "Hardware and peripheral equipment that support functional, productive business workspaces.",
     features: [
       "Monitors and display equipment",
       "Printers and peripherals",
@@ -123,11 +123,11 @@ export default function HardwareSolutions() {
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
-              Back to Hardware
+              Back to Hardware & Infrastructure
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-              Hardware Solutions Built Around Your Business.
+              Hardware Solutions Tailored to Your Business.
             </h1>
 
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
@@ -335,7 +335,7 @@ export default function HardwareSolutions() {
                 <p className="mt-5 leading-8 text-slate-300">
                   Hardware components work together as part of a larger
                   technology environment. Considering the complete setup
-                  helps create a more organized infrastructure plan.
+                  supports a more organized infrastructure plan.
                 </p>
 
                 <Link

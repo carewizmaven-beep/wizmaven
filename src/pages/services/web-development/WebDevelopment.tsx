@@ -30,7 +30,7 @@ const webCapabilities = [
     icon: Layout,
     title: "Website Design & Development",
     description:
-      "Professional websites with thoughtful layouts, clear messaging, and experiences built around your business goals.",
+      "Professional websites with thoughtful layouts, clear messaging and digital experiences tailored to your business goals.",
   },
   {
     icon: Code2,
@@ -76,7 +76,7 @@ const webProcess = [
   },
   {
     number: "03",
-    title: "Build",
+    title: "Develop",
     description:
       "We develop responsive pages and functionality according to the agreed requirements.",
   },
@@ -179,7 +179,7 @@ export default function WebDevelopment() {
               transition={{ duration: 0.6 }}
             >
               <SectionHeading
-                title="Create Digital Experiences That Make an Impact."
+                title="Digital Experiences That Captivate and Perform."
                 description={webService.overview}
               />
 
@@ -187,7 +187,7 @@ export default function WebDevelopment() {
                 Your website is an important part of how people discover and
                 understand your business. We focus on combining purposeful
                 design, useful functionality, and responsive development to
-                create a digital experience that supports your objectives.
+                craft digital experiences that support your objectives.
               </p>
             </motion.div>
 
@@ -211,7 +211,7 @@ export default function WebDevelopment() {
 
                 <p className="mt-5 leading-7 text-slate-600">
                   We bring design and technology together to help businesses
-                  communicate clearly, serve users effectively, and build a
+                  communicate clearly, serve users effectively, and establish a
                   stronger online presence.
                 </p>
 
@@ -234,7 +234,7 @@ export default function WebDevelopment() {
         <Container>
           <SectionHeading
             title="Web Solutions Designed Around Your Goals."
-            description="From business websites to custom web applications, we create digital experiences that combine useful functionality with thoughtful design."
+            description="From business websites to custom web applications, we deliver digital experiences that unite practical functionality with thoughtful design."
             align="center"
           />
 
@@ -284,7 +284,7 @@ export default function WebDevelopment() {
             <div>
               <SectionHeading
                 title="A Better Website Starts With the Right Foundation."
-                description="A well-built website should be easy to use, work across devices, and provide a dependable foundation for your digital presence."
+                description="An effective website should be intuitive, work seamlessly across devices and provide a dependable foundation for your digital presence."
               />
 
               <div className="mt-9 space-y-5">

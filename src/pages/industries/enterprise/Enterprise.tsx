@@ -52,7 +52,7 @@ const Enterprise = () => {
             <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-7xl">
               Enterprise Technology
               <span className="block bg-gradient-to-r from-blue-300 to-cyan-300 bg-clip-text text-transparent">
-                Built for Progress.
+                Progress Through Technology.
               </span>
             </h1>
 
@@ -189,7 +189,7 @@ const Enterprise = () => {
         <Container>
           <SectionHeading
             title="Integrated Solutions for Enterprise Operations"
-            description="We bring together infrastructure, software, cloud, and security capabilities to help businesses build connected and dependable technology environments."
+            description="We bring together infrastructure, software, cloud and security capabilities to help businesses establish connected, dependable technology environments."
           />
 
           <div className="mt-14 grid gap-6 md:grid-cols-2">
@@ -239,7 +239,7 @@ const Enterprise = () => {
           <div className="grid gap-14 lg:grid-cols-2">
             <div>
               <SectionHeading
-                title="Building a Resilient Digital Enterprise"
+                title="A Resilient Digital Enterprise, Ready for Growth"
                 description="A well-planned technology ecosystem helps organizations improve coordination, strengthen operational reliability, and prepare their infrastructure for future business needs."
                 align="left"
                 light

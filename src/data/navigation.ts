@@ -12,83 +12,106 @@ export const navigation: NavItem[] = [
     path: "/",
   },
   {
-    label: "Hardware",
-    path: "/hardware",
-    description: "Technology hardware and infrastructure solutions",
+    label: "Our Story",
+    path: "/about",
+    description: "Discover WIZMAVEN",
     children: [
       {
-        label: "Hardware Solutions",
-        path: "/hardware/solutions",
-        description: "Complete hardware solutions for businesses.",
+        label: "Company Overview",
+        path: "/about/company",
       },
       {
-        label: "Hardware Categories",
-        path: "/hardware/categories",
-        description: "Explore our hardware categories.",
+        label: "Mission & Vision",
+        path: "/about/mission-vision",
       },
       {
-        label: "Hardware Products",
-        path: "/hardware/products",
-        description: "Discover business technology products.",
+        label: "Our Team",
+        path: "/about/team",
       },
       {
-        label: "Hardware Support",
-        path: "/hardware/support",
-        description: "Technical assistance and hardware support.",
+        label: "Why Choose Us",
+        path: "/about/why-us",
       },
     ],
   },
   {
-    label: "Services",
+    label: "What We Do",
     path: "/services",
-    description: "Technology services that drive business growth",
+    description: "Technology services that accelerate business growth",
     children: [
       {
         label: "IT Consulting",
         path: "/services/consulting",
-        description: "Strategic technology consulting.",
+        description: "Strategic guidance for smarter technology decisions.",
       },
       {
         label: "Software Development",
         path: "/services/software-development",
-        description: "Custom software solutions.",
+        description: "Custom software tailored to your business needs.",
       },
       {
         label: "Web Development",
         path: "/services/web-development",
-        description: "Modern and scalable web experiences.",
+        description: "Modern, scalable digital experiences.",
       },
       {
         label: "Mobile App Development",
         path: "/services/mobile-app-development",
-        description: "Powerful mobile applications.",
+        description: "Intuitive mobile applications for connected businesses.",
       },
       {
         label: "Cloud Solutions",
         path: "/services/cloud-solutions",
-        description: "Scalable cloud infrastructure.",
+        description: "Flexible, scalable cloud infrastructure.",
       },
       {
         label: "IT Infrastructure",
         path: "/services/infrastructure",
-        description: "Reliable IT infrastructure management.",
+        description: "Reliable, expertly managed IT infrastructure.",
       },
       {
         label: "Cybersecurity",
         path: "/services/cybersecurity",
-        description: "Digital security and protection.",
+        description: "Proactive digital security and data protection.",
       },
       {
         label: "AMC & Technical Support",
         path: "/services/technical-support",
-        description: "Ongoing maintenance and technical assistance.",
+        description: "Ongoing maintenance and responsive technical support.",
+      },
+      {
+        label: "Hardware & Infrastructure",
+        path: "/hardware",
+        description: "Business technology, hardware and infrastructure solutions.",
+        children: [
+          {
+            label: "Hardware Solutions",
+            path: "/hardware/solutions",
+            description: "End-to-end hardware solutions for businesses.",
+          },
+          {
+            label: "Hardware Categories",
+            path: "/hardware/categories",
+            description: "Explore hardware categories for your business.",
+          },
+          {
+            label: "Hardware Products",
+            path: "/hardware/products",
+            description: "Discover technology products for modern businesses.",
+          },
+          {
+            label: "Hardware Support",
+            path: "/hardware/support",
+            description: "Expert technical assistance and hardware support.",
+          },
+        ],
       },
     ],
   },
   {
-    label: "Industries",
+    label: "Industries We Serve",
     path: "/industries",
-    description: "Technology solutions across industries",
+    description: "Purposeful technology solutions across industries.",
     children: [
       {
         label: "Healthcare",
@@ -117,40 +140,21 @@ export const navigation: NavItem[] = [
     ],
   },
   {
-    label: "Products",
+    label: "Technology Portfolio",
     path: "/products",
-    description: "Technology products for modern businesses",
+    description: "Technology products designed for modern businesses.",
     children: [
       {
         label: "Software Products",
         path: "/products/software",
       },
       {
+        label: "Hardware Products",
+        path: "/products/hardware",
+      },
+      {
         label: "Product Details",
         path: "/products/details",
-      },
-    ],
-  },
-  {
-    label: "About Us",
-    path: "/about",
-    description: "Get to know WIZMAVEN Technologies LLP",
-    children: [
-      {
-        label: "Company Overview",
-        path: "/about/company",
-      },
-      {
-        label: "Mission & Vision",
-        path: "/about/mission-vision",
-      },
-      {
-        label: "Our Team",
-        path: "/about/team",
-      },
-      {
-        label: "Why Choose Us",
-        path: "/about/why-us",
       },
     ],
   },
@@ -162,5 +166,5 @@ export const navigation: NavItem[] = [
 
 export const contactNavigation = {
   label: "Let's Talk",
-  path: "/contact",
+  path: "/contact#contact-form",
 };

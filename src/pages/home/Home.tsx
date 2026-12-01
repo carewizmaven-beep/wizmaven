@@ -43,42 +43,55 @@ export default function Home() {
     <div className="overflow-hidden bg-white">
 
       {/* HERO SECTION */}
-      <section className="relative isolate aspect-[1365/768] w-full overflow-hidden bg-[#07172f]">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#07172f] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/wizmaven-engineering-intelligence-banner.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="absolute inset-0"
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
-          <div className="hero-banner-shift absolute inset-0">
-            <img
-              src="/images/wizmaven-engineering-intelligence-banner.png"
-              alt="Engineering Intelligence. Enabling Evolution."
-              className="hero-banner-image absolute inset-0 h-full w-full object-fill"
-            />
-            <div
-              aria-hidden="true"
-              className="hero-banner-sweep pointer-events-none absolute inset-y-0 left-[-30%] z-[1] w-[28%] rotate-12 bg-gradient-to-r from-transparent via-cyan-200/10 to-transparent"
-            />
-
-            <Link
-              to="/services"
-              aria-label="Explore Our Services"
-              className="absolute bottom-[23.05%] left-[5.35%] z-10 h-[8.35%] w-[23.35%] cursor-pointer rounded-full"
-            />
-            <button
-              type="button"
-              onClick={openTalkModal}
-              aria-label="Let's Talk"
-              aria-haspopup="dialog"
-              className="absolute bottom-[23.05%] left-[30.48%] z-10 h-[8.35%] w-[19.35%] cursor-pointer rounded-full border-0 bg-transparent p-0"
-            />
+          <div className="max-w-2xl">
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              Smarter Technology
+              <span className="block text-cyan-300">
+                Better Possibilities.
+              </span>
+            </h1>
+            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
+              WIZMAVEN delivers intelligent, integrated and future-ready
+              technology solutions that simplify complexity, strengthen
+              business capabilities and accelerate digital transformation. We
+              combine IT infrastructure, system integration and emerging
+              technologies to create smarter, connected and scalable business
+              ecosystems.
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Button to="/services" showArrow className="shadow-lg shadow-cyan-950/30">
+                Explore Our Services
+              </Button>
+              <Button
+                onClick={openTalkModal}
+                variant="outline"
+                showArrow
+                className="border-cyan-300/70 bg-slate-950/20"
+              >
+                Let&apos;s Talk
+              </Button>
+            </div>
           </div>
         </motion.div>
       </section>
 
       {/* COMPANY OVERVIEW */}
-      <section className="py-24 lg:py-32">
+      <section className="py-20 md:py-28">
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
 
@@ -111,7 +124,7 @@ export default function Home() {
                 </div>
 
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-700">
-                  Our Technology Focus
+                  Our Core Technology Capabilities
                 </p>
 
                 <div className="mt-10 space-y-7">
@@ -147,8 +160,8 @@ export default function Home() {
       <section className="bg-slate-50 py-24 lg:py-32">
         <Container>
           <SectionHeading
-            title="Technology Services Built Around Business Needs."
-            description="Explore technology capabilities designed to help organizations solve challenges, modernize operations and build adaptable digital systems."
+            title="Technology Solutions Tailored to Your Business."
+            description="Explore technology capabilities that help organizations address challenges, modernize operations and support adaptable digital systems."
           />
 
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -169,8 +182,8 @@ export default function Home() {
       <section className="py-24 lg:py-32">
         <Container>
           <SectionHeading
-            title="Technology That Adapts to Your Industry."
-            description="Different industries face different challenges. Our technology approach focuses on understanding business requirements and aligning solutions with operational needs."
+            title="Technology Tailored to Your Industry."
+            description="Every industry faces distinct challenges. We align our technology solutions with your business requirements and operational priorities."
           />
 
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -197,8 +210,8 @@ export default function Home() {
 
         <Container>
           <SectionHeading
-            title="Connecting Technology. Creating Possibilities."
-            description="A combination of engineering, intelligent technologies and digital capabilities to address evolving business requirements."
+            title="Connecting Technology. Unlocking Possibilities."
+            description="We unite technical expertise, intelligent technologies and digital capabilities to meet evolving business requirements."
             light
           />
 
@@ -232,7 +245,7 @@ export default function Home() {
 
           <div className="mt-12 text-center">
             <Button to="/about" variant="outline" showArrow>
-              Know More About Us
+              Discover WIZMAVEN
             </Button>
           </div>
         </Container>

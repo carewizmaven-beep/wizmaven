@@ -59,7 +59,7 @@ export default function CompanyOverview() {
             
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
-              Building Technology
+              Technology
               <span className="block bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
                 That Moves Business Forward.
               </span>
@@ -78,7 +78,7 @@ export default function CompanyOverview() {
       {/* Company Overview */}
       <section className="py-20 md:py-28">
         <Container>
-          <div className="grid items-start gap-14 lg:grid-cols-2 lg:gap-20">
+          <div className="grid items-start gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
             <div>
               <SectionHeading
                 title={company.overview.heading}

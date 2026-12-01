@@ -81,10 +81,10 @@ export const services: Service[] = [
     id: "software-development",
     title: "Custom Software Development",
     shortTitle: "Software Development",
-    category: "Software Engineering",
-    tagline: "Software engineered around your business.",
+    category: "Software Development",
+    tagline: "Software designed around your business.",
     description:
-      "Purpose-built software applications designed to address specific business requirements and workflows.",
+      "Tailored software applications designed around specific business requirements and workflows.",
     overview:
       "We approach software development with a focus on functionality, scalability, usability, and maintainability. From requirement analysis to application development, we create software solutions that support business operations and evolving organizational needs.",
     icon: "code-2",
@@ -123,7 +123,7 @@ export const services: Service[] = [
       {
         title: "Development",
         description:
-          "Build and integrate application functionality.",
+          "Develop and integrate application features.",
       },
       {
         title: "Testing & Delivery",
@@ -131,7 +131,7 @@ export const services: Service[] = [
           "Validate functionality, resolve issues, and prepare deployment.",
       },
     ],
-    cta: "Build Your Software Solution",
+    cta: "Discuss Your Software Project",
   },
 
   {
@@ -139,11 +139,11 @@ export const services: Service[] = [
     title: "Web Development & Digital Experiences",
     shortTitle: "Web Development",
     category: "Digital Development",
-    tagline: "Digital experiences built for impact.",
+    tagline: "Digital experiences designed to make an impact.",
     description:
       "Modern, responsive, and performance-focused websites and web applications for growing businesses.",
     overview:
-      "We develop digital experiences that combine thoughtful interface design, functional architecture, and responsive technology. Our approach focuses on creating websites and web applications that communicate effectively, support business objectives, and deliver consistent experiences across devices.",
+      "We develop digital experiences that unite thoughtful interface design, functional architecture and responsive technology. We craft websites and web applications that communicate clearly, advance business objectives and deliver consistent experiences across devices.",
     icon: "monitor-smartphone",
     route: "/services/web-development",
     features: [
@@ -175,12 +175,12 @@ export const services: Service[] = [
       {
         title: "Design",
         description:
-          "Create user-focused interfaces and visual experiences.",
+          "Design user-focused interfaces and engaging visual experiences.",
       },
       {
         title: "Develop",
         description:
-          "Build responsive frontend and functional backend systems.",
+          "Develop responsive front ends and functional back ends.",
       },
       {
         title: "Launch",
@@ -195,12 +195,12 @@ export const services: Service[] = [
     id: "mobile-app-development",
     title: "Mobile App Development",
     shortTitle: "Mobile App Development",
-    category: "Mobile Engineering",
+    category: "Mobile App Development",
     tagline: "Powerful mobile solutions for connected businesses.",
     description:
       "User-focused mobile applications designed to extend digital services and improve accessibility.",
     overview:
-      "We develop mobile application experiences around usability, functionality, and performance. From application planning to integration and deployment, our focus is on building mobile solutions that support customer engagement and business operations.",
+      "We develop mobile applications with a focus on usability, functionality and performance. From planning and integration through deployment, our solutions support customer engagement and business operations.",
     icon: "smartphone",
     route: "/services/mobile-app-development",
     features: [
@@ -235,7 +235,7 @@ export const services: Service[] = [
           "Plan user journeys, interface structure, and interactions.",
       },
       {
-        title: "Engineering",
+        title: "Development",
         description:
           "Develop application features and integrate required systems.",
       },
@@ -253,7 +253,7 @@ export const services: Service[] = [
     title: "Cloud Solutions & Integration",
     shortTitle: "Cloud Solutions",
     category: "Cloud Technology",
-    tagline: "Build flexible and scalable digital infrastructure.",
+    tagline: "Flexible, scalable infrastructure for your digital future.",
     description:
       "Cloud-focused solutions that support application deployment, infrastructure flexibility, and digital scalability.",
     overview:
@@ -322,7 +322,7 @@ export const services: Service[] = [
       "IT infrastructure planning",
       "Data centre setup and business continuity planning",
       "Network design and configuration",
-      "Scalable network build-outs",
+      "Scalable network creation",
       "Server and system integration",
       "Structured cabling and active/passive switching",
       "Hardware and software deployment",
@@ -492,9 +492,9 @@ export const services: Service[] = [
 
 export const serviceCategories = [
   "IT Strategy",
-  "Software Engineering",
+  "Software Development",
   "Digital Development",
-  "Mobile Engineering",
+  "Mobile App Development",
   "Cloud Technology",
   "Infrastructure Technology",
   "Digital Security",
@@ -503,8 +503,8 @@ export const serviceCategories = [
 
 export const servicesSection = {
   eyebrow: "WHAT WE DO",
-  heading: "Technology Solutions. Engineered for Progress.",
+  heading: "Technology Solutions. Created for Progress.",
   description:
-    "From software engineering and digital development to cloud infrastructure and IT support, we bring together the capabilities businesses need to evolve with technology.",
+    "From software development and digital transformation to cloud infrastructure and IT support, we bring together the capabilities businesses need to evolve with technology.",
   cta: "Explore All Services",
 };

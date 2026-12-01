@@ -25,12 +25,12 @@ export const hardwareCategories: HardwareCategory[] = [
     id: "computing",
     title: "Computing Devices",
     description:
-      "Reliable desktops, laptops, and engineering or product-design workstations for business productivity and performance.",
+      "Reliable desktops, laptops, and technical or product-design workstations for business productivity and performance.",
     icon: "computing",
     examples: [
       "Business Laptops",
       "Desktop Computers",
-      "Engineering & Product Design Workstations",
+      "Technical & Product Design Workstations",
     ],
   },
   {
@@ -172,7 +172,7 @@ export const hardwareSupportItems: HardwareSupportItem[] = [
 
 export const hardwareSection = {
   eyebrow: "HARDWARE SOLUTIONS",
-  title: "Technology Infrastructure for Business",
+  title: "Reliable Technology Infrastructure for Business.",
   description:
     "Explore dependable hardware solutions that support connected, productive, and scalable business environments.",
 };

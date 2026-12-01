@@ -50,7 +50,7 @@ export const productCategories: ProductCategory[] = [
       "Discover technology hardware categories for business computing, networking and IT infrastructure requirements.",
     route: "/products/hardware",
     icon: "monitor",
-    audience: "Businesses building or upgrading IT infrastructure",
+    audience: "Businesses establishing or upgrading IT infrastructure",
     highlights: [
       "Computing equipment",
       "Networking and connectivity",
@@ -66,7 +66,7 @@ export const productsSection = {
   eyebrow: "OUR PRODUCTS",
   title: "Technology That Works for Your Business.",
   description:
-    "Explore software and hardware product categories built around business needs, operational efficiency and technology requirements.",
+    "Explore software and hardware categories tailored to business needs, operational efficiency and technology requirements.",
   primaryCta: {
     label: "Explore Products",
     route: "/products",

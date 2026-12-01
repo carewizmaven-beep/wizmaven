@@ -6,10 +6,8 @@ import {
   ArrowUpRight,
   Code2,
   Database,
-  Layers3,
   MonitorSmartphone,
   ShieldCheck,
-  Sparkles,
   Workflow,
 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -36,13 +34,13 @@ const softwareCapabilities = [
     icon: ShieldCheck,
     title: "Security & Reliability",
     description:
-      "Build software experiences with attention to data protection, stability and dependable operation.",
+      "Explore software experiences designed for data protection, stability and dependable operation.",
   },
   {
     icon: MonitorSmartphone,
     title: "Digital Experiences",
     description:
-      "Create accessible and responsive digital platforms across modern devices and environments.",
+      "Develop accessible, responsive digital platforms for modern devices and environments.",
   },
 ];
 
@@ -79,13 +77,13 @@ const SoftwareProducts = () => {
 
               <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
                 Explore software solutions designed to simplify operations,
-                connect business processes and create better digital
+                connect business processes and deliver better digital
                 experiences.
               </p>
 
               <p className="mt-4 max-w-2xl leading-7 text-slate-400">
                 From business applications to integrated digital platforms,
-                YANTREVO focuses on technology that addresses practical
+                WIZMAVEN focuses on technology that addresses practical
                 business requirements.
               </p>
 
@@ -155,7 +153,7 @@ const SoftwareProducts = () => {
       <section className="bg-slate-50 py-24">
         <Container>
           <SectionHeading
-            title="Built Around the Way Businesses Work."
+            title="Software Designed Around the Way Businesses Work."
             description="Explore the capabilities that form the foundation of effective business software."
           />
 
@@ -196,6 +194,7 @@ const SoftwareProducts = () => {
           <SectionHeading
             title="Explore Our Software Products."
             description="Discover software offerings designed to support different business needs and digital environments."
+            align="center"
           />
 
           {softwareProducts.length > 0 ? (

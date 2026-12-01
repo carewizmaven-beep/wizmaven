@@ -15,10 +15,10 @@ export interface EnquiryOption {
 
 export const contactInfo = {
   eyebrow: "GET IN TOUCH",
-  title: "Let's Build What's Next.",
+  title: "Let's Shape What's Next.",
   description:
     "Have a project in mind, a technology requirement or a question about our services? Connect with our team to discuss the right way forward.",
-  companyName: "WIZMAVEN Technologies LLP",
+  companyName: "WIZMAVEN",
   brandName: "WIZMAVEN",
 };
 

@@ -161,9 +161,9 @@ ${formData.projectDetails}`
               
 
               <h2 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
-                Tell Us What
+                Let's Bring Your
                 <span className="block text-cyan-700">
-                  You Want to Build.
+                  Next Idea to Life.
                 </span>
               </h2>
 

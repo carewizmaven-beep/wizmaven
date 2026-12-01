@@ -56,31 +56,49 @@ export default function Hardware() {
   return (
     <main className="overflow-hidden">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-slate-950 page-hero">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-slate-950 text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+        <img
+          src="/images/hardware-hero-background.png"
+          alt=""
+          aria-hidden="true"
+          width={1365}
+          height={768}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
         >
-          <div className="hero-banner-shift relative">
-            <img
-              src="/images/hardware-powering-your-business.png"
-              alt="Hardware That Powers Your Business: computing, networking, storage, security and workplace hardware."
-              width={1672}
-              height={941}
-              loading="eager"
-              className="block h-auto w-full"
-            />
-            <Link
-              to="/hardware/categories"
-              aria-label="Explore Categories"
-              className="absolute left-[3.8%] top-[64%] z-10 h-[8.1%] w-[20.4%] rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            />
-            <Link
-              to="/contact/quote"
-              aria-label="Request a Quote"
-              className="absolute left-[25.9%] top-[64%] z-10 h-[8.1%] w-[18.2%] rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            />
+          <div className="max-w-2xl">
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              Hardware That{" "}
+              <span className="text-cyan-300">Powers Your Business.</span>
+            </h1>
+            <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
+              Establish a dependable technology foundation with hardware
+              solutions tailored to your organization&apos;s infrastructure,
+              performance, and operational requirements. Explore computing,
+              networking, storage, security, and workplace hardware to find
+              solutions that support your business.
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Link
+                to="/hardware/categories"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
+                Explore Categories
+                <ArrowRight size={18} />
+              </Link>
+              <Link
+                to="/contact/quote"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              >
+                Request a Quote
+                <ArrowRight size={18} />
+              </Link>
+            </div>
           </div>
         </motion.div>
       </section>
@@ -92,13 +110,13 @@ export default function Hardware() {
             <div>
               <SectionHeading
                 title="The Right Technology for Your Infrastructure."
-                description="Hardware plays an important role in building reliable, efficient, and scalable business technology environments."
+                description="Hardware is essential to reliable, efficient and scalable business technology environments."
               />
 
               <p className="mt-6 leading-8 text-slate-600">
                 From everyday computing devices to networking and
                 infrastructure equipment, choosing suitable hardware helps
-                organizations create a strong foundation for their digital
+                organizations establish a strong foundation for their digital
                 operations.
               </p>
 
@@ -245,7 +263,7 @@ export default function Hardware() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Build a Stronger Technology Foundation."
+                title="A Stronger Technology Foundation for Your Business."
                 description="A considered hardware strategy helps align technology choices with operational requirements and business priorities."
               />
 

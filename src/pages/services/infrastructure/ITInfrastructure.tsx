@@ -36,7 +36,7 @@ const infrastructureCapabilities = [
     icon: Network,
     title: "Network Solutions",
     description:
-      "Build and improve network environments that help teams, devices, and systems communicate reliably.",
+      "Design and enhance network environments that keep teams, devices and systems communicating reliably.",
   },
   {
     icon: HardDrive,
@@ -179,7 +179,7 @@ export default function ITInfrastructure() {
               transition={{ duration: 0.6 }}
             >
               <SectionHeading
-                title="Build the Technology Foundation Your Business Needs."
+                title="The Technology Foundation Your Business Needs."
                 description={infrastructureService.overview}
               />
 
@@ -212,7 +212,7 @@ export default function ITInfrastructure() {
 
                 <p className="mt-5 leading-7 text-slate-600">
                   From infrastructure planning to system improvements, we
-                  help you create an IT environment that supports everyday
+                  help you establish an IT environment that supports everyday
                   operations and future requirements.
                 </p>
 
@@ -284,7 +284,7 @@ export default function ITInfrastructure() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                title="Create a More Dependable IT Environment."
+                title="Dependable IT, Designed Around Your Needs."
                 description="A well-planned infrastructure helps your people, systems, and technology work together more effectively."
               />
 

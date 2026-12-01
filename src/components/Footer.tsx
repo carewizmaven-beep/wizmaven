@@ -22,7 +22,6 @@ export default function Footer() {
       links: navigation.filter((item) =>
         [
           "/",
-          "/hardware",
           "/services",
           "/industries",
           "/products",
@@ -53,7 +52,7 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Link
               to="/"
-              aria-label="WIZMAVEN Technologies LLP Home"
+              aria-label="WIZMAVEN Home"
               className="inline-flex items-center"
             >
               <img
@@ -144,7 +143,7 @@ export default function Footer() {
               aria-haspopup="dialog"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-white"
             >
-              Let&apos;s Talk
+              {contactNavigation.label}
               <ArrowUpRight size={16} />
             </button>
           </div>
@@ -153,7 +152,7 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-5 border-t border-white/10 py-7 text-center sm:flex-row sm:text-left">
           <p className="text-xs leading-6 text-slate-500">
-            © {currentYear} WIZMAVEN Technologies LLP. All rights reserved.
+            © {currentYear} WIZMAVEN. All rights reserved.
           </p>
 
           <p className="text-xs text-slate-500">

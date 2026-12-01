@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import Button from "./Button";
 import Container from "./Container";
+import { contactNavigation } from "../data/navigation";
 import { useTalkModal } from "./TalkModalContext";
 
 export default function CTASection() {
@@ -34,7 +35,7 @@ export default function CTASection() {
 
             <div className="mt-8 flex justify-center">
               <Button onClick={openTalkModal} size="lg" showArrow>
-                Let&apos;s Talk
+                {contactNavigation.label}
               </Button>
             </div>
           </motion.div>
