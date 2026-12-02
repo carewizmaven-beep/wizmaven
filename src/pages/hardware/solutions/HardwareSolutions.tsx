@@ -108,8 +108,8 @@ export default function HardwareSolutions() {
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
         <PageHeroArtwork variant="hardware-solutions" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-cyan-600/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
+        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
 
         <Container>
           <motion.div
@@ -120,7 +120,7 @@ export default function HardwareSolutions() {
           >
             <Link
               to="/what-we-do/hardware"
-              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
+              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-[#00BFFF] transition hover:text-[#00BFFF]"
             >
               <ArrowRight className="rotate-180" size={16} />
               Back to Hardware & Infrastructure
@@ -144,7 +144,7 @@ export default function HardwareSolutions() {
             <div className="mt-10 flex flex-wrap gap-4">
               <a
                 href="#solutions"
-                className="inline-flex items-center gap-3 rounded-full bg-cyan-600 px-7 py-4 font-semibold text-white transition hover:bg-cyan-500"
+                className="inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 font-semibold text-[#020617] transition hover:brightness-110"
               >
                 Explore Solutions
                 <ArrowRight size={18} />
@@ -152,7 +152,7 @@ export default function HardwareSolutions() {
 
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
+                className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:border-[#00BFFF] hover:bg-[#020617]/40"
               >
                 Discuss Your Requirements
                 <ArrowUpRight size={18} />
@@ -181,7 +181,7 @@ export default function HardwareSolutions() {
 
               <Link
                 to="/what-we-do/hardware/categories"
-                className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:text-cyan-800"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-[#0060DF] transition hover:text-[#00439A]"
               >
                 Explore Hardware Categories
                 <ArrowRight size={18} />
@@ -195,7 +195,7 @@ export default function HardwareSolutions() {
               transition={{ duration: 0.6 }}
               className="rounded-3xl bg-slate-950 p-8 text-white md:p-10"
             >
-              <div className="mb-7 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-600">
+              <div className="mb-7 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#0060DF]">
                 <Building2 size={32} />
               </div>
 
@@ -235,10 +235,10 @@ export default function HardwareSolutions() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.07 }}
-                  className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl hover:shadow-cyan-900/5"
+                  className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#A9EFFF] hover:shadow-xl hover:shadow-[#020617]/5"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600 transition group-hover:bg-cyan-600 group-hover:text-white">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF] transition group-hover:bg-[#0060DF] group-hover:text-[#00BFFF]">
                       <Icon size={27} />
                     </div>
 
@@ -268,7 +268,7 @@ export default function HardwareSolutions() {
                         >
                           <CheckCircle2
                             size={17}
-                            className="mt-0.5 shrink-0 text-cyan-600"
+                            className="mt-0.5 shrink-0 text-[#0060DF]"
                           />
                           <span className="text-sm leading-6 text-slate-600">
                             {feature}
@@ -280,7 +280,7 @@ export default function HardwareSolutions() {
 
                   <Link
                     to="/contact"
-                    className="mt-auto inline-flex items-center gap-2 pt-7 text-sm font-semibold text-cyan-600 transition hover:text-cyan-800"
+                    className="mt-auto inline-flex items-center gap-2 pt-7 text-sm font-semibold text-[#0060DF] transition hover:text-[#00439A]"
                   >
                     Discuss This Solution
                     <ArrowRight
@@ -310,7 +310,7 @@ export default function HardwareSolutions() {
                   <div key={benefit} className="flex items-start gap-3">
                     <CheckCircle2
                       size={21}
-                      className="mt-0.5 shrink-0 text-cyan-600"
+                      className="mt-0.5 shrink-0 text-[#0060DF]"
                     />
                     <p className="leading-7 text-slate-700">{benefit}</p>
                   </div>
@@ -319,10 +319,10 @@ export default function HardwareSolutions() {
             </div>
 
             <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-10">
-              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-cyan-600/20 blur-3xl" />
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#0060DF]/20 blur-3xl" />
 
               <div className="relative">
-                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-cyan-300">
+                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-[#00BFFF]">
                   <Boxes size={28} />
                 </div>
 
@@ -340,7 +340,7 @@ export default function HardwareSolutions() {
 
                 <Link
                   to="/what-we-do/hardware/products"
-                  className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
+                  className="mt-8 inline-flex items-center gap-2 font-semibold text-[#00BFFF] transition hover:text-[#00BFFF]"
                 >
                   Explore Hardware Products
                   <ArrowUpRight size={18} />
@@ -370,7 +370,7 @@ export default function HardwareSolutions() {
 
             <Link
               to="/what-we-do/hardware/support"
-              className="mt-8 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-cyan-600 px-7 py-4 font-semibold text-white transition hover:bg-cyan-500 md:mt-0"
+              className="mt-8 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-brand-gradient px-7 py-4 font-semibold text-[#020617] transition hover:brightness-110 md:mt-0"
             >
               Explore Hardware Support
               <ArrowUpRight size={19} />

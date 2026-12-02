@@ -25,7 +25,7 @@ const Products = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/technology-portfolio-hero-background.png"
           alt=""
@@ -51,14 +51,14 @@ const Products = () => {
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#product-categories"
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-brand-gradient px-6 py-3.5 text-sm font-bold text-[#020617] transition-colors hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 {productsSection.primaryCta.label}
                 <ArrowRight size={18} />
               </a>
               <Link
                 to={productsSection.secondaryCta.route}
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-[#00BFFF]/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#00BFFF] hover:bg-[#020617]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 {productsSection.secondaryCta.label}
                 <ArrowRight size={18} />
@@ -88,13 +88,13 @@ const Products = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.55, delay: index * 0.12 }}
-                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-xl sm:p-10"
+                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl sm:p-10"
                 >
-                  <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-cyan-100/60 blur-3xl transition group-hover:bg-cyan-200/70" />
+                  <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#DDF8FF]/60 blur-3xl transition group-hover:bg-[#A9EFFF]/70" />
 
                   <div className="relative">
                     <div className="flex items-start justify-between gap-4">
-                      <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-100 to-cyan-100 text-cyan-600 transition group-hover:scale-110">
+                      <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#EFFAFF] to-[#EFFAFF] text-[#0060DF] transition group-hover:scale-110">
                         <Icon size={31} />
                       </div>
 
@@ -133,7 +133,7 @@ const Products = () => {
 
                     <Link
                       to={category.route}
-                      className="mt-9 inline-flex items-center gap-2 font-semibold text-cyan-600 transition group-hover:gap-3"
+                      className="mt-9 inline-flex items-center gap-2 font-semibold text-[#0060DF] transition group-hover:gap-3"
                     >
                       Explore {category.shortTitle}
                       <ArrowRight size={18} />
@@ -165,7 +165,7 @@ const Products = () => {
                   transition={{ duration: 0.45, delay: index * 0.08 }}
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-lg"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF]">
                     <Package size={24} />
                   </div>
 
@@ -179,7 +179,7 @@ const Products = () => {
 
                   <Link
                     to={product.route}
-                    className="mt-6 inline-flex items-center gap-2 font-semibold text-cyan-600 hover:gap-3"
+                    className="mt-6 inline-flex items-center gap-2 font-semibold text-[#0060DF] hover:gap-3"
                   >
                     View Product
                     <ArrowRight size={17} />
@@ -195,7 +195,7 @@ const Products = () => {
               transition={{ duration: 0.5 }}
               className="mx-auto mt-14 max-w-3xl rounded-3xl border border-dashed border-slate-300 bg-white px-7 py-14 text-center sm:px-12"
             >
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0060DF]">
                 <Package size={31} />
               </div>
 
@@ -211,7 +211,7 @@ const Products = () => {
 
               <Link
                 to="/contact"
-                className="mt-7 inline-flex items-center gap-2 rounded-full bg-cyan-600 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-500"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
               >
                 Enquire About Products
                 <ArrowUpRight size={18} />
@@ -234,9 +234,9 @@ const Products = () => {
 
               <Link
                 to="/our-story/why-us"
-                className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:gap-3"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-[#0060DF] transition hover:gap-3"
               >
-                Discover Why WIZMAVEN
+                Discover Why <strong className="font-bold">WIZMAVEN</strong>
                 <ArrowRight size={18} />
               </Link>
             </div>
@@ -277,9 +277,9 @@ const Products = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.45, delay: index * 0.08 }}
-                    className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-cyan-200 hover:shadow-lg"
+                    className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-[#A9EFFF] hover:shadow-lg"
                   >
-                    <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600">
+                    <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF]">
                       <Icon size={24} />
                     </div>
 

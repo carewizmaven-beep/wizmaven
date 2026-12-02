@@ -152,7 +152,7 @@ ${message}`
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/contact-hero-background.png"
           alt=""
@@ -163,7 +163,7 @@ ${message}`
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#031027]/45 via-[#031027]/20 to-transparent"
+          className="absolute inset-0 bg-gradient-to-r from-[#020617]/45 via-[#020617]/20 to-transparent"
         />
         <div className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28">
           <motion.div
@@ -174,14 +174,15 @@ ${message}`
           >
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               Let's Shape What's Next
-              <span className="block bg-gradient-to-r from-cyan-300 via-blue-300 to-cyan-300 bg-clip-text text-transparent">
+              <span className="block text-white">
                 Something Meaningful.
               </span>
             </h1>
 
             <p className="mt-4 max-w-xl text-base leading-8 text-slate-300 md:text-lg">
               Have a challenge to solve or an idea to bring to life? Connect
-              with WIZMAVEN and discuss how our IT solutions
+              with <strong className="font-bold">WIZMAVEN</strong> and discuss
+              how our IT solutions
               can support your business.
             </p>
 
@@ -194,7 +195,7 @@ ${message}`
                 to="/our-story"
                 variant="outline"
                 showArrow
-                className="border-white/20 text-white hover:bg-white/10"
+                className="border-white/20 text-white hover:border-[#00BFFF] hover:bg-[#020617]/40"
               >
                 Discover Our Company
               </Button>
@@ -223,9 +224,9 @@ ${message}`
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-xl"
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700 transition-colors group-hover:bg-[#071426] group-hover:text-white">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0052C2] transition-colors group-hover:bg-[#020617] group-hover:text-[#00BFFF]">
                     <Icon size={25} />
                   </div>
 
@@ -235,7 +236,7 @@ ${message}`
 
                   {item.title === "Visit Our Office" ? (
                     <>
-                      <p className="mt-2 font-semibold text-cyan-700">
+                      <p className="mt-2 font-semibold text-[#0052C2]">
                         {item.description}
                       </p>
 
@@ -247,7 +248,7 @@ ${message}`
                         <MapPin
                           size={18}
                           aria-hidden="true"
-                          className="mt-1 shrink-0 text-cyan-700"
+                          className="mt-1 shrink-0 text-[#0052C2]"
                         />
                         <span className="whitespace-pre-line">{item.value}</span>
                       </p>
@@ -255,7 +256,7 @@ ${message}`
                     </>
                   ) : (
                     <>
-                      <p className="mt-2 font-semibold text-cyan-700">
+                      <p className="mt-2 font-semibold text-[#0052C2]">
                         {item.value}
                       </p>
 
@@ -268,7 +269,7 @@ ${message}`
                   {item.href && (
                     <a
                       href={item.href}
-                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-slate-900 transition-colors hover:text-cyan-700"
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-slate-900 transition-colors hover:text-[#0052C2]"
                     >
                       Get in touch <ArrowUpRight size={16} />
                     </a>
@@ -300,7 +301,7 @@ ${message}`
         id="contact-form"
         className="relative overflow-hidden bg-slate-50 py-20 md:py-28"
       >
-        <div className="absolute -right-40 top-20 h-96 w-96 rounded-full bg-cyan-100/60 blur-[100px]" />
+        <div className="absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#DDF8FF]/60 blur-[100px]" />
 
         <Container>
           <div className="relative grid items-start gap-14 lg:grid-cols-[0.85fr_1.15fr]">
@@ -314,7 +315,7 @@ ${message}`
 
               <h2 className="text-3xl font-bold leading-tight text-slate-900 md:text-5xl">
                 Let's Turn Your
-                <span className="block text-cyan-700">Ideas Into Impact.</span>
+                <span className="block text-[#0052C2]">Ideas Into Impact.</span>
               </h2>
 
               <p className="mt-6 text-base leading-8 text-slate-600">
@@ -325,7 +326,7 @@ ${message}`
 
               <div className="mt-10 space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-cyan-700 shadow-sm">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#0052C2] shadow-sm">
                     <MessageSquare size={21} />
                   </div>
                   <div>
@@ -340,7 +341,7 @@ ${message}`
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-cyan-700 shadow-sm">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#0052C2] shadow-sm">
                     <Globe2 size={21} />
                   </div>
                   <div>
@@ -349,13 +350,13 @@ ${message}`
                     </h3>
                     <p className="mt-1 text-sm leading-6 text-slate-500">
                       We explore suitable technologies and practical
-                      implementation possibilities.
+                      implementation possibilities...
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-cyan-700 shadow-sm">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#0052C2] shadow-sm">
                     <Clock3 size={21} />
                   </div>
                   <div>
@@ -388,10 +389,10 @@ ${message}`
               </div>
 
               {submitted ? (
-                <div className="rounded-2xl border border-cyan-200 bg-cyan-50 p-8 text-center">
+                <div className="rounded-2xl border border-[#A9EFFF] bg-[#EFFAFF] p-8 text-center">
                   <CheckCircle2
                     size={48}
-                    className="mx-auto text-cyan-600"
+                    className="mx-auto text-[#0060DF]"
                   />
                   <h4 className="mt-4 text-xl font-bold text-slate-900">
                     Your email draft is ready!
@@ -403,7 +404,7 @@ ${message}`
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="mt-5 text-sm font-semibold text-cyan-700 hover:text-cyan-900"
+                    className="mt-5 text-sm font-semibold text-[#0052C2] hover:text-[#020617]"
                   >
                     Send another message
                   </button>
@@ -434,7 +435,7 @@ ${message}`
                         className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
                           errors.name
                             ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
-                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                            : "border-slate-200 focus:border-[#006DFA] focus:ring-[#EFFAFF]/10"
                         }`}
                       />
                       {errors.name && (
@@ -466,7 +467,7 @@ ${message}`
                         className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
                           errors.email
                             ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
-                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                            : "border-slate-200 focus:border-[#006DFA] focus:ring-[#EFFAFF]/10"
                         }`}
                       />
                       {errors.email && (
@@ -497,7 +498,7 @@ ${message}`
                         className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
                           errors.phone
                             ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
-                            : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                            : "border-slate-200 focus:border-[#006DFA] focus:ring-[#EFFAFF]/10"
                         }`}
                       />
                       {errors.phone && (
@@ -523,7 +524,7 @@ ${message}`
                         value={formData.company}
                         onChange={handleChange}
                         placeholder="Your organization"
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-cyan-500 focus:bg-white focus:ring-4 focus:ring-cyan-500/10"
+                        className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-[#006DFA] focus:bg-white focus:ring-4 focus:ring-[#EFFAFF]/10"
                       />
                     </div>
                   </div>
@@ -546,7 +547,7 @@ ${message}`
                       className={`w-full rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-700 outline-none transition focus:bg-white focus:ring-4 ${
                         errors.enquiry
                           ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
-                          : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                          : "border-slate-200 focus:border-[#006DFA] focus:ring-[#EFFAFF]/10"
                       }`}
                     >
                       <option value="">Select an enquiry type</option>
@@ -585,7 +586,7 @@ ${message}`
                       className={`w-full resize-y rounded-xl border bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:bg-white focus:ring-4 ${
                         errors.message
                           ? "border-red-400 focus:border-red-500 focus:ring-red-500/10"
-                          : "border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/10"
+                          : "border-slate-200 focus:border-[#006DFA] focus:ring-[#EFFAFF]/10"
                       }`}
                     />
                     {errors.message && (
@@ -597,7 +598,7 @@ ${message}`
 
                   <button
                     type="submit"
-                    className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[#071426] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-cyan-700 hover:shadow-lg hover:shadow-cyan-700/20"
+                    className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[#020617] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#0052C2] hover:shadow-lg hover:shadow-[#0052C2]/20"
                   >
                     Send Enquiry
                     <Send

@@ -44,7 +44,7 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-slate-950 text-white">
-      <div className="pointer-events-none absolute -right-40 top-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-40 top-0 h-72 w-72 rounded-full bg-[#EFFAFF]/10 blur-[100px]" />
 
       <Container>
         <div className="grid grid-cols-1 gap-6 py-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6 lg:py-10">
@@ -66,12 +66,13 @@ export default function Footer() {
             </Link>
 
             <p className="mt-3 max-w-sm text-xs leading-6 text-slate-400">
-              {company.overview.description}
+              <strong className="font-bold">{company.name}</strong>
+              {company.overview.description.slice(company.name.length)}
             </p>
 
             <Link
               to={contactNavigation.path}
-              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-cyan-300 transition-colors duration-200 hover:text-white"
+              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#00BFFF] transition-colors duration-200 hover:text-[#006DFA] visited:text-[#00BFFF] active:text-[#006DFA] focus-visible:text-[#00BFFF]"
             >
               Start a Conversation
               <ArrowUpRight size={15} className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -90,7 +91,7 @@ export default function Footer() {
                   <li key={link.path}>
                     <Link
                       to={link.path}
-                      className="block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-cyan-300"
+                      className="block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-[#00BFFF] visited:text-slate-400 active:text-[#006DFA] focus-visible:text-[#00BFFF]"
                     >
                       {link.label}
                     </Link>
@@ -123,11 +124,11 @@ export default function Footer() {
 
                 return (
                   <li key={method.id} className="flex items-start gap-3">
-                    <Icon size={14} className="mt-1 shrink-0 text-cyan-400" />
+                    <Icon size={14} className="mt-1 shrink-0 text-[#00BFFF]" />
                     {href ? (
                       <a
                         href={href}
-                        className="inline-block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-cyan-300"
+                        className="inline-block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-[#00BFFF] visited:text-slate-400 active:text-[#006DFA] focus-visible:text-[#00BFFF]"
                       >
                         {method.value}
                       </a>
@@ -144,7 +145,7 @@ export default function Footer() {
             <button
               type="button"
               onClick={openTalkModal}
-              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-cyan-300 transition-colors duration-200 hover:text-white"
+              className="group mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#00BFFF] transition-colors duration-200 hover:text-[#006DFA] active:text-[#006DFA] focus-visible:text-[#00BFFF]"
             >
               {contactNavigation.label}
               <ArrowUpRight size={14} className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -155,7 +156,8 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-3 text-center sm:flex-row sm:text-left">
           <p className="text-[11px] leading-5 text-slate-500">
-            © {currentYear} WIZMAVEN. All rights reserved.
+            © {currentYear} <strong className="font-bold">WIZMAVEN</strong>.
+            All rights reserved.
           </p>
 
           <p className="text-[11px] text-slate-500">
@@ -164,7 +166,7 @@ export default function Footer() {
 
           <Link
             to="/contact"
-            className="text-[11px] text-slate-400 transition-colors duration-200 hover:text-cyan-300"
+            className="text-[11px] text-slate-400 transition-colors duration-200 hover:text-[#00BFFF] visited:text-slate-400 active:text-[#006DFA] focus-visible:text-[#00BFFF]"
           >
             Contact & Enquiries
           </Link>

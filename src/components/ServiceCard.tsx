@@ -56,14 +56,14 @@ export default function ServiceCard({
         rounded-2xl border border-slate-200/80
         bg-white p-7 shadow-sm
         transition-shadow duration-500
-        hover:border-cyan-300 hover:shadow-xl hover:shadow-cyan-950/10
+        hover:border-[#00BFFF] hover:shadow-xl hover:shadow-[#020617]/10
       "
     >
       <div
         className="
           absolute -right-12 -top-12 h-36 w-36 rounded-full
-          bg-cyan-100/70 blur-3xl transition-all duration-500
-          group-hover:bg-cyan-200/80
+          bg-[#DDF8FF]/70 blur-3xl transition-all duration-500
+          group-hover:bg-[#A9EFFF]/80
         "
       />
 
@@ -71,9 +71,9 @@ export default function ServiceCard({
         <div
           className="
             mb-7 flex h-14 w-14 items-center justify-center
-            rounded-xl border border-cyan-100 bg-cyan-50
-            text-cyan-700 transition-all duration-300
-            group-hover:scale-105 group-hover:bg-cyan-400
+            rounded-xl border border-[#DDF8FF] bg-[#EFFAFF]
+            text-[#0052C2] transition-all duration-300
+            group-hover:scale-105 group-hover:bg-[#00BFFF]
             group-hover:text-slate-950
           "
         >
@@ -81,12 +81,12 @@ export default function ServiceCard({
         </div>
 
         {service.category && (
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-700">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0052C2]">
             {service.category}
           </p>
         )}
 
-        <h3 className="mb-3 text-xl font-semibold leading-snug text-slate-950 transition-colors group-hover:text-cyan-800">
+        <h3 className="mb-3 text-xl font-semibold leading-snug text-slate-950 transition-colors group-hover:text-[#00439A]">
           {service.title}
         </h3>
 
@@ -101,7 +101,7 @@ export default function ServiceCard({
                 key={feature}
                 className="flex items-start gap-2.5 text-sm text-slate-600"
               >
-                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-500" />
+                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#EFFAFF]" />
                 <span>{feature}</span>
               </li>
             ))}
@@ -114,7 +114,7 @@ export default function ServiceCard({
             className="
               inline-flex items-center gap-2 text-sm font-semibold
               text-slate-900 transition-colors
-              hover:text-cyan-700
+              hover:text-[#0052C2]
             "
           >
             Explore Service

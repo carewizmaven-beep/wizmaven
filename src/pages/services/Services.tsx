@@ -55,7 +55,7 @@ const Services = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#071426] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/technology-solutions-hero-background.png"
           alt=""
@@ -73,7 +73,7 @@ const Services = () => {
           <div className="max-w-2xl">
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               Technology Solutions{" "}
-              <span className="text-cyan-300">
+              <span className="text-white">
                 Designed Around Your Business.
               </span>
             </h1>
@@ -85,12 +85,12 @@ const Services = () => {
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#all-services"
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-brand-gradient px-6 py-3.5 text-sm font-bold text-[#020617] transition-colors hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 Explore Our Services
                 <ArrowRight size={18} />
               </a>
-              <RequestQuoteButton className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
+              <RequestQuoteButton className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-[#00BFFF]/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#00BFFF] hover:bg-[#020617]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
                 Let's Talk
                 <ArrowRight size={18} />
               </RequestQuoteButton>
@@ -119,9 +119,9 @@ const Services = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-xl"
+                  className="rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0052C2]">
                     <Icon size={26} />
                   </div>
 
@@ -144,7 +144,7 @@ const Services = () => {
         id="all-services"
         className="relative overflow-hidden bg-slate-50 py-20 md:py-28"
       >
-        <div className="absolute -right-40 top-20 h-96 w-96 rounded-full bg-cyan-100/50 blur-[100px]" />
+        <div className="absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#DDF8FF]/50 blur-[100px]" />
 
         <Container>
           <div className="relative">
@@ -170,26 +170,26 @@ const Services = () => {
                       duration: 0.5,
                       delay: (index % 3) * 0.08,
                     }}
-                    className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-2xl hover:shadow-cyan-900/10"
+                    className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-2 hover:border-[#00BFFF] hover:shadow-2xl hover:shadow-[#020617]/10"
                   >
-                    <div className="absolute -right-16 -top-16 h-40 w-40 rounded-full bg-cyan-50 transition-transform duration-500 group-hover:scale-150" />
+                    <div className="absolute -right-16 -top-16 h-40 w-40 rounded-full bg-[#EFFAFF] transition-transform duration-500 group-hover:scale-150" />
 
                     <div className="relative flex items-start justify-between">
-                      <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#071426] text-cyan-300 transition-all duration-300 group-hover:bg-cyan-500 group-hover:text-[#071426]">
+                      <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#020617] text-[#00BFFF] transition-all duration-300 group-hover:bg-[#EFFAFF] group-hover:text-[#020617]">
                         <Icon size={26} />
                       </div>
 
-                      <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-400 transition-all duration-300 group-hover:border-cyan-500 group-hover:bg-cyan-500 group-hover:text-white">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-400 transition-all duration-300 group-hover:border-[#006DFA] group-hover:bg-[#EFFAFF] group-hover:text-[#00BFFF]">
                         <ArrowUpRight size={19} />
                       </span>
                     </div>
 
                     <div className="relative mt-7 flex flex-1 flex-col">
-                      <span className="text-xs font-bold uppercase tracking-[0.15em] text-cyan-700">
+                      <span className="text-xs font-bold uppercase tracking-[0.15em] text-[#0052C2]">
                         {service.category}
                       </span>
 
-                      <h3 className="mt-3 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-cyan-700">
+                      <h3 className="mt-3 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-[#0052C2]">
                         {service.title}
                       </h3>
 
@@ -201,7 +201,7 @@ const Services = () => {
                         {service.description}
                       </p>
 
-                      <div className="mt-7 flex items-center gap-2 text-sm font-bold text-slate-900 transition-colors group-hover:text-cyan-700">
+                      <div className="mt-7 flex items-center gap-2 text-sm font-bold text-slate-900 transition-colors group-hover:text-[#0052C2]">
                         Explore Service
                         <ArrowRight
                           size={17}
@@ -261,7 +261,7 @@ const Services = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="relative rounded-2xl border border-slate-200 bg-white p-7"
               >
-                <span className="text-4xl font-bold text-cyan-100">
+                <span className="text-4xl font-bold text-[#DDF8FF]">
                   {step.number}
                 </span>
 

@@ -12,8 +12,8 @@ export default function CTASection() {
       <Container>
         <div className="relative isolate overflow-hidden rounded-[2rem] border border-slate-800 bg-slate-950 px-6 py-12 shadow-xl shadow-slate-900/10 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-            <div className="absolute -left-40 -top-40 h-96 w-96 rounded-full bg-cyan-500/15 blur-[120px]" />
-            <div className="absolute -bottom-48 -right-32 h-96 w-96 rounded-full bg-blue-600/15 blur-[120px]" />
+            <div className="absolute -left-40 -top-40 h-96 w-96 rounded-full bg-[#EFFAFF]/15 blur-[120px]" />
+            <div className="absolute -bottom-48 -right-32 h-96 w-96 rounded-full bg-[#0060DF]/15 blur-[120px]" />
             <div className="absolute inset-0 opacity-[0.07] [background-image:linear-gradient(rgba(255,255,255,0.3)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.3)_1px,transparent_1px)] [background-size:60px_60px]" />
           </div>
 

@@ -6,7 +6,7 @@ export default function PageHeroArtwork({ variant }: PageHeroArtworkProps) {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-2/3 overflow-hidden text-cyan-300/30 md:block"
+      className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-2/3 overflow-hidden text-[#00BFFF]/30 md:block"
       data-variant={variant}
     >
       <svg

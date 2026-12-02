@@ -53,8 +53,8 @@ export default function HardwareSupport() {
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
         <PageHeroArtwork variant="hardware-support" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-cyan-600/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
+        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2">
@@ -66,7 +66,7 @@ export default function HardwareSupport() {
                 className="mt-7 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
               >
                 Support That Keeps
-                <span className="block bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent">
+                <span className="block text-white">
                   Technology Moving.
                 </span>
               </motion.h1>
@@ -90,7 +90,7 @@ export default function HardwareSupport() {
               >
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
+                  className="inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 text-sm font-semibold text-slate-950 transition hover:brightness-110"
                 >
                   Get Support
                   <ArrowUpRight size={17} />
@@ -98,7 +98,7 @@ export default function HardwareSupport() {
 
                 <Link
                   to="/what-we-do/hardware/products"
-                  className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-300 hover:text-cyan-300"
+                  className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-[#00BFFF] hover:text-[#00BFFF]"
                 >
                   Explore Hardware
                   <ArrowRight size={17} />
@@ -112,29 +112,29 @@ export default function HardwareSupport() {
               transition={{ duration: 0.8 }}
               className="relative mx-auto flex aspect-square w-full max-w-md items-center justify-center"
             >
-              <div className="absolute inset-8 rounded-full border border-cyan-300/20" />
-              <div className="absolute inset-16 rounded-full border border-cyan-400/20" />
-              <div className="absolute inset-24 rounded-full border border-cyan-300/20" />
-              <div className="absolute h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl" />
+              <div className="absolute inset-8 rounded-full border border-[#00BFFF]/20" />
+              <div className="absolute inset-16 rounded-full border border-[#00BFFF]/20" />
+              <div className="absolute inset-24 rounded-full border border-[#00BFFF]/20" />
+              <div className="absolute h-64 w-64 rounded-full bg-[#00BFFF]/10 blur-3xl" />
 
-              <div className="relative flex h-48 w-48 items-center justify-center rounded-[2rem] border border-cyan-300/30 bg-gradient-to-br from-slate-800 to-slate-950 shadow-[0_0_80px_rgba(6,182,212,0.15)]">
+              <div className="relative flex h-48 w-48 items-center justify-center rounded-[2rem] border border-[#00BFFF]/30 bg-gradient-to-br from-slate-800 to-slate-950 shadow-[0_0_80px_rgba(6,182,212,0.15)]">
                 <Headphones
                   size={90}
                   strokeWidth={1}
-                  className="text-cyan-300"
+                  className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent"
                 />
               </div>
 
               <div className="absolute right-8 top-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <ShieldCheck size={27} className="text-cyan-300" />
+                <ShieldCheck size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
               </div>
 
               <div className="absolute bottom-12 left-5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <Wrench size={27} className="text-cyan-300" />
+                <Wrench size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
               </div>
 
               <div className="absolute bottom-8 right-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <Settings size={27} className="text-cyan-300" />
+                <Settings size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
               </div>
             </motion.div>
           </div>
@@ -164,12 +164,12 @@ export default function HardwareSupport() {
                     delay: index * 0.1,
                   }}
                   whileHover={{ y: -7 }}
-                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:border-cyan-200 hover:shadow-xl"
+                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-cyan-400/5 transition-transform duration-500 group-hover:scale-150" />
+                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-[#00BFFF]/5 transition-transform duration-500 group-hover:scale-150" />
 
                   <div className="relative">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-cyan-300 transition-colors duration-300 group-hover:bg-cyan-400 group-hover:text-slate-950">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-[#00BFFF] transition-colors duration-300 group-hover:bg-[#00BFFF] group-hover:text-slate-950">
                       <Icon size={26} strokeWidth={1.7} />
                     </div>
 
@@ -181,7 +181,7 @@ export default function HardwareSupport() {
                       {item.description}
                     </p>
 
-                    <div className="mt-7 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-cyan-600">
+                    <div className="mt-7 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#0060DF]">
                       Business Support
                       <ArrowUpRight size={15} />
                     </div>
@@ -217,7 +217,7 @@ export default function HardwareSupport() {
                   }}
                   className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0060DF]">
                     <Icon size={28} strokeWidth={1.7} />
                   </div>
 

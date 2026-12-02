@@ -52,12 +52,12 @@ const SoftwareProducts = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#111827] py-24 text-white sm:py-32 page-hero">
+      <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-32 page-hero">
         <PageHeroArtwork variant="software" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
 
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-cyan-300/10" />
+        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
+        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
@@ -70,7 +70,7 @@ const SoftwareProducts = () => {
 
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Software That
-                <span className="block bg-gradient-to-r from-cyan-300 to-cyan-300 bg-clip-text text-transparent">
+                <span className="block text-white">
                   Moves Business Forward.
                 </span>
               </h1>
@@ -83,14 +83,15 @@ const SoftwareProducts = () => {
 
               <p className="mt-4 max-w-2xl leading-7 text-slate-400">
                 From business applications to integrated digital platforms,
-                WIZMAVEN focuses on technology that addresses practical
+                <strong className="font-bold">WIZMAVEN</strong> focuses on
+                technology that addresses practical
                 business requirements.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-400"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
                 >
                   Discuss Your Requirements
                   <ArrowUpRight size={18} />
@@ -98,7 +99,7 @@ const SoftwareProducts = () => {
 
                 <Link
                   to="/technology-portfolio"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-cyan-300 hover:bg-white/5"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-[#00BFFF] hover:bg-[#020617]/40"
                 >
                   All Products
                   <ArrowRight size={18} />
@@ -130,7 +131,7 @@ const SoftwareProducts = () => {
               transition={{ duration: 0.6 }}
               className="rounded-3xl border border-slate-200 bg-slate-50 p-8 sm:p-10"
             >
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-100 text-cyan-600">
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#DDF8FF] text-[#0060DF]">
                 <MonitorSmartphone size={29} />
               </div>
 
@@ -168,9 +169,9 @@ const SoftwareProducts = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: index * 0.1 }}
-                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl"
+                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-100 to-cyan-100 text-cyan-600 transition group-hover:scale-110">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#EFFAFF] to-[#EFFAFF] text-[#0060DF] transition group-hover:scale-110">
                     <Icon size={27} />
                   </div>
 
@@ -211,7 +212,7 @@ const SoftwareProducts = () => {
               transition={{ duration: 0.5 }}
               className="mx-auto mt-14 max-w-3xl rounded-3xl border border-dashed border-slate-300 bg-slate-50 px-7 py-14 text-center sm:px-12"
             >
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-100 text-cyan-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#DDF8FF] text-[#0060DF]">
                 <Code2 size={31} />
               </div>
 
@@ -227,7 +228,7 @@ const SoftwareProducts = () => {
 
               <Link
                 to="/contact"
-                className="mt-7 inline-flex items-center gap-2 rounded-full bg-cyan-600 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-500"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
               >
                 Enquire About Software
                 <ArrowUpRight size={18} />

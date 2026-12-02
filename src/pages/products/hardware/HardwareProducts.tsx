@@ -40,7 +40,7 @@ export default function HardwareProducts() {
   return (
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#07111f] py-28 text-white md:py-36 page-hero">
+      <section className="relative isolate overflow-hidden bg-[#020617] py-28 text-white md:py-36 page-hero">
         <PageHeroArtwork variant="hardware" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.2),transparent_50%)]" />
 
@@ -56,8 +56,8 @@ export default function HardwareProducts() {
                 className="mt-7 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
               >
                 Technology That
-                <span className="block bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
-                  Powers Possibilities.
+                <span className="block text-white">
+                  Powers Possibilities...
                 </span>
               </motion.h1>
 
@@ -80,14 +80,14 @@ export default function HardwareProducts() {
               >
                 <a
                   href="#hardware-categories"
-                  className="inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
+                  className="inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 text-sm font-semibold text-slate-950 transition hover:brightness-110"
                 >
                   Explore Categories
                   <ArrowRight size={17} />
                 </a>
 
                 <RequestQuoteButton
-                  className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-300 hover:text-cyan-300"
+                  className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-[#00BFFF] hover:text-[#00BFFF]"
                 >
                   Let's Talk
                   <ArrowUpRight size={17} />
@@ -123,12 +123,12 @@ export default function HardwareProducts() {
                     delay: (index % 3) * 0.1,
                   }}
                   whileHover={{ y: -7 }}
-                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:border-cyan-200 hover:shadow-xl"
+                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-cyan-400/5 transition-transform duration-500 group-hover:scale-150" />
+                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-[#00BFFF]/5 transition-transform duration-500 group-hover:scale-150" />
 
                   <div className="relative">
-                    <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-cyan-300 transition-colors duration-300 group-hover:bg-cyan-400 group-hover:text-slate-950">
+                    <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-[#00BFFF] transition-colors duration-300 group-hover:bg-[#00BFFF] group-hover:text-slate-950">
                       <Icon size={27} strokeWidth={1.7} />
                     </div>
 
@@ -145,7 +145,7 @@ export default function HardwareProducts() {
                         Hardware Category
                       </span>
 
-                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition-all group-hover:bg-cyan-400 group-hover:text-slate-950">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition-all group-hover:bg-[#00BFFF] group-hover:text-slate-950">
                         <ArrowUpRight size={17} />
                       </span>
                     </div>
@@ -176,7 +176,7 @@ export default function HardwareProducts() {
 
               <Link
                 to="/what-we-do/hardware/solutions"
-                className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-cyan-600"
+                className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-[#0060DF]"
               >
                 Explore Hardware Solutions
                 <ArrowRight size={17} />
@@ -216,7 +216,7 @@ export default function HardwareProducts() {
                     <Icon
                       size={27}
                       strokeWidth={1.7}
-                      className="text-cyan-600"
+                      className="text-[#0060DF]"
                     />
 
                     <h3 className="mt-5 font-semibold text-slate-900">

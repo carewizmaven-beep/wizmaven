@@ -12,11 +12,11 @@ export const company = {
 
   overview: {
     eyebrow: "WHO WE ARE",
-    heading: "IT Solutions Since 2018.",
+    heading: "Driving Innovation. Delivering Excellence. Since 2018.",
     description:
-      "WIZMAVEN helps organisations automate processes, scale operations and reduce costs through innovative, cost-effective technology solutions.",
+      "WIZMAVEN empowers organisations through intelligent, integrated and cost-effective technology solutions designed to simplify operations and accelerate business growth.",
     secondaryDescription:
-      "Our young, dynamic team combines experience across diverse industries, IT and business processes to deliver solutions that enhance efficiency, productivity and cost-effectiveness.",
+      "• Innovative Technology: Leveraging modern technologies to transform business challenges into smarter solutions.\n• Operational Excellence: Simplifying processes, improving efficiency and optimising business performance.\n• Expertise That Delivers: Combining technical knowledge, industry experience and business process understanding.\n• Dynamic Team, Shared Vision: Bringing together young, skilled professionals driven by innovation and customer success.",
   },
 
   vision: {

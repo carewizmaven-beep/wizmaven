@@ -101,7 +101,7 @@ export default function CloudSolution() {
           </p>
           <Link
             to="/what-we-do"
-            className="mt-6 inline-flex items-center gap-2 font-semibold text-cyan-600"
+            className="mt-6 inline-flex items-center gap-2 font-semibold text-[#0060DF]"
           >
             Back to Services <ArrowRight size={18} />
           </Link>
@@ -116,8 +116,8 @@ export default function CloudSolution() {
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
         <PageHeroArtwork variant="cloud-solutions" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.28),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-cyan-600/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
+        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
 
         <Container>
           <motion.div
@@ -128,7 +128,7 @@ export default function CloudSolution() {
           >
             <Link
               to="/what-we-do"
-              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
+              className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-[#00BFFF] transition hover:text-[#00BFFF]"
             >
               <ArrowRight className="rotate-180" size={16} />
               Back to Services
@@ -151,14 +151,14 @@ export default function CloudSolution() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300"
+                className="inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 text-sm font-bold text-[#020617] transition-colors hover:brightness-110"
               >
                 Discuss Your Cloud Needs
                 <ArrowUpRight size={19} />
               </Link>
 
               <RequestQuoteButton
-                className="inline-flex items-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                className="inline-flex items-center gap-3 rounded-full border border-[#00BFFF]/70 bg-slate-950/20 px-7 py-4 text-sm font-semibold text-white transition-colors hover:border-[#00BFFF] hover:bg-[#020617]/40"
               >
                 Let's Talk
                 <ArrowRight size={18} />
@@ -199,7 +199,7 @@ export default function CloudSolution() {
               className="relative"
             >
               <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-xl shadow-slate-200/50 md:p-10">
-                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-600 text-white shadow-lg shadow-cyan-600/20">
+                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#0060DF] text-white shadow-lg shadow-[#0060DF]/20">
                   <CloudCog size={32} />
                 </div>
 
@@ -216,7 +216,7 @@ export default function CloudSolution() {
                 </p>
 
                 <div className="mt-8 flex items-center gap-3 border-t border-slate-200 pt-6">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-cyan-100 text-cyan-700">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#DDF8FF] text-[#0052C2]">
                     <Cloud size={20} />
                   </div>
                   <span className="font-semibold text-slate-800">
@@ -249,9 +249,9 @@ export default function CloudSolution() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl hover:shadow-cyan-900/5"
+                  className="group rounded-2xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-[#A9EFFF] hover:shadow-xl hover:shadow-[#020617]/5"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-50 text-cyan-600 transition group-hover:bg-cyan-600 group-hover:text-white">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF] transition group-hover:bg-[#0060DF] group-hover:text-[#00BFFF]">
                     <Icon size={27} />
                   </div>
 
@@ -263,7 +263,7 @@ export default function CloudSolution() {
                     {item.description}
                   </p>
 
-                  <div className="mt-6 flex items-center gap-2 text-sm font-semibold text-cyan-600">
+                  <div className="mt-6 flex items-center gap-2 text-sm font-semibold text-[#0060DF]">
                     Explore possibilities
                     <ArrowRight
                       size={16}
@@ -292,7 +292,7 @@ export default function CloudSolution() {
                   <div key={benefit} className="flex items-start gap-3">
                     <CheckCircle2
                       size={21}
-                      className="mt-0.5 shrink-0 text-cyan-600"
+                      className="mt-0.5 shrink-0 text-[#0060DF]"
                     />
                     <p className="leading-7 text-slate-700">{benefit}</p>
                   </div>
@@ -301,10 +301,10 @@ export default function CloudSolution() {
             </div>
 
             <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-10">
-              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-cyan-600/20 blur-3xl" />
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#0060DF]/20 blur-3xl" />
 
               <div className="relative">
-                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-cyan-300">
+                <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-[#00BFFF]">
                   <ShieldCheck size={28} />
                 </div>
 
@@ -322,7 +322,7 @@ export default function CloudSolution() {
 
                 <Link
                   to="/contact"
-                  className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
+                  className="mt-8 inline-flex items-center gap-2 font-semibold text-[#00BFFF] transition hover:text-[#00BFFF]"
                 >
                   Start a Conversation <ArrowUpRight size={18} />
                 </Link>
@@ -351,7 +351,7 @@ export default function CloudSolution() {
                 transition={{ duration: 0.5, delay: index * 0.08 }}
                 className="rounded-2xl border border-slate-200 bg-white p-7"
               >
-                <span className="text-4xl font-bold text-cyan-100">
+                <span className="text-4xl font-bold text-[#DDF8FF]">
                   {step.number}
                 </span>
 
@@ -373,7 +373,7 @@ export default function CloudSolution() {
         <Container>
           <div className="grid gap-8 md:grid-cols-3">
             <div className="rounded-2xl border border-slate-200 p-8">
-              <Server size={30} className="text-cyan-600" />
+              <Server size={30} className="text-[#0060DF]" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 Cloud Infrastructure
               </h3>
@@ -384,7 +384,7 @@ export default function CloudSolution() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 p-8">
-              <Network size={30} className="text-cyan-600" />
+              <Network size={30} className="text-[#0060DF]" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 Connected Systems
               </h3>
@@ -395,7 +395,7 @@ export default function CloudSolution() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 p-8">
-              <LockKeyhole size={30} className="text-cyan-600" />
+              <LockKeyhole size={30} className="text-[#0060DF]" />
               <h3 className="mt-5 text-xl font-bold text-slate-900">
                 Security Considerations
               </h3>

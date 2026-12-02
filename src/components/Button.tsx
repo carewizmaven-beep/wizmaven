@@ -19,13 +19,13 @@ interface ButtonProps {
 
 const variants = {
   primary:
-    "bg-cyan-400 text-slate-950 border border-cyan-400 hover:bg-cyan-300 hover:border-cyan-300",
+    "bg-brand-gradient text-white border border-[#00BFFF] hover:brightness-110",
   secondary:
     "bg-white text-slate-950 border border-white hover:bg-slate-200 hover:border-slate-200",
   outline:
-    "bg-transparent text-white border border-white/30 hover:border-cyan-400 hover:text-cyan-300",
+    "bg-transparent text-white border border-white/30 hover:border-[#00BFFF] hover:text-[#00BFFF]",
   text:
-    "bg-transparent text-cyan-300 border border-transparent hover:text-white",
+    "bg-transparent text-[#00BFFF] border border-transparent hover:text-[#00BFFF]",
 };
 
 const sizes = {
@@ -51,7 +51,7 @@ export default function Button({
     rounded-full font-semibold tracking-wide
     transition-colors duration-300
     focus-visible:outline-none focus-visible:ring-2
-    focus-visible:ring-cyan-400 focus-visible:ring-offset-2
+    focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2
     focus-visible:ring-offset-slate-950
     disabled:pointer-events-none disabled:opacity-50
     ${variants[variant]}

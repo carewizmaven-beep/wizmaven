@@ -7,6 +7,9 @@ import {
   Lightbulb,
   ShieldCheck,
   Workflow,
+  Gauge,
+  Target,
+  Users,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -39,7 +42,7 @@ const About = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#111827] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="page-hero-banner relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/our-story-hero-background.png"
           alt=""
@@ -50,7 +53,7 @@ const About = () => {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#031027]/90 via-[#031027]/65 to-[#031027]/15"
+          className="absolute inset-0 bg-gradient-to-r from-[#020617]/90 via-[#020617]/65 to-[#020617]/15"
         />
 
         <div className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28">
@@ -64,7 +67,7 @@ const About = () => {
 
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Technology That Empowers a{" "}
-                <span className="bg-gradient-to-r from-cyan-300 to-cyan-300 bg-clip-text text-transparent">
+                <span className="text-white">
                   Smarter Tomorrow.
                 </span>
               </h1>
@@ -76,7 +79,7 @@ const About = () => {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/our-story/company"
-                  className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-400"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
                 >
                   Discover Our Company
                   <ArrowUpRight size={18} />
@@ -84,7 +87,7 @@ const About = () => {
 
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-cyan-300 hover:bg-white/5"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-[#00BFFF] hover:bg-[#020617]/40"
                 >
                   Get in Touch
                   <ArrowRight size={18} />
@@ -104,7 +107,12 @@ const About = () => {
             <div>
               <SectionHeading
                 title={company.overview.heading}
-                description={company.overview.description}
+                description={
+                  <>
+                    <strong className="font-bold">{company.name}</strong>
+                    {company.overview.description.slice(company.name.length)}
+                  </>
+                }
                 align="left"
               />
             </div>
@@ -116,7 +124,7 @@ const About = () => {
               transition={{ duration: 0.6 }}
               className="relative rounded-3xl border border-slate-200 bg-slate-50 p-8 sm:p-10"
             >
-              <div className="absolute right-7 top-7 text-cyan-100">
+              <div className="absolute right-7 top-7 text-[#DDF8FF]">
                 <Building2 size={66} />
               </div>
 
@@ -127,12 +135,27 @@ const About = () => {
                   A Technology-Led Approach to Business Progress.
                 </h3>
 
-                <p className="mt-5 leading-8 text-slate-600">
-                  {company.overview.secondaryDescription}
-                </p>
+                <div className="mt-5 grid gap-3 leading-7 text-slate-600">
+                  {[
+                    { Icon: Lightbulb, title: "Innovative Technology", description: "Leveraging modern technologies to transform business challenges into smarter solutions." },
+                    { Icon: Gauge, title: "Operational Excellence", description: "Simplifying processes, improving efficiency and optimising business performance." },
+                    { Icon: Target, title: "Expertise That Delivers", description: "Combining technical knowledge, industry experience and business process understanding." },
+                    { Icon: Users, title: "Dynamic Team, Shared Vision", description: "Bringing together young, skilled professionals driven by innovation and customer success." },
+                  ].map(({ Icon, title, description }) => (
+                    <div key={title} className="flex items-start gap-3">
+                      <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#DDF8FF] text-[#0060DF]">
+                        <Icon size={17} strokeWidth={2} />
+                      </div>
+                      <p>
+                        <strong className="font-semibold text-slate-900">{title}:</strong>{" "}
+                        {description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
 
                 <div className="mt-8 flex items-center gap-3 border-t border-slate-200 pt-6">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-100 text-cyan-600">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#DDF8FF] text-[#0060DF]">
                     <Compass size={22} />
                   </div>
                   <div>
@@ -184,7 +207,7 @@ const About = () => {
       <section className="bg-slate-50 py-24">
         <Container>
           <div className="mx-auto max-w-4xl text-center">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-100 text-cyan-600">
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#DDF8FF] text-[#0060DF]">
               <Compass size={32} />
             </div>
 
@@ -220,9 +243,9 @@ const About = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: index * 0.1 }}
-                  className="rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-xl"
+                  className="rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0060DF]">
                     <Icon size={27} />
                   </div>
 
@@ -241,8 +264,8 @@ const About = () => {
       </section>
 
       {/* Future Goals */}
-      <section className="relative overflow-hidden bg-[#07172f] py-24 text-white">
-        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl" />
+      <section className="relative overflow-hidden bg-[#020617] py-24 text-white">
+        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
 
         <Container>
           <div className="relative mx-auto max-w-6xl">

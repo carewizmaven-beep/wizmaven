@@ -28,7 +28,7 @@ export default function ProductCard({
         group flex h-full flex-col overflow-hidden
         rounded-2xl border border-slate-200
         bg-white shadow-sm transition-shadow duration-500
-        hover:border-cyan-300 hover:shadow-xl hover:shadow-cyan-950/10
+        hover:border-[#00BFFF] hover:shadow-xl hover:shadow-[#020617]/10
       "
     >
       <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-slate-100">
@@ -44,24 +44,24 @@ export default function ProductCard({
             "
           />
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-100 via-cyan-50 to-slate-200">
+          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-100 via-[#EFFAFF] to-slate-200">
             <Box
               size={64}
               strokeWidth={1}
-              className="text-cyan-700/50 transition-transform duration-500 group-hover:scale-110"
+              className="text-[#0052C2]/50 transition-transform duration-500 group-hover:scale-110"
             />
           </div>
         )}
 
         {product.featured && (
-          <span className="absolute left-4 top-4 rounded-full bg-cyan-400 px-4 py-1.5 text-xs font-semibold text-slate-950">
+          <span className="absolute left-4 top-4 rounded-full bg-[#00BFFF] px-4 py-1.5 text-xs font-semibold text-slate-950">
             Featured
           </span>
         )}
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-700">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0052C2]">
           {product.category === "software" ? "Software Product" : "Hardware Product"}
         </p>
 
@@ -79,7 +79,7 @@ export default function ProductCard({
             className="
               inline-flex items-center gap-2
               text-sm font-semibold text-slate-900
-              transition-colors hover:text-cyan-700
+              transition-colors hover:text-[#0052C2]
             "
           >
             View Details

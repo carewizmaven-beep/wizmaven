@@ -68,7 +68,7 @@ export default function WhyChooseUs() {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#111827] py-24 text-white md:py-32 page-hero">
+      <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white md:py-32 page-hero">
         <PageHeroArtwork variant="why-us" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
 
@@ -83,8 +83,8 @@ export default function WhyChooseUs() {
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
               Why Choose
-              <span className="block bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
-                WIZMAVEN?
+              <span className="block text-white">
+                <strong className="font-bold">WIZMAVEN</strong>?
               </span>
             </h1>
 
@@ -96,7 +96,7 @@ export default function WhyChooseUs() {
 
             <a
               href="/contact"
-              className="mt-9 inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 font-semibold text-slate-950 transition hover:bg-cyan-300"
+              className="mt-9 inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 font-semibold text-slate-950 transition hover:brightness-110"
             >
               Discuss Your Requirements
               <ArrowUpRight size={19} />
@@ -104,8 +104,8 @@ export default function WhyChooseUs() {
           </motion.div>
         </Container>
 
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-cyan-300/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-cyan-300/10" />
+        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
+        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
       </section>
 
       {/* Introduction */}
@@ -115,7 +115,14 @@ export default function WhyChooseUs() {
             <div>
               <SectionHeading
                 title="Technology Should Deliver Lasting Business Value."
-                description="At WIZMAVEN, we believe technology should do more than solve immediate problems. It should unlock opportunities to improve efficiency and achieve sustainable progress."
+                description={
+                  <>
+                    At <strong className="font-bold">WIZMAVEN</strong>, we
+                    believe technology should do more than solve immediate
+                    problems. It should unlock opportunities to improve
+                    efficiency and achieve sustainable progress.
+                  </>
+                }
               />
 
               <p className="mt-6 text-base leading-8 text-slate-600">
@@ -127,7 +134,7 @@ export default function WhyChooseUs() {
               <div className="mt-8 flex items-start gap-3">
                 <CheckCircle2
                   size={21}
-                  className="mt-1 shrink-0 text-cyan-600"
+                  className="mt-1 shrink-0 text-[#0060DF]"
                 />
                 <p className="text-sm leading-7 text-slate-600">
                   A practical, connected and forward-looking approach to
@@ -143,13 +150,13 @@ export default function WhyChooseUs() {
               transition={{ duration: 0.7 }}
               className="relative"
             >
-              <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-cyan-100 to-blue-100 blur-xl opacity-70" />
+              <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-[#EFFAFF] to-[#EFFAFF] blur-xl opacity-70" />
 
               <div className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-11">
-                <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-cyan-500/20 blur-3xl" />
+                <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[#EFFAFF]/20 blur-3xl" />
 
                 <div className="relative z-10">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-400/10 text-cyan-300">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#00BFFF]/10 text-[#00BFFF]">
                     <BrainCircuit size={29} />
                   </div>
 
@@ -195,10 +202,10 @@ export default function WhyChooseUs() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.07 }}
                   whileHover={{ y: -7 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:border-cyan-200 hover:shadow-xl md:p-8"
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:border-[#A9EFFF] hover:shadow-xl md:p-8"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-cyan-700 transition-colors group-hover:bg-slate-950 group-hover:text-cyan-300">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0052C2] transition-colors group-hover:bg-slate-950 group-hover:text-[#00BFFF]">
                       <Icon size={24} />
                     </div>
 
@@ -215,7 +222,7 @@ export default function WhyChooseUs() {
                     {reason.description}
                   </p>
 
-                  <div className="mt-7 h-1 w-10 rounded-full bg-cyan-500 transition-all duration-300 group-hover:w-20" />
+                  <div className="mt-7 h-1 w-10 rounded-full bg-[#EFFAFF] transition-all duration-300 group-hover:w-20" />
                 </motion.article>
               );
             })}
@@ -246,7 +253,7 @@ export default function WhyChooseUs() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="rounded-2xl border border-slate-200 p-8 transition-all hover:-translate-y-2 hover:shadow-xl"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-cyan-300">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-950 text-[#00BFFF]">
                     <Icon size={24} />
                   </div>
 
@@ -268,7 +275,7 @@ export default function WhyChooseUs() {
       <section className="bg-slate-50 py-20 md:py-24">
         <Container>
           <div className="mx-auto max-w-4xl text-center">
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-cyan-300">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-[#00BFFF]">
               <BadgeCheck size={28} />
             </div>
 

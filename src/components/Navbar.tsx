@@ -113,8 +113,8 @@ export default function Navbar() {
                   className={({ isActive }) =>
                     `whitespace-nowrap rounded-lg px-2.5 py-2.5 text-sm font-semibold transition-all duration-200 xl:px-3 ${
                       isActive
-                        ? "bg-cyan-400/10 text-cyan-300"
-                        : "text-slate-300 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300"
+                        ? "bg-[#00BFFF]/10 text-[#00BFFF]"
+                        : "text-slate-300 hover:-translate-y-0.5 hover:brightness-110/5 hover:text-[#00BFFF]"
                     }`
                   }
                 >
@@ -132,8 +132,8 @@ export default function Navbar() {
                     className={({ isActive }) =>
                       `rounded-l-lg py-2.5 pl-2.5 pr-1 text-sm font-semibold transition-all duration-200 xl:pl-3 ${
                         isActive || isNavItemActive(item, location.pathname)
-                          ? "text-cyan-300"
-                          : "text-slate-300 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300"
+                          ? "text-[#00BFFF]"
+                          : "text-slate-300 hover:-translate-y-0.5 hover:brightness-110/5 hover:text-[#00BFFF]"
                       }`
                     }
                   >
@@ -146,7 +146,7 @@ export default function Navbar() {
                     aria-label={`Show ${item.label} subpages`}
                     aria-expanded={isOpen}
                     onClick={() => toggleDropdown(item.label)}
-                    className="rounded-r-lg py-2.5 pl-1 pr-2.5 text-slate-300 transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/5 hover:text-cyan-300 xl:pr-3"
+                    className="rounded-r-lg py-2.5 pl-1 pr-2.5 text-slate-300 transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110/5 hover:text-[#00BFFF] xl:pr-3"
                   >
                     <ChevronDown
                       size={15}
@@ -161,12 +161,19 @@ export default function Navbar() {
                 {isOpen && (
                   <div className="absolute right-0 top-full z-[1100] mt-3 max-h-[75vh] w-72 overflow-y-auto rounded-xl border border-white/10 bg-slate-900 p-2 shadow-2xl shadow-black/40">
                     <div className="px-3 py-2">
-                      <p className="text-xs font-bold uppercase tracking-wider text-cyan-300">
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#00BFFF]">
                         {item.label}
                       </p>
                       {item.description && (
                         <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                          {item.description}
+                          {item.description === "Discover WIZMAVEN" ? (
+                            <>
+                              Discover{" "}
+                              <strong className="font-bold">WIZMAVEN</strong>
+                            </>
+                          ) : (
+                            item.description
+                          )}
                         </p>
                       )}
                     </div>
@@ -181,8 +188,8 @@ export default function Navbar() {
                             `block rounded-lg px-3 py-2.5 text-sm transition-all duration-200 ${
                               isActive ||
                               isNavItemActive(child, location.pathname)
-                                ? "bg-cyan-400/10 font-semibold text-cyan-300"
-                                : "text-slate-300 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
+                                ? "bg-[#00BFFF]/10 font-semibold text-[#00BFFF]"
+                                : "text-slate-300 hover:translate-x-1 hover:brightness-110/5 hover:text-[#00BFFF]"
                             }`
                           }
                         >
@@ -190,7 +197,7 @@ export default function Navbar() {
                         </NavLink>
 
                         {child.children?.length ? (
-                          <div className="mb-1 ml-3 border-l border-cyan-400/20 pl-2">
+                          <div className="mb-1 ml-3 border-l border-[#00BFFF]/20 pl-2">
                             {child.children.map((nestedChild) => (
                               <NavLink
                                 key={nestedChild.path}
@@ -198,8 +205,8 @@ export default function Navbar() {
                                 className={({ isActive }) =>
                                   `block rounded-lg px-2 py-2 text-sm transition-all duration-200 ${
                                     isActive
-                                      ? "bg-cyan-400/10 font-semibold text-cyan-300"
-                                      : "text-slate-400 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
+                                      ? "bg-[#00BFFF]/10 font-semibold text-[#00BFFF]"
+                                      : "text-slate-400 hover:translate-x-1 hover:brightness-110/5 hover:text-[#00BFFF]"
                                   }`
                                 }
                               >
@@ -220,7 +227,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={openTalkModal}
-            className="ml-2 inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-cyan-400 px-4 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/20 xl:px-5"
+            className="ml-2 inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#00BFFF] px-4 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-lg hover:shadow-[#006DFA]/20 xl:px-5"
           >
             {contactNavigation.label}
           </button>
@@ -235,7 +242,7 @@ export default function Navbar() {
             setMobileMenuOpen((current) => !current);
             setOpenDropdown(null);
           }}
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-white transition-colors hover:border-cyan-400/40 hover:text-cyan-300 lg:hidden"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-white transition-colors hover:border-[#00BFFF]/40 hover:text-[#00BFFF] lg:hidden"
         >
           {mobileMenuOpen ? <X size={23} /> : <Menu size={23} />}
         </button>
@@ -261,8 +268,8 @@ export default function Navbar() {
                     className={({ isActive }) =>
                       `rounded-lg px-4 py-3 text-sm font-semibold transition-colors ${
                         isActive
-                          ? "bg-cyan-400/10 text-cyan-300"
-                          : "text-slate-300 transition-all duration-200 hover:translate-x-1 hover:bg-white/5 hover:text-cyan-300"
+                          ? "bg-[#00BFFF]/10 text-[#00BFFF]"
+                          : "text-slate-300 transition-all duration-200 hover:translate-x-1 hover:brightness-110/5 hover:text-[#00BFFF]"
                       }`
                     }
                   >
@@ -279,8 +286,8 @@ export default function Navbar() {
                       className={({ isActive }) =>
                         `flex-1 rounded-l-lg px-4 py-3 text-sm font-semibold transition-all duration-200 ${
                           isActive || isNavItemActive(item, location.pathname)
-                            ? "text-cyan-300"
-                            : "text-slate-300 hover:bg-white/5 hover:text-cyan-300"
+                            ? "text-[#00BFFF]"
+                            : "text-slate-300 hover:brightness-110/5 hover:text-[#00BFFF]"
                         }`
                       }
                     >
@@ -292,7 +299,7 @@ export default function Navbar() {
                       aria-label={`Show ${item.label} subpages`}
                       aria-expanded={isOpen}
                       onClick={() => toggleDropdown(item.label)}
-                      className="rounded-r-lg px-4 py-3 text-slate-300 transition-colors duration-200 hover:bg-white/5 hover:text-cyan-300"
+                      className="rounded-r-lg px-4 py-3 text-slate-300 transition-colors duration-200 hover:brightness-110/5 hover:text-[#00BFFF]"
                     >
                       <ChevronDown
                         size={17}
@@ -304,7 +311,7 @@ export default function Navbar() {
                   </div>
 
                   {isOpen && (
-                    <div className="ml-4 border-l border-cyan-400/30 pb-2 pl-3">
+                    <div className="ml-4 border-l border-[#00BFFF]/30 pb-2 pl-3">
                       {item.children?.map((child) => (
                         <div key={child.path}>
                           <NavLink
@@ -313,8 +320,8 @@ export default function Navbar() {
                               `block rounded-lg px-4 py-2.5 text-sm transition-all duration-200 ${
                                 isActive ||
                                 isNavItemActive(child, location.pathname)
-                                  ? "font-semibold text-cyan-300"
-                                  : "text-slate-400 hover:translate-x-1 hover:text-cyan-300"
+                                  ? "font-semibold text-[#00BFFF]"
+                                  : "text-slate-400 hover:translate-x-1 hover:text-[#00BFFF]"
                               }`
                             }
                           >
@@ -322,7 +329,7 @@ export default function Navbar() {
                           </NavLink>
 
                           {child.children?.length ? (
-                            <div className="mb-1 ml-3 border-l border-cyan-400/20 pl-2">
+                            <div className="mb-1 ml-3 border-l border-[#00BFFF]/20 pl-2">
                               {child.children.map((nestedChild) => (
                                 <NavLink
                                   key={nestedChild.path}
@@ -330,8 +337,8 @@ export default function Navbar() {
                                   className={({ isActive }) =>
                                     `block rounded-lg px-3 py-2 text-sm transition-all duration-200 ${
                                       isActive
-                                        ? "font-semibold text-cyan-300"
-                                        : "text-slate-500 hover:translate-x-1 hover:text-cyan-300"
+                                        ? "font-semibold text-[#00BFFF]"
+                                        : "text-slate-500 hover:translate-x-1 hover:text-[#00BFFF]"
                                     }`
                                   }
                                 >
@@ -354,7 +361,7 @@ export default function Navbar() {
                 setMobileMenuOpen(false);
                 openTalkModal();
               }}
-              className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/20"
+              className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-[#00BFFF] px-5 py-3 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-lg hover:shadow-[#006DFA]/20"
             >
               {contactNavigation.label}
             </button>

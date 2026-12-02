@@ -1,9 +1,10 @@
 
 import { motion } from "framer-motion";
+import type { ReactNode } from "react";
 
 interface SectionHeadingProps {
   title: string;
-  description?: string;
+  description?: ReactNode;
   align?: "left" | "center";
   className?: string;
   light?: boolean;

@@ -151,7 +151,7 @@ export default function TalkModalProvider({
                 type="button"
                 aria-label="Close Let's Talk form"
                 onClick={closeTalkModal}
-                className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-300 transition hover:border-cyan-300/50 hover:text-cyan-300"
+                className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-300 transition hover:border-[#00BFFF]/50 hover:text-[#00BFFF]"
               >
                 <X size={20} />
               </button>
@@ -160,7 +160,7 @@ export default function TalkModalProvider({
                 <div className="py-8 text-center">
                   <CheckCircle2
                     size={48}
-                    className="mx-auto text-cyan-300"
+                    className="mx-auto text-[#00BFFF]"
                     aria-hidden="true"
                   />
                   <h2
@@ -178,7 +178,7 @@ export default function TalkModalProvider({
                   <button
                     type="button"
                     onClick={closeTalkModal}
-                    className="mt-7 rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300"
+                    className="mt-7 rounded-full bg-brand-gradient px-6 py-3 font-semibold text-slate-950 transition hover:brightness-110"
                   >
                     Done
                   </button>
@@ -204,27 +204,27 @@ export default function TalkModalProvider({
                   <form onSubmit={handleSubmit} className="mt-7 space-y-4">
                     <div className="grid gap-4 sm:grid-cols-2">
                       <label className="block text-sm font-medium text-slate-200">
-                        Name <span className="text-cyan-300">*</span>
+                        Name <span className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent">*</span>
                         <input
                           autoComplete="name"
                           name="name"
                           required
                           minLength={2}
                           maxLength={100}
-                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
+                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-[#00BFFF] focus:ring-2 focus:ring-[#00BFFF]/20"
                           placeholder="Your name"
                         />
                       </label>
 
                       <label className="block text-sm font-medium text-slate-200">
-                        Email <span className="text-cyan-300">*</span>
+                        Email <span className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent">*</span>
                         <input
                           autoComplete="email"
                           name="email"
                           type="email"
                           required
                           maxLength={254}
-                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
+                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-[#00BFFF] focus:ring-2 focus:ring-[#00BFFF]/20"
                           placeholder="you@example.com"
                         />
                       </label>
@@ -232,7 +232,7 @@ export default function TalkModalProvider({
 
                     <div className="grid gap-4 sm:grid-cols-2">
                       <label className="block text-sm font-medium text-slate-200">
-                        Phone <span className="text-cyan-300">*</span>
+                        Phone <span className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent">*</span>
                         <input
                           autoComplete="tel"
                           name="phone"
@@ -241,18 +241,18 @@ export default function TalkModalProvider({
                           onChange={(event) =>
                             event.currentTarget.setCustomValidity("")
                           }
-                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
+                          className="mt-2 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-[#00BFFF] focus:ring-2 focus:ring-[#00BFFF]/20"
                           placeholder="+91 120 654 6094"
                         />
                       </label>
 
                       <label className="block text-sm font-medium text-slate-200">
-                        Enquiry type <span className="text-cyan-300">*</span>
+                        Enquiry type <span className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent">*</span>
                         <select
                           name="service"
                           required
                           defaultValue=""
-                          className="mt-2 w-full rounded-xl border border-white/15 bg-slate-900 px-4 py-3 text-white outline-none transition focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
+                          className="mt-2 w-full rounded-xl border border-white/15 bg-slate-900 px-4 py-3 text-white outline-none transition focus:border-[#00BFFF] focus:ring-2 focus:ring-[#00BFFF]/20"
                         >
                           <option value="" disabled>
                             Choose a topic
@@ -269,21 +269,21 @@ export default function TalkModalProvider({
                     </div>
 
                     <label className="block text-sm font-medium text-slate-200">
-                      How can we help? <span className="text-cyan-300">*</span>
+                      How can we help? <span className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent">*</span>
                       <textarea
                         name="message"
                         required
                         minLength={10}
                         maxLength={2000}
                         rows={4}
-                        className="mt-2 w-full resize-y rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300 focus:ring-2 focus:ring-cyan-300/20"
+                        className="mt-2 w-full resize-y rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-[#00BFFF] focus:ring-2 focus:ring-[#00BFFF]/20"
                         placeholder="Share a few details about your project or question"
                       />
                     </label>
 
                     <button
                       type="submit"
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-cyan-400 px-6 py-3.5 font-semibold text-slate-950 transition hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-gradient px-6 py-3.5 font-semibold text-slate-950 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                     >
                       Send enquiry
                       <ArrowRight size={18} />

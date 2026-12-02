@@ -34,11 +34,11 @@ const Education = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-[#071426] py-24 text-white sm:py-28 lg:py-36 page-hero">
+      <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-28 lg:py-36 page-hero">
         <PageHeroArtwork variant="education" />
         <div className="absolute inset-0 -z-10">
-          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-cyan-500/20 blur-[120px]" />
-          <div className="absolute -bottom-40 -left-20 h-96 w-96 rounded-full bg-cyan-500/20 blur-[120px]" />
+          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#EFFAFF]/20 blur-[120px]" />
+          <div className="absolute -bottom-40 -left-20 h-96 w-96 rounded-full bg-[#EFFAFF]/20 blur-[120px]" />
           <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:55px_55px]" />
         </div>
 
@@ -53,7 +53,7 @@ const Education = () => {
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-7xl">
               Transforming Education
-              <span className="block bg-gradient-to-r from-cyan-300 to-cyan-300 bg-clip-text text-transparent">
+              <span className="block text-white">
                 Through Technology.
               </span>
             </h1>
@@ -69,7 +69,7 @@ const Education = () => {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 to="/contact"
-                className="group inline-flex items-center gap-3 rounded-full bg-cyan-300 px-7 py-4 text-sm font-semibold text-[#071426] transition-all duration-300 hover:bg-white"
+                className="group inline-flex items-center gap-3 rounded-full bg-brand-gradient px-7 py-4 text-sm font-semibold text-[#020617] transition-all duration-300 hover:brightness-110"
               >
                 Discuss Your Project
                 <ArrowUpRight
@@ -80,7 +80,7 @@ const Education = () => {
 
               <a
                 href="#education-solutions"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-4 text-sm font-medium text-white transition-all duration-300 hover:border-cyan-300 hover:text-cyan-300"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-4 text-sm font-medium text-white transition-all duration-300 hover:border-[#00BFFF] hover:text-[#00BFFF]"
               >
                 Explore Solutions
                 <ArrowRight size={17} />
@@ -94,23 +94,23 @@ const Education = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="absolute right-0 top-1/2 hidden -translate-y-1/2 lg:block"
           >
-            <div className="relative flex h-80 w-80 items-center justify-center rounded-full border border-cyan-300/20">
-              <div className="absolute inset-8 rounded-full border border-cyan-300/20" />
-              <div className="absolute inset-16 rounded-full border border-cyan-300/20" />
+            <div className="relative flex h-80 w-80 items-center justify-center rounded-full border border-[#00BFFF]/20">
+              <div className="absolute inset-8 rounded-full border border-[#00BFFF]/20" />
+              <div className="absolute inset-16 rounded-full border border-[#00BFFF]/20" />
 
-              <div className="flex h-36 w-36 items-center justify-center rounded-full bg-gradient-to-br from-cyan-400/30 to-cyan-500/30 shadow-[0_0_80px_rgba(6,182,212,0.2)]">
+              <div className="flex h-36 w-36 items-center justify-center rounded-full bg-brand-gradient shadow-[0_0_80px_rgba(0, 191, 255,0.2)]">
                 <GraduationCap
                   size={76}
                   strokeWidth={1.2}
-                  className="text-cyan-200"
+                  className="text-[#A9EFFF]"
                 />
               </div>
 
-              <div className="absolute right-10 top-12 rounded-xl border border-cyan-300/20 bg-[#10263c] p-3 text-cyan-200">
+              <div className="absolute right-10 top-12 rounded-xl border border-[#00BFFF]/20 bg-[#020617] p-3 text-[#A9EFFF]">
                 <BookOpen size={24} />
               </div>
 
-              <div className="absolute bottom-12 left-8 rounded-xl border border-cyan-300/20 bg-[#10263c] p-3 text-cyan-200">
+              <div className="absolute bottom-12 left-8 rounded-xl border border-[#00BFFF]/20 bg-[#020617] p-3 text-[#A9EFFF]">
                 <Monitor size={24} />
               </div>
             </div>
@@ -137,7 +137,7 @@ const Education = () => {
               transition={{ duration: 0.6 }}
               className="relative rounded-3xl border border-slate-200 bg-slate-50 p-8 sm:p-10"
             >
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-100 text-cyan-700">
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#DDF8FF] text-[#0052C2]">
                 <Lightbulb size={28} />
               </div>
 
@@ -171,9 +171,9 @@ const Education = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className="rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-xl hover:shadow-cyan-900/5"
+                className="rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-2 hover:border-[#00BFFF] hover:shadow-xl hover:shadow-[#020617]/5"
               >
-                <span className="mb-6 block text-sm font-semibold tracking-widest text-cyan-600">
+                <span className="mb-6 block text-sm font-semibold tracking-widest text-[#0060DF]">
                   0{index + 1}
                 </span>
 
@@ -205,9 +205,9 @@ const Education = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="group rounded-3xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-xl hover:shadow-slate-900/5 sm:p-9"
+                  className="group rounded-3xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#00BFFF] hover:shadow-xl hover:shadow-slate-900/5 sm:p-9"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700 transition-colors group-hover:bg-cyan-500 group-hover:text-white">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0052C2] transition-colors group-hover:bg-[#EFFAFF] group-hover:text-[#00BFFF]">
                     <Icon size={27} />
                   </div>
 
@@ -219,7 +219,7 @@ const Education = () => {
                     {solution.description}
                   </p>
 
-                  <div className="mt-7 flex items-center gap-2 text-sm font-semibold text-cyan-700">
+                  <div className="mt-7 flex items-center gap-2 text-sm font-semibold text-[#0052C2]">
                     Explore capability
                     <ArrowUpRight
                       size={17}
@@ -234,8 +234,8 @@ const Education = () => {
       </section>
 
       {/* Benefits */}
-      <section className="relative overflow-hidden bg-[#071426] py-20 text-white sm:py-24">
-        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-[100px]" />
+      <section className="relative overflow-hidden bg-[#020617] py-20 text-white sm:py-24">
+        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-[#EFFAFF]/10 blur-[100px]" />
 
         <Container className="relative">
           <div className="grid gap-14 lg:grid-cols-2">
@@ -260,7 +260,7 @@ const Education = () => {
                 >
                   <CheckCircle2
                     size={21}
-                    className="mt-1 shrink-0 text-cyan-300"
+                    className="mt-1 shrink-0 text-[#00BFFF]"
                   />
                   <p className="leading-7 text-slate-200">{benefit}</p>
                 </motion.div>
@@ -282,9 +282,9 @@ const Education = () => {
             {education.applications.map((application) => (
               <div
                 key={application}
-                className="inline-flex items-center gap-3 rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-all duration-300 hover:border-cyan-300 hover:bg-cyan-50 hover:text-cyan-800"
+                className="inline-flex items-center gap-3 rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-all duration-300 hover:border-[#00BFFF] hover:bg-[#EFFAFF] hover:text-[#00439A]"
               >
-                <CheckCircle2 size={17} className="text-cyan-600" />
+                <CheckCircle2 size={17} className="text-[#0060DF]" />
                 {application}
               </div>
             ))}

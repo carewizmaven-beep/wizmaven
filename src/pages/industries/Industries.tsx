@@ -42,7 +42,7 @@ export default function Industries() {
   return (
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020d22] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/industries-hero-background.png"
           alt=""
@@ -61,7 +61,7 @@ export default function Industries() {
           <div className="max-w-2xl">
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               Technology Solutions Across{" "}
-              <span className="text-cyan-300">Industries.</span>
+              <span className="text-white">Industries.</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
               Every industry has distinct challenges and opportunities. We
@@ -71,14 +71,14 @@ export default function Industries() {
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#industry-list"
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-cyan-400 px-6 py-3.5 text-sm font-bold text-[#071426] transition-colors hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-brand-gradient px-6 py-3.5 text-sm font-bold text-[#020617] transition-colors hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 Explore Industries
                 <ArrowRight size={18} />
               </a>
               <Link
                 to="/contact"
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-cyan-300/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-[#00BFFF]/70 bg-slate-950/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#00BFFF] hover:bg-[#020617]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00BFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
                 Discuss Your Needs
                 <ArrowRight size={18} />
@@ -110,12 +110,12 @@ export default function Industries() {
                     delay: (index % 3) * 0.1,
                   }}
                   whileHover={{ y: -7 }}
-                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:border-cyan-200 hover:shadow-xl"
+                  className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition-all duration-300 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-cyan-400/5 transition-transform duration-500 group-hover:scale-150" />
+                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-[#00BFFF]/5 transition-transform duration-500 group-hover:scale-150" />
 
                   <div className="relative">
-                    <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-cyan-300 transition-colors duration-300 group-hover:bg-cyan-400 group-hover:text-slate-950">
+                    <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-950 text-[#00BFFF] transition-colors duration-300 group-hover:bg-[#00BFFF] group-hover:text-slate-950">
                       <Icon size={27} strokeWidth={1.7} />
                     </div>
 
@@ -123,7 +123,7 @@ export default function Industries() {
                       {industry.title}
                     </h2>
 
-                    <p className="mt-3 text-sm font-medium leading-6 text-cyan-700">
+                    <p className="mt-3 text-sm font-medium leading-6 text-[#0052C2]">
                       {industry.tagline}
                     </p>
 
@@ -133,7 +133,7 @@ export default function Industries() {
 
                     <Link
                       to={industry.route}
-                      className="mt-7 inline-flex items-center gap-2 border-t border-slate-100 pt-5 text-sm font-semibold text-slate-900 transition-colors hover:text-cyan-600"
+                      className="mt-7 inline-flex items-center gap-2 border-t border-slate-100 pt-5 text-sm font-semibold text-slate-900 transition-colors hover:text-[#0060DF]"
                     >
                       Explore Industry
                       <ArrowUpRight size={17} />
@@ -187,7 +187,7 @@ export default function Industries() {
 
               <Link
                 to="/what-we-do"
-                className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-cyan-600"
+                className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-[#0060DF]"
               >
                 Explore Our Services
                 <ArrowRight size={17} />
@@ -227,7 +227,7 @@ export default function Industries() {
                     <Icon
                       size={27}
                       strokeWidth={1.7}
-                      className="text-cyan-600"
+                      className="text-[#0060DF]"
                     />
 
                     <h3 className="mt-5 font-semibold text-slate-900">

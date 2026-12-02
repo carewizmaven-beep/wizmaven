@@ -58,12 +58,12 @@ const Retail = () => {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-[#07172f] py-24 text-white sm:py-32 page-hero">
+      <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-32 page-hero">
         <PageHeroArtwork variant="retail" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_80%_20%,rgba(6,182,212,0.22),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.22),transparent_35%)]" />
 
-        <div className="absolute -right-32 top-10 h-96 w-96 rounded-full border border-cyan-400/20" />
-        <div className="absolute -right-20 top-24 h-72 w-72 rounded-full border border-cyan-300/20" />
+        <div className="absolute -right-32 top-10 h-96 w-96 rounded-full border border-[#00BFFF]/20" />
+        <div className="absolute -right-20 top-24 h-72 w-72 rounded-full border border-[#00BFFF]/20" />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
@@ -76,7 +76,7 @@ const Retail = () => {
 
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Smarter Technology for{" "}
-                <span className="bg-gradient-to-r from-cyan-300 to-cyan-200 bg-clip-text text-transparent">
+                <span className="text-white">
                   Modern Retail.
                 </span>
               </h1>
@@ -92,7 +92,7 @@ const Retail = () => {
               <div className="mt-9 flex flex-wrap gap-4">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-400"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
                 >
                   Discuss Your Project
                   <TrendingUp size={18} />
@@ -100,7 +100,7 @@ const Retail = () => {
 
                 <Link
                   to="/what-we-do"
-                  className="inline-flex items-center rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-cyan-300 hover:bg-white/5"
+                  className="inline-flex items-center rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-[#00BFFF] hover:bg-[#020617]/40"
                 >
                   Explore Services
                 </Link>
@@ -130,7 +130,7 @@ const Retail = () => {
               transition={{ duration: 0.6 }}
               className="rounded-3xl border border-slate-200 bg-slate-50 p-8"
             >
-              <div className="mb-5 inline-flex rounded-2xl bg-cyan-100 p-3 text-cyan-600">
+              <div className="mb-5 inline-flex rounded-2xl bg-[#DDF8FF] p-3 text-[#0060DF]">
                 <Store size={28} />
               </div>
               <p className="leading-8 text-slate-600">
@@ -157,9 +157,9 @@ const Retail = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
-                className="rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl"
+                className="rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#A9EFFF] hover:shadow-xl"
               >
-                <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-50 font-bold text-cyan-600">
+                <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-[#EFFAFF] font-bold text-[#0060DF]">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <p className="leading-7 text-slate-700">{challenge}</p>
@@ -188,9 +188,9 @@ const Retail = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: index * 0.07 }}
-                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-xl"
+                  className="group rounded-3xl border border-slate-200 bg-white p-8 transition duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-100 to-cyan-100 text-cyan-600 transition group-hover:scale-110">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#EFFAFF] to-[#EFFAFF] text-[#0060DF] transition group-hover:scale-110">
                     <Icon size={27} />
                   </div>
 
@@ -209,8 +209,8 @@ const Retail = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="relative overflow-hidden bg-[#07172f] py-24 text-white">
-        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl" />
+      <section className="relative overflow-hidden bg-[#020617] py-24 text-white">
+        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
 
         <Container>
           <div className="relative grid gap-14 lg:grid-cols-2">
@@ -234,7 +234,7 @@ const Retail = () => {
                   className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.05] p-5"
                 >
                   <CheckCircle2
-                    className="mt-1 shrink-0 text-cyan-300"
+                    className="mt-1 shrink-0 text-[#00BFFF]"
                     size={21}
                   />
                   <p className="leading-7 text-slate-200">{benefit}</p>
@@ -265,9 +265,9 @@ const Retail = () => {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.35, delay: index * 0.06 }}
-                  className="flex items-center gap-3 rounded-full border border-slate-200 bg-white px-6 py-4 shadow-sm transition hover:border-cyan-200 hover:shadow-md"
+                  className="flex items-center gap-3 rounded-full border border-slate-200 bg-white px-6 py-4 shadow-sm transition hover:border-[#A9EFFF] hover:shadow-md"
                 >
-                  <Icon size={20} className="text-cyan-600" />
+                  <Icon size={20} className="text-[#0060DF]" />
                   <span className="font-medium text-slate-700">
                     {application}
                   </span>

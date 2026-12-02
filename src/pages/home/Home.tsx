@@ -5,9 +5,13 @@ import {
   Code2,
   Cpu,
   Database,
+  Gauge,
   Network,
+  Lightbulb,
   ShieldCheck,
   Sparkles,
+  Target,
+  Users,
 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -44,7 +48,7 @@ export default function Home() {
     <div className="overflow-hidden bg-white">
 
       {/* HERO SECTION */}
-      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#07172f] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
+      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
         <img
           src="/images/wizmaven-engineering-intelligence-banner.png"
           alt=""
@@ -86,7 +90,7 @@ export default function Home() {
         >
           <div className="max-w-2xl">
             <h1
-              aria-label="Smarter Technology. Better Possibilities."
+              aria-label="Smarter Technology. Better Possibilities..."
               className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
             >
               <span aria-hidden="true" className="block">
@@ -107,8 +111,8 @@ export default function Home() {
                   </motion.span>
                 ))}
               </span>
-              <span aria-hidden="true" className="block text-cyan-300">
-                {"Better Possibilities.".split("").map((character, index) => (
+              <span aria-hidden="true" className="block text-white">
+                {"Better Possibilities...".split("").map((character, index) => (
                   <motion.span
                     key={`title-second-${index}`}
                     className="inline-block"
@@ -127,7 +131,7 @@ export default function Home() {
                 {!reduceMotion && (
                   <motion.span
                     aria-hidden="true"
-                    className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] bg-cyan-200 align-baseline"
+                    className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] bg-[#A9EFFF] align-baseline"
                     animate={{ opacity: [1, 0, 1] }}
                     transition={{ duration: 0.9, repeat: Infinity, ease: "linear" }}
                   />
@@ -143,7 +147,8 @@ export default function Home() {
               }}
               className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl"
             >
-              WIZMAVEN delivers intelligent, integrated and future-ready
+              <strong className="font-bold">WIZMAVEN</strong> delivers
+              intelligent, integrated and future-ready
               technology solutions that simplify complexity, strengthen
               business capabilities and accelerate digital transformation. We
               combine IT infrastructure, system integration and emerging
@@ -159,14 +164,14 @@ export default function Home() {
               }}
               className="mt-7 flex flex-col gap-3 sm:flex-row"
             >
-              <Button to="/what-we-do" showArrow className="shadow-lg shadow-cyan-950/30">
+              <Button to="/what-we-do" showArrow className="shadow-lg shadow-[#020617]/30">
                 Explore Our Services
               </Button>
               <Button
                 onClick={openTalkModal}
                 variant="outline"
                 showArrow
-                className="border-cyan-300/70 bg-slate-950/20"
+                className="border-[#00BFFF]/70 bg-slate-950/20"
               >
                 Let&apos;s Talk
               </Button>
@@ -180,22 +185,41 @@ export default function Home() {
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
 
-            <AnimatedSection direction="left">
-              <h2 className="text-4xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-5xl">
+            <AnimatedSection
+              direction="left"
+              className="global-section-heading"
+            >
+              <h2 className="global-heading text-3xl font-bold leading-[1.12] tracking-[-0.035em] sm:text-4xl lg:text-5xl">
                 {company.overview.heading}
               </h2>
 
               <p className="mt-7 text-base leading-8 text-slate-600">
-                {company.overview.description}
+                <strong className="font-bold">{company.name}</strong>
+                {company.overview.description.slice(company.name.length)}
               </p>
 
-              <p className="mt-5 text-base leading-8 text-slate-600">
-                {company.overview.secondaryDescription}
-              </p>
+              <div className="mt-5 grid gap-3 text-base leading-7 text-slate-600">
+                {[
+                  { Icon: Lightbulb, title: "Innovative Technology", description: "Leveraging modern technologies to transform business challenges into smarter solutions." },
+                  { Icon: Gauge, title: "Operational Excellence", description: "Simplifying processes, improving efficiency and optimising business performance." },
+                  { Icon: Target, title: "Expertise That Delivers", description: "Combining technical knowledge, industry experience and business process understanding." },
+                  { Icon: Users, title: "Dynamic Team, Shared Vision", description: "Bringing together young, skilled professionals driven by innovation and customer success." },
+                ].map(({ Icon, title, description }) => (
+                  <div key={title} className="flex items-start gap-3">
+                    <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#DDF8FF] text-[#0060DF]">
+                      <Icon size={17} strokeWidth={2} />
+                    </div>
+                    <p>
+                      <strong className="font-semibold text-slate-900">{title}:</strong>{" "}
+                      {description}
+                    </p>
+                  </div>
+                ))}
+              </div>
 
               <Link
                 to="/our-story/company"
-                className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-700 transition-colors hover:text-blue-700"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-[#0052C2] transition-colors hover:text-[#0052C2]"
               >
                 Discover Our Company
                 <ArrowUpRight size={18} />
@@ -204,11 +228,11 @@ export default function Home() {
 
             <AnimatedSection direction="right">
               <div className="relative rounded-[2rem] border border-slate-200 bg-slate-50 p-8 sm:p-12">
-                <div className="absolute right-8 top-8 text-cyan-500/20">
+                <div className="absolute right-8 top-8 text-[#006DFA]/20">
                   <Sparkles size={64} />
                 </div>
 
-                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-700">
+                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#0052C2]">
                   Our Core Technology Capabilities
                 </p>
 
@@ -218,7 +242,7 @@ export default function Home() {
 
                     return (
                       <div key={item.title} className="flex gap-5">
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-cyan-700 shadow-sm">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-[#0052C2] shadow-sm">
                           <Icon size={22} />
                         </div>
 
@@ -291,11 +315,11 @@ export default function Home() {
 
       {/* CAPABILITIES SECTION */}
       <section className="relative overflow-hidden bg-slate-950 py-24 text-white lg:py-32">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
+        <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-[#EFFAFF]/10 blur-[120px]" />
 
         <Container>
           <SectionHeading
-            title="Connecting Technology. Unlocking Possibilities."
+            title="Connecting Technology Unlocking Possibilities..."
             description="We unite technical expertise, intelligent technologies and digital capabilities to meet evolving business requirements."
             light
           />
@@ -311,7 +335,7 @@ export default function Home() {
                   className="h-full"
                 >
                   <div className="group h-full bg-slate-950 p-8 transition-colors duration-300 hover:bg-slate-900">
-                    <div className="mb-7 flex h-12 w-12 items-center justify-center rounded-xl border border-cyan-400/20 bg-cyan-400/10 text-cyan-300 transition-transform duration-300 group-hover:-translate-y-1">
+                    <div className="mb-7 flex h-12 w-12 items-center justify-center rounded-xl border border-[#00BFFF]/20 bg-[#00BFFF]/10 text-[#00BFFF] transition-transform duration-300 group-hover:-translate-y-1">
                       <Icon size={23} />
                     </div>
 
@@ -330,7 +354,7 @@ export default function Home() {
 
           <div className="mt-12 text-center">
             <Button to="/our-story" variant="outline" showArrow>
-              Discover WIZMAVEN
+              Discover <strong className="font-bold">WIZMAVEN</strong>
             </Button>
           </div>
         </Container>

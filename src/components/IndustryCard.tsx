@@ -52,15 +52,15 @@ export default function IndustryCard({
         rounded-2xl border border-slate-200
         bg-white p-7 shadow-sm
         transition-all duration-500
-        hover:border-cyan-300 hover:shadow-xl hover:shadow-cyan-950/10
+        hover:border-[#00BFFF] hover:shadow-xl hover:shadow-[#020617]/10
       "
     >
       <div
         className="
           absolute -right-14 -top-14 h-40 w-40
-          rounded-full bg-cyan-100/60 blur-3xl
+          rounded-full bg-[#DDF8FF]/60 blur-3xl
           transition-colors duration-500
-          group-hover:bg-cyan-200/80
+          group-hover:bg-[#A9EFFF]/80
         "
       />
 
@@ -68,9 +68,9 @@ export default function IndustryCard({
         <div
           className="
             mb-7 flex h-14 w-14 items-center justify-center
-            rounded-xl border border-cyan-100 bg-cyan-50
-            text-cyan-700 transition-all duration-300
-            group-hover:scale-105 group-hover:bg-cyan-400
+            rounded-xl border border-[#DDF8FF] bg-[#EFFAFF]
+            text-[#0052C2] transition-all duration-300
+            group-hover:scale-105 group-hover:bg-[#00BFFF]
             group-hover:text-slate-950
           "
         >
@@ -93,7 +93,7 @@ export default function IndustryCard({
             className="
               inline-flex items-center gap-2
               text-sm font-semibold text-slate-900
-              transition-colors hover:text-cyan-700
+              transition-colors hover:text-[#0052C2]
             "
           >
             Explore Industry
