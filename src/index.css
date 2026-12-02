@@ -256,6 +256,12 @@ svg {
   margin-top: 0 !important;
 }
 
+.site-main > :is(main, div) > section:first-child[class~="text-white"] h1:not(.sr-only) {
+  background-image: linear-gradient(100deg, #ffffff 0%, #ffffff 15%, #00BFFF 48%, #006DFA 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 /* Responsive font-size utilities can reset the line height of hero titles. */
 .page-hero h1[class~="leading-tight"] {
   line-height: 1.25;
