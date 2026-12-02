@@ -57,7 +57,7 @@ export default function HardwareProducts() {
               >
                 Technology That
                 <span className="block text-white">
-                  Powers Possibilities...
+                  Powers Possibilities
                 </span>
               </motion.h1>
 
@@ -67,9 +67,8 @@ export default function HardwareProducts() {
                 transition={{ duration: 0.7, delay: 0.2 }}
                 className="mt-7 max-w-xl text-base leading-8 text-slate-300"
               >
-                Explore hardware categories that support business computing,
-                connected workplaces, secure infrastructure, and dependable
-                technology environments.
+                Power your business with dependable hardware solutions that
+                deliver performance, connectivity and operational reliability.
               </motion.p>
 
               <motion.div

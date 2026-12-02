@@ -68,7 +68,7 @@ const About = () => {
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Technology That Empowers a{" "}
                 <span className="text-white">
-                  Smarter Tomorrow.
+                  Smarter Tomorrow...
                 </span>
               </h1>
 

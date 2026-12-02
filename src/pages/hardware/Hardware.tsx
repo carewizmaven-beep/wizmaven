@@ -77,7 +77,7 @@ export default function Hardware() {
           <div className="max-w-2xl">
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               Hardware That{" "}
-              <span className="text-white">Powers Your Business.</span>
+              <span className="text-white">Powers Your Business...</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
               Establish a dependable technology foundation with hardware

@@ -55,17 +55,15 @@ export default function HardwareProucts() {
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-              Explore Hardware Products.
+              Explore Hardware Products
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              Discover hardware equipment and technology options across
-              computing, networking, storage, security, and infrastructure.
-            </p>
-
             <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              Find the hardware categories relevant to your organization and
-              discuss your requirements with our team.
+              Discover the hardware that powers modern business environments.
+              From high-performance computing and enterprise servers to
+              advanced networking, storage and security equipment, explore
+              technology options that bring reliability, efficiency and
+              connectivity to your IT infrastructure.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

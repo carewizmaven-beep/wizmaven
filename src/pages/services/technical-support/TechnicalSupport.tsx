@@ -184,12 +184,12 @@ export default function TechnicalSupport() {
               {supportService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {supportService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {supportService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Technology should enable business progress, not become an
+              operational challenge. We provide structured IT management and
+              ongoing support to help organisations maintain infrastructure
+              reliability, resolve technical issues, optimise system
+              performance and create a dependable technology environment.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

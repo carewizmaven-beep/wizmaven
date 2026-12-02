@@ -140,12 +140,12 @@ export default function Cybersecurity() {
               {securityService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {securityService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {securityService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Protect what matters most to your business with a security
+              approach built around your operational needs. From securing IT
+              infrastructure and managing technology risks to safeguarding
+              critical business information, we help organisations establish
+              stronger protection and maintain operational confidence.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

@@ -68,13 +68,12 @@ export default function CompanyOverview() {
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
               Technology
               <span className="block text-white">
-                That Moves Business Forward.
+                That Moves Business Forward
               </span>
             </h1>
 
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
-              Discover the vision, capabilities and technology-led approach
-              behind <strong className="font-bold">{company.name}</strong>.
+Technology is more than a tool for progress — it's the force that drives business forward. From simplifying operations to creating new possibilities, the right technology empowers businesses to evolve, adapt and achieve more.              behind <strong className="font-bold">{company.name}</strong>.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">

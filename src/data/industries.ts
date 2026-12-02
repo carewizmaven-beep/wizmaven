@@ -23,9 +23,10 @@ export const industries: Industry[] = [
     id: "healthcare",
     title: "Healthcare & Life Science",
     shortTitle: "Healthcare",
-    tagline: "Enabling smarter and connected healthcare environments.",
+    tagline:
+      "Transforming healthcare environments through dependable IT infrastructure, advanced networking and integrated technology solutions.",
     description:
-      "Technology solutions that support healthcare operations, digital accessibility, and connected medical environments.",
+      "From connected systems to secure digital environments, we help healthcare organisations strengthen operational efficiency and embrace technology-driven progress.",
     overview:
       "Healthcare organizations require reliable systems, secure information management, and efficient digital workflows. We focus on technology solutions that support healthcare administration, information accessibility, infrastructure, and operational coordination.",
     icon: "heart-pulse",
@@ -80,9 +81,10 @@ export const industries: Industry[] = [
     id: "education",
     title: "Education",
     shortTitle: "Education",
-    tagline: "Connected, technology-enabled learning environments.",
+    tagline:
+      "Creating smarter educational environments through technology that connects classrooms, campuses and communities.",
     description:
-      "Digital solutions that support modern education, institutional operations, and connected learning experiences.",
+      "Our solutions help institutions embrace digital transformation, strengthen campus infrastructure and enable seamless learning experiences through reliable and integrated technology.",
     overview:
       "Educational institutions increasingly depend on digital platforms, connected infrastructure, and efficient administrative systems. We focus on enabling technology environments that support learning management, institutional workflows, and digital accessibility.",
     icon: "graduation-cap",
@@ -137,9 +139,10 @@ export const industries: Industry[] = [
     id: "banking-finance",
     title: "Banking & Finance",
     shortTitle: "Banking & Finance",
-    tagline: "Supporting secure and efficient financial technology environments.",
+    tagline:
+      "Financial operations demand technology that delivers reliability, security and seamless performance.",
     description:
-      "Technology infrastructure and digital solutions supporting financial operations, system integration, and information security.",
+      "We help create connected and secure IT environments through modern infrastructure, integrated systems and technology solutions that strengthen operational capabilities and support the evolving financial landscape.",
     overview:
       "Financial organizations operate in technology-intensive environments where system reliability, information security, and efficient processes are essential. We focus on supporting digital infrastructure, business applications, integration, and security-oriented technology practices.",
     icon: "landmark",
@@ -194,9 +197,10 @@ export const industries: Industry[] = [
     id: "retail",
     title: "Retail",
     shortTitle: "Retail",
-    tagline: "Connecting commerce, customers, and digital operations.",
+    tagline:
+      "Transforming retail environments through reliable technology infrastructure, connected systems and intelligent digital solutions.",
     description:
-      "Digital platforms and technology solutions that support modern retail operations and connected customer experiences.",
+      "We help retail businesses streamline operations, strengthen connectivity, integrate essential business technologies and create seamless experiences that support evolving customer expectations and business growth.",
     overview:
       "Retail and e-commerce businesses depend on connected digital platforms, efficient inventory workflows, and reliable customer-facing systems. We focus on technology solutions that support digital commerce, operational coordination, and business scalability.",
     icon: "shopping-bag",
@@ -251,9 +255,10 @@ export const industries: Industry[] = [
     id: "manufacturing",
     title: "Manufacturing",
     shortTitle: "Manufacturing",
-    tagline: "Driving connected industrial operations through technology.",
+    tagline:
+      "Driving manufacturing progress through connected technology and smarter infrastructure.",
     description:
-      "Technology solutions supporting industrial infrastructure, operational visibility, and process efficiency.",
+      "We help industries integrate essential systems, strengthen operational connectivity and create technology-enabled environments that improve coordination, simplify processes and support evolving production demands.",
     overview:
       "Manufacturing environments require coordinated systems, reliable infrastructure, and effective information flow. We focus on digital platforms and technology integration that support production-related workflows, business operations, and industrial connectivity.",
     icon: "factory",
@@ -308,9 +313,10 @@ export const industries: Industry[] = [
     id: "enterprise",
     title: "Private Corporates",
     shortTitle: "Corporate",
-    tagline: "Creating technology ecosystems for modern enterprises.",
+    tagline:
+      "Transforming enterprise operations through connected infrastructure and intelligent technology.",
     description:
-      "Integrated technology capabilities supporting enterprise operations, digital transformation, and scalable business environments.",
+      "From enterprise networking and infrastructure modernisation to system integration and managed services, we help organisations build efficient, reliable and adaptable technology ecosystems.",
     overview:
       "Enterprises manage complex operations across departments, systems, infrastructure, and digital platforms. We focus on technology solutions that improve connectivity, support operational efficiency, and align digital capabilities with organizational objectives.",
     icon: "building-2",

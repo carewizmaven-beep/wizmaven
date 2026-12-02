@@ -138,12 +138,13 @@ export default function SoftwareDevelopment() {
               {softwareService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {softwareService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {softwareService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Every business has unique processes, challenges and ambitions
+              that require more than off-the-shelf software. We develop
+              customised software solutions tailored to specific business
+              requirements, designed to streamline workflows, simplify complex
+              operations, enhance productivity and support evolving business
+              needs.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

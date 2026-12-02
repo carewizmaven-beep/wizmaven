@@ -140,12 +140,13 @@ export default function WebDevelopment() {
               {webService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {webService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {webService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              A powerful digital presence begins with an exceptional online
+              experience. We create modern, responsive and visually engaging
+              websites and web applications that combine intuitive design,
+              seamless functionality and reliable performance to help
+              businesses strengthen their digital identity, connect with
+              audiences and grow with confidence.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

@@ -83,9 +83,9 @@ export default function OurTeam() {
             
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
-              People. Ideas.
+              People Ideas
               <span className="block text-white">
-                Technology in Motion.
+                Technology in Motion
               </span>
             </h1>
 

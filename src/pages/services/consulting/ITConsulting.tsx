@@ -137,12 +137,13 @@ export default function ITConsulting() {
               {consultingService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {consultingService.tagline}
-            </p>
+           
 
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {consultingService.description}
+            <p className="mt-6 max-w-3xl text-base leading-8 text-slate-400 md:text-lg">
+              Our IT consulting approach combines business understanding,
+              technical expertise and forward-thinking strategies to help
+              organisations make smarter technology investments, streamline
+              operations and build a strong foundation for sustainable growth.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

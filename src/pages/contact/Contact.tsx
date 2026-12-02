@@ -175,7 +175,7 @@ ${message}`
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               Let's Shape What's Next
               <span className="block text-white">
-                Something Meaningful.
+                Something Meaningful...
               </span>
             </h1>
 

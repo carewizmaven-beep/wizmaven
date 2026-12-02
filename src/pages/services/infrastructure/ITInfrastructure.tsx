@@ -140,12 +140,12 @@ export default function ITInfrastructure() {
               {infrastructureService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {infrastructureService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {infrastructureService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Power your business operations with infrastructure built for
+              performance and reliability. From enterprise networking to
+              integrated IT environments, we help organisations establish
+              dependable, scalable and efficient technology foundations that
+              support daily operations and evolving business requirements.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

@@ -64,7 +64,7 @@ export const products: Product[] = [];
 
 export const productsSection = {
   eyebrow: "OUR PRODUCTS",
-  title: "Technology That Works for Your Business.",
+  title: "Technology That Works for Your Business",
   description:
     "Explore software and hardware categories tailored to business needs, operational efficiency and technology requirements.",
   primaryCta: {

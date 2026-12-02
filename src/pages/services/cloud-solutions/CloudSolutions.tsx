@@ -140,12 +140,12 @@ export default function CloudSolution() {
               {cloudService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {cloudService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {cloudService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Make your technology infrastructure more agile, accessible and
+              scalable. Our cloud-focused approach helps organisations improve
+              resource utilisation, simplify IT management, enable seamless
+              system integration and establish a flexible technology
+              foundation that grows with business requirements.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

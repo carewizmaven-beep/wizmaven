@@ -138,12 +138,12 @@ export default function MobileAppDevelopment() {
               {mobileService.title}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              {mobileService.tagline}
-            </p>
-
-            <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              {mobileService.description}
+            <p className="mt-5 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              Turn possibilities into powerful mobile experiences. From
+              intuitive interfaces to seamless functionality, we develop
+              mobile applications that combine modern technology, thoughtful
+              design and reliable performance to support evolving business
+              needs.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

@@ -71,21 +71,14 @@ const SoftwareProducts = () => {
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Software That
                 <span className="block text-white">
-                  Moves Business Forward.
+                  Moves Business Forward
                 </span>
               </h1>
 
               <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
-                Explore software solutions designed to simplify operations,
-                connect business processes and deliver better digital
-                experiences.
-              </p>
-
-              <p className="mt-4 max-w-2xl leading-7 text-slate-400">
-                From business applications to integrated digital platforms,
-                <strong className="font-bold">WIZMAVEN</strong> focuses on
-                technology that addresses practical
-                business requirements.
+                Transforming business operations with smart software solutions
+                that simplify workflows, connect processes and create better
+                digital experiences
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">

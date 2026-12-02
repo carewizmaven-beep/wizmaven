@@ -46,15 +46,14 @@ export default function MissionVision() {
             
 
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
-              Driven by Purpose.
+              Driven by Purpose
               <span className="block text-white">
-                Guided by Vision.
+                Guided by Vision
               </span>
             </h1>
 
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
-              Our mission and vision define how we approach technology,
-              innovation and the evolving needs of businesses.
+             Every meaningful achievement begins with a clear purpose and a vision for what lies ahead. Our mission and vision reflect our commitment to embracing innovation, creating meaningful impact and delivering technology solutions that empower businesses to grow, evolve and succeed in an ever-changing world.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">

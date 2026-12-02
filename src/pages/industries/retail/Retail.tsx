@@ -60,10 +60,10 @@ const Retail = () => {
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-32 page-hero">
         <PageHeroArtwork variant="retail" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_80%_20%,rgba(6,182,212,0.22),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.22),transparent_35%)]" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
 
-        <div className="absolute -right-32 top-10 h-96 w-96 rounded-full border border-[#00BFFF]/20" />
-        <div className="absolute -right-20 top-24 h-72 w-72 rounded-full border border-[#00BFFF]/20" />
+        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
+        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
@@ -77,15 +77,11 @@ const Retail = () => {
               <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Smarter Technology for{" "}
                 <span className="text-white">
-                  Modern Retail.
+                  Modern Retail
                 </span>
               </h1>
 
-              <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
-                {industry.tagline}
-              </p>
-
-              <p className="mt-4 max-w-2xl leading-7 text-slate-400">
+              <p className="mt-4 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
                 {industry.description}
               </p>
 

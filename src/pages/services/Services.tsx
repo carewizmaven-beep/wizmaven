@@ -74,7 +74,7 @@ const Services = () => {
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               Technology Solutions{" "}
               <span className="text-white">
-                Designed Around Your Business.
+                Designed Around Your Business...
               </span>
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
@@ -103,7 +103,7 @@ const Services = () => {
       <section className="py-20 md:py-28">
         <Container>
           <SectionHeading
-            title="Technology That Works for Your Business."
+            title="Technology That Works for Your Business"
             description="Every organization has different challenges. We bring together technical expertise, thoughtful planning and practical implementation to support your digital journey."
             align="center"
           />

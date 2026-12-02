@@ -61,7 +61,7 @@ export default function Industries() {
           <div className="max-w-2xl">
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
               Technology Solutions Across{" "}
-              <span className="text-white">Industries.</span>
+              <span className="text-white">Industries...</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-slate-200 sm:text-xl">
               Every industry has distinct challenges and opportunities. We

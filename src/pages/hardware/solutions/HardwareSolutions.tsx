@@ -127,18 +127,15 @@ export default function HardwareSolutions() {
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-              Hardware Solutions Tailored to Your Business.
+              Hardware Solutions Tailored to Your Business
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              Explore technology solutions across computing, networking,
-              storage, security, and IT infrastructure.
-            </p>
-
             <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              Understand different hardware solution areas and discover
-              technology options that can support your organization's
-              operational requirements.
+              Every organisation needs the right technology to keep its
+              operations running efficiently. Explore a comprehensive range of
+              hardware solutions designed to support business environments,
+              enhance infrastructure performance and deliver the flexibility,
+              reliability and scalability required for long-term growth.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

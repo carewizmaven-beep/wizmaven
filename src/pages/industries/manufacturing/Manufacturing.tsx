@@ -36,11 +36,9 @@ const Manufacturing = () => {
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-28 lg:py-36 page-hero">
         <PageHeroArtwork variant="manufacturing" />
-        <div className="absolute inset-0 -z-10">
-          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#EFFAFF]/20 blur-[120px]" />
-          <div className="absolute -bottom-40 -left-20 h-96 w-96 rounded-full bg-[#EFFAFF]/20 blur-[120px]" />
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:55px_55px]" />
-        </div>
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
+        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
+        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
 
         <Container className="relative">
           <motion.div
@@ -54,15 +52,11 @@ const Manufacturing = () => {
             <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-7xl">
               Modernizing
               <span className="block text-white">
-                Manufacturing Operations.
+                Manufacturing Operations
               </span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              {manufacturing.tagline}
-            </p>
-
-            <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
+            <p className="mt-4 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
               {manufacturing.description}
             </p>
 

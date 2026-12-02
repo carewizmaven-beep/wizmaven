@@ -56,17 +56,16 @@ export default function HardwareCategories() {
             </Link>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-              Explore Our Hardware Categories.
+              Explore Our
+               Hardware Categories
             </h1>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
-              Discover hardware technologies across computing, networking,
-              storage, security, peripherals, and infrastructure.
-            </p>
-
             <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-              Explore the different technology areas that help organizations
-              establish and maintain their business IT environments.
+              Explore the technologies that keep businesses connected,
+              productive and future-ready. Discover hardware categories
+              spanning computing, networking, data storage, security and
+              infrastructure, bringing together the essential components of a
+              reliable and efficient IT ecosystem.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">

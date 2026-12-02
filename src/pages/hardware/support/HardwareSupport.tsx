@@ -67,7 +67,7 @@ export default function HardwareSupport() {
               >
                 Support That Keeps
                 <span className="block text-white">
-                  Technology Moving.
+                  Technology Moving
                 </span>
               </motion.h1>
 
@@ -106,37 +106,6 @@ export default function HardwareSupport() {
               </motion.div>
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8 }}
-              className="relative mx-auto flex aspect-square w-full max-w-md items-center justify-center"
-            >
-              <div className="absolute inset-8 rounded-full border border-[#00BFFF]/20" />
-              <div className="absolute inset-16 rounded-full border border-[#00BFFF]/20" />
-              <div className="absolute inset-24 rounded-full border border-[#00BFFF]/20" />
-              <div className="absolute h-64 w-64 rounded-full bg-[#00BFFF]/10 blur-3xl" />
-
-              <div className="relative flex h-48 w-48 items-center justify-center rounded-[2rem] border border-[#00BFFF]/30 bg-gradient-to-br from-slate-800 to-slate-950 shadow-[0_0_80px_rgba(6,182,212,0.15)]">
-                <Headphones
-                  size={90}
-                  strokeWidth={1}
-                  className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent"
-                />
-              </div>
-
-              <div className="absolute right-8 top-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <ShieldCheck size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
-              </div>
-
-              <div className="absolute bottom-12 left-5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <Wrench size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
-              </div>
-
-              <div className="absolute bottom-8 right-12 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl">
-                <Settings size={27} className="bg-gradient-to-r from-[#006DFA] to-[#00BFFF] bg-clip-text text-transparent" />
-              </div>
-            </motion.div>
           </div>
         </Container>
       </section>
