@@ -233,7 +233,7 @@ const Products = () => {
               />
 
               <Link
-                to="/about/why-us"
+                to="/our-story/why-us"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:gap-3"
               >
                 Discover Why WIZMAVEN

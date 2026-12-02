@@ -23,22 +23,22 @@ export default function Footer() {
       links: navigation.filter((item) =>
         [
           "/",
-          "/services",
-          "/industries",
-          "/products",
-          "/about",
+          "/what-we-do",
+          "/industries-we-serve",
+          "/technology-portfolio",
+          "/our-story",
         ].includes(item.path)
       ),
     },
     {
       title: "Our Services",
       links:
-        navigation.find((item) => item.path === "/services")?.children ?? [],
+        navigation.find((item) => item.path === "/what-we-do")?.children ?? [],
     },
     {
       title: "Company",
       links:
-        navigation.find((item) => item.path === "/about")?.children ?? [],
+        navigation.find((item) => item.path === "/our-story")?.children ?? [],
     },
   ];
 

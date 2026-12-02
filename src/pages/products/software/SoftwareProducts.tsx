@@ -97,7 +97,7 @@ const SoftwareProducts = () => {
                 </Link>
 
                 <Link
-                  to="/products"
+                  to="/technology-portfolio"
                   className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-cyan-300 hover:bg-white/5"
                 >
                   All Products

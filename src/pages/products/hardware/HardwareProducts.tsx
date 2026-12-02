@@ -175,7 +175,7 @@ export default function HardwareProducts() {
               </p>
 
               <Link
-                to="/hardware/solutions"
+                to="/what-we-do/hardware/solutions"
                 className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-cyan-600"
               >
                 Explore Hardware Solutions

@@ -32,7 +32,7 @@ export const productCategories: ProductCategory[] = [
     shortTitle: "Software",
     description:
       "Explore software solutions designed to simplify workflows, improve efficiency and support business operations.",
-    route: "/products/software",
+    route: "/technology-portfolio/software",
     icon: "code",
     audience: "Businesses seeking digital tools and software solutions",
     highlights: [
@@ -48,7 +48,7 @@ export const productCategories: ProductCategory[] = [
     shortTitle: "Hardware",
     description:
       "Discover technology hardware categories for business computing, networking and IT infrastructure requirements.",
-    route: "/products/hardware",
+    route: "/technology-portfolio/hardware",
     icon: "monitor",
     audience: "Businesses establishing or upgrading IT infrastructure",
     highlights: [
@@ -69,7 +69,7 @@ export const productsSection = {
     "Explore software and hardware categories tailored to business needs, operational efficiency and technology requirements.",
   primaryCta: {
     label: "Explore Products",
-    route: "/products",
+    route: "/technology-portfolio",
   },
   secondaryCta: {
     label: "Discuss Your Requirements",

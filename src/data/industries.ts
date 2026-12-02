@@ -29,7 +29,7 @@ export const industries: Industry[] = [
     overview:
       "Healthcare organizations require reliable systems, secure information management, and efficient digital workflows. We focus on technology solutions that support healthcare administration, information accessibility, infrastructure, and operational coordination.",
     icon: "heart-pulse",
-    route: "/industries/healthcare",
+    route: "/industries-we-serve/healthcare",
     challenges: [
       "Fragmented information systems",
       "Manual administrative workflows",
@@ -86,7 +86,7 @@ export const industries: Industry[] = [
     overview:
       "Educational institutions increasingly depend on digital platforms, connected infrastructure, and efficient administrative systems. We focus on enabling technology environments that support learning management, institutional workflows, and digital accessibility.",
     icon: "graduation-cap",
-    route: "/industries/education",
+    route: "/industries-we-serve/education",
     challenges: [
       "Disconnected institutional systems",
       "Manual student administration",
@@ -143,7 +143,7 @@ export const industries: Industry[] = [
     overview:
       "Financial organizations operate in technology-intensive environments where system reliability, information security, and efficient processes are essential. We focus on supporting digital infrastructure, business applications, integration, and security-oriented technology practices.",
     icon: "landmark",
-    route: "/industries/banking-finance",
+    route: "/industries-we-serve/banking-finance",
     challenges: [
       "Complex technology infrastructure",
       "Data security and access requirements",
@@ -200,7 +200,7 @@ export const industries: Industry[] = [
     overview:
       "Retail and e-commerce businesses depend on connected digital platforms, efficient inventory workflows, and reliable customer-facing systems. We focus on technology solutions that support digital commerce, operational coordination, and business scalability.",
     icon: "shopping-bag",
-    route: "/industries/retail",
+    route: "/industries-we-serve/retail",
     challenges: [
       "Disconnected sales channels",
       "Inventory management complexity",
@@ -257,7 +257,7 @@ export const industries: Industry[] = [
     overview:
       "Manufacturing environments require coordinated systems, reliable infrastructure, and effective information flow. We focus on digital platforms and technology integration that support production-related workflows, business operations, and industrial connectivity.",
     icon: "factory",
-    route: "/industries/manufacturing",
+    route: "/industries-we-serve/manufacturing",
     challenges: [
       "Disconnected operational systems",
       "Limited process visibility",
@@ -314,7 +314,7 @@ export const industries: Industry[] = [
     overview:
       "Enterprises manage complex operations across departments, systems, infrastructure, and digital platforms. We focus on technology solutions that improve connectivity, support operational efficiency, and align digital capabilities with organizational objectives.",
     icon: "building-2",
-    route: "/industries/enterprise",
+    route: "/industries-we-serve/enterprise",
     challenges: [
       "Complex multi-system environments",
       "Fragmented business workflows",

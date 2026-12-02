@@ -47,7 +47,7 @@ export default function HardwareProucts() {
             className="max-w-4xl"
           >
             <Link
-              to="/hardware"
+              to="/what-we-do/hardware"
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
@@ -247,7 +247,7 @@ export default function HardwareProucts() {
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             <Link
-              to="/hardware/categories"
+              to="/what-we-do/hardware/categories"
               className="group rounded-2xl border border-slate-200 bg-white p-8 transition hover:border-cyan-200 hover:shadow-lg"
             >
               <Boxes size={30} className="text-cyan-600" />
@@ -267,7 +267,7 @@ export default function HardwareProucts() {
             </Link>
 
             <Link
-              to="/hardware/solutions"
+              to="/what-we-do/hardware/solutions"
               className="group rounded-2xl border border-slate-200 bg-white p-8 transition hover:border-cyan-200 hover:shadow-lg"
             >
               <Network size={30} className="text-cyan-600" />

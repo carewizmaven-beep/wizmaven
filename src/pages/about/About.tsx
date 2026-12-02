@@ -75,7 +75,7 @@ const About = () => {
 
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
-                  to="/about/company"
+                  to="/our-story/company"
                   className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-7 py-3.5 font-semibold text-white transition hover:bg-cyan-400"
                 >
                   Discover Our Company

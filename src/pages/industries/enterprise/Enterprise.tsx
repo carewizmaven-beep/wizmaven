@@ -21,7 +21,7 @@ import { industries } from "../../../data/industries";
 const solutionIcons = [Network, Database, Cloud, ShieldCheck];
 
 const enterprise = industries.find(
-  (industry) => industry.route === "/industries/enterprise"
+  (industry) => industry.route === "/industries-we-serve/enterprise"
 );
 
 const Enterprise = () => {

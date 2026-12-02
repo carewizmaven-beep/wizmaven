@@ -96,7 +96,7 @@ export default function OurTeam() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button to="/about/why-us" showArrow>
+              <Button to="/our-story/why-us" showArrow>
                 Why Choose Us
               </Button>
               <Button

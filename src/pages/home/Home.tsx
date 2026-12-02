@@ -159,7 +159,7 @@ export default function Home() {
               }}
               className="mt-7 flex flex-col gap-3 sm:flex-row"
             >
-              <Button to="/services" showArrow className="shadow-lg shadow-cyan-950/30">
+              <Button to="/what-we-do" showArrow className="shadow-lg shadow-cyan-950/30">
                 Explore Our Services
               </Button>
               <Button
@@ -194,7 +194,7 @@ export default function Home() {
               </p>
 
               <Link
-                to="/about/company"
+                to="/our-story/company"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-700 transition-colors hover:text-blue-700"
               >
                 Discover Our Company
@@ -256,7 +256,7 @@ export default function Home() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button to="/services" variant="outline" showArrow>
+            <Button to="/what-we-do" variant="outline" showArrow>
               Explore All Services
             </Button>
           </div>
@@ -282,7 +282,7 @@ export default function Home() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button to="/industries" variant="outline" showArrow>
+            <Button to="/industries-we-serve" variant="outline" showArrow>
               Explore All Industries
             </Button>
           </div>
@@ -329,7 +329,7 @@ export default function Home() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button to="/about" variant="outline" showArrow>
+            <Button to="/our-story" variant="outline" showArrow>
               Discover WIZMAVEN
             </Button>
           </div>

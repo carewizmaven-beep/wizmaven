@@ -97,7 +97,7 @@ export default function HardwareSupport() {
                 </Link>
 
                 <Link
-                  to="/hardware/products"
+                  to="/what-we-do/hardware/products"
                   className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-300 hover:text-cyan-300"
                 >
                   Explore Hardware

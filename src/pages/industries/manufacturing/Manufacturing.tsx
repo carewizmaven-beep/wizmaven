@@ -23,7 +23,7 @@ import { industries } from "../../../data/industries";
 const solutionIcons = [Cpu, Network, Database, ShieldCheck];
 
 const manufacturing = industries.find(
-  (industry) => industry.route === "/industries/manufacturing"
+  (industry) => industry.route === "/industries-we-serve/manufacturing"
 );
 
 const Manufacturing = () => {

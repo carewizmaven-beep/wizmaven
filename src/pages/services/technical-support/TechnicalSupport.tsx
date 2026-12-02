@@ -23,7 +23,7 @@ import { services } from "../../../data/services";
 import { useTalkModal } from "../../../components/TalkModalContext";
 
 const supportService = services.find(
-  (service) => service.route === "/services/technical-support"
+  (service) => service.route === "/what-we-do/technical-support"
 );
 
 const supportCapabilities = [
@@ -144,7 +144,7 @@ export default function TechnicalSupport() {
             Please check the technical support service entry in services.ts.
           </p>
           <Link
-            to="/services"
+            to="/what-we-do"
             className="mt-6 inline-flex items-center gap-2 font-semibold text-cyan-600"
           >
             Back to Services <ArrowRight size={18} />
@@ -171,7 +171,7 @@ export default function TechnicalSupport() {
             className="max-w-4xl"
           >
             <Link
-              to="/services"
+              to="/what-we-do"
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />

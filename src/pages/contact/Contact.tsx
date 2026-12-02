@@ -191,7 +191,7 @@ ${message}`
               </Button>
 
               <Button
-                to="/about"
+                to="/our-story"
                 variant="outline"
                 showArrow
                 className="border-white/20 text-white hover:bg-white/10"

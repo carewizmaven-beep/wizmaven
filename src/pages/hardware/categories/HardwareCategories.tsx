@@ -48,7 +48,7 @@ export default function HardwareCategories() {
             className="max-w-4xl"
           >
             <Link
-              to="/hardware"
+              to="/what-we-do/hardware"
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
@@ -154,7 +154,7 @@ export default function HardwareCategories() {
                   </div>
 
                   <Link
-                    to="/hardware/products"
+                    to="/what-we-do/hardware/products"
                     className="mt-auto inline-flex items-center gap-2 pt-7 text-sm font-semibold text-cyan-600 transition hover:text-cyan-800"
                   >
                     Explore Hardware Products
@@ -222,7 +222,7 @@ export default function HardwareCategories() {
               </p>
 
               <Link
-                to="/hardware/solutions"
+                to="/what-we-do/hardware/solutions"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
               >
                 Explore Hardware Solutions

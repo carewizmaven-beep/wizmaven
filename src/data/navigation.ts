@@ -13,95 +13,95 @@ export const navigation: NavItem[] = [
   },
   {
     label: "Our Story",
-    path: "/about",
+    path: "/our-story",
     description: "Discover WIZMAVEN",
     children: [
       {
         label: "Company Overview",
-        path: "/about/company",
+        path: "/our-story/company",
       },
       {
         label: "Mission & Vision",
-        path: "/about/mission-vision",
+        path: "/our-story/mission-vision",
       },
       {
         label: "Our Team",
-        path: "/about/team",
+        path: "/our-story/team",
       },
       {
         label: "Why Choose Us",
-        path: "/about/why-us",
+        path: "/our-story/why-us",
       },
     ],
   },
   {
     label: "What We Do",
-    path: "/services",
+    path: "/what-we-do",
     description: "Technology services that accelerate business growth",
     children: [
       {
         label: "IT Consulting",
-        path: "/services/consulting",
+        path: "/what-we-do/consulting",
         description: "Strategic guidance for smarter technology decisions.",
       },
       {
         label: "Software Development",
-        path: "/services/software-development",
+        path: "/what-we-do/software-development",
         description: "Custom software tailored to your business needs.",
       },
       {
         label: "Web Development",
-        path: "/services/web-development",
+        path: "/what-we-do/web-development",
         description: "Modern, scalable digital experiences.",
       },
       {
         label: "Mobile App Development",
-        path: "/services/mobile-app-development",
+        path: "/what-we-do/mobile-app-development",
         description: "Intuitive mobile applications for connected businesses.",
       },
       {
         label: "Cloud Solutions",
-        path: "/services/cloud-solutions",
+        path: "/what-we-do/cloud-solutions",
         description: "Flexible, scalable cloud infrastructure.",
       },
       {
         label: "IT Infrastructure",
-        path: "/services/infrastructure",
+        path: "/what-we-do/infrastructure",
         description: "Reliable, expertly managed IT infrastructure.",
       },
       {
         label: "Cybersecurity",
-        path: "/services/cybersecurity",
+        path: "/what-we-do/cybersecurity",
         description: "Proactive digital security and data protection.",
       },
       {
         label: "AMC & Technical Support",
-        path: "/services/technical-support",
+        path: "/what-we-do/technical-support",
         description: "Ongoing maintenance and responsive technical support.",
       },
       {
         label: "Hardware & Infrastructure",
-        path: "/hardware",
+        path: "/what-we-do/hardware",
         description: "Business technology, hardware and infrastructure solutions.",
         children: [
           {
             label: "Hardware Solutions",
-            path: "/hardware/solutions",
+            path: "/what-we-do/hardware/solutions",
             description: "End-to-end hardware solutions for businesses.",
           },
           {
             label: "Hardware Categories",
-            path: "/hardware/categories",
+            path: "/what-we-do/hardware/categories",
             description: "Explore hardware categories for your business.",
           },
           {
             label: "Hardware Products",
-            path: "/hardware/products",
+            path: "/what-we-do/hardware/products",
             description: "Discover technology products for modern businesses.",
           },
           {
             label: "Hardware Support",
-            path: "/hardware/support",
+            path: "/what-we-do/hardware/support",
             description: "Expert technical assistance and hardware support.",
           },
         ],
@@ -110,47 +110,47 @@ export const navigation: NavItem[] = [
   },
   {
     label: "Industries We Serve",
-    path: "/industries",
+    path: "/industries-we-serve",
     description: "Purposeful technology solutions across industries.",
     children: [
       {
         label: "Healthcare",
-        path: "/industries/healthcare",
+        path: "/industries-we-serve/healthcare",
       },
       {
         label: "Education",
-        path: "/industries/education",
+        path: "/industries-we-serve/education",
       },
       {
         label: "Banking & Finance",
-        path: "/industries/banking-finance",
+        path: "/industries-we-serve/banking-finance",
       },
       {
         label: "Retail & E-commerce",
-        path: "/industries/retail",
+        path: "/industries-we-serve/retail",
       },
       {
         label: "Manufacturing",
-        path: "/industries/manufacturing",
+        path: "/industries-we-serve/manufacturing",
       },
       {
         label: "Corporate & Enterprises",
-        path: "/industries/enterprise",
+        path: "/industries-we-serve/enterprise",
       },
     ],
   },
   {
     label: "Technology Portfolio",
-    path: "/products",
+    path: "/technology-portfolio",
     description: "Technology products designed for modern businesses.",
     children: [
       {
         label: "Software Products",
-        path: "/products/software",
+        path: "/technology-portfolio/software",
       },
       {
         label: "Hardware Products",
-        path: "/products/hardware",
+        path: "/technology-portfolio/hardware",
       },
     ],
   },

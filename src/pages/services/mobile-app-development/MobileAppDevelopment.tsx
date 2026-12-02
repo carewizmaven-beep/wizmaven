@@ -20,7 +20,7 @@ import SectionHeading from "../../../components/SectionHeading";
 import { services } from "../../../data/services";
 
 const mobileService = services.find(
-  (service) => service.route === "/services/mobile-app-development"
+  (service) => service.route === "/what-we-do/mobile-app-development"
 );
 
 const mobileCapabilities = [
@@ -98,7 +98,7 @@ export default function MobileAppDevelopment() {
             Please check the mobile app development service entry in services.ts.
           </p>
           <Link
-            to="/services"
+            to="/what-we-do"
             className="mt-6 inline-flex items-center gap-2 font-semibold text-cyan-600"
           >
             Back to Services <ArrowRight size={18} />
@@ -125,7 +125,7 @@ export default function MobileAppDevelopment() {
             className="max-w-4xl"
           >
             <Link
-              to="/services"
+              to="/what-we-do"
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />

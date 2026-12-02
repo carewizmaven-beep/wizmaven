@@ -42,7 +42,7 @@ const applicationIcons = [
 
 const Retail = () => {
   const industry = industries.find(
-    (item) => item.route === "/industries/retail"
+    (item) => item.route === "/industries-we-serve/retail"
   );
 
   if (!industry) {
@@ -99,7 +99,7 @@ const Retail = () => {
                 </Link>
 
                 <Link
-                  to="/services"
+                  to="/what-we-do"
                   className="inline-flex items-center rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-cyan-300 hover:bg-white/5"
                 >
                   Explore Services

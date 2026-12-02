@@ -23,7 +23,7 @@ import { industries } from "../../../data/industries";
 const solutionIcons = [ShieldCheck, Database, Network, LockKeyhole];
 
 const bankingFinance = industries.find(
-  (industry) => industry.route === "/industries/banking-finance"
+  (industry) => industry.route === "/industries-we-serve/banking-finance"
 );
 
 const BankingFinance = () => {

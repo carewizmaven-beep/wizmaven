@@ -75,7 +75,7 @@ export default function CompanyOverview() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button to="/about/mission-vision" showArrow>
+              <Button to="/our-story/mission-vision" showArrow>
                 Explore Mission & Vision
               </Button>
               <Button

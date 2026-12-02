@@ -57,105 +57,103 @@ function App() {
           <Route path="/" element={<Home />} />
 
           {/* About */}
-          <Route path="/about" element={<About />} />
-          <Route path="/about/company" element={<CompanyOverview />} />
+          <Route path="/our-story" element={<About />} />
+          <Route path="/our-story/company" element={<CompanyOverview />} />
           <Route
-            path="/about/mission-vision"
+            path="/our-story/mission-vision"
             element={<MissionVision />}
           />
-          <Route path="/about/team" element={<OurTeam />} />
-          <Route path="/about/why-us" element={<WhyChooseUs />} />
+          <Route path="/our-story/team" element={<OurTeam />} />
+          <Route path="/our-story/why-us" element={<WhyChooseUs />} />
 
           {/* Services */}
-          <Route path="/services" element={<Services />} />
+          <Route path="/what-we-do" element={<Services />} />
           <Route
-            path="/services/consulting"
+            path="/what-we-do/consulting"
             element={<ITConsulting />}
           />
           <Route
-            path="/services/software-development"
+            path="/what-we-do/software-development"
             element={<SoftwareDevelopment />}
           />
           <Route
-            path="/services/web-development"
+            path="/what-we-do/web-development"
             element={<WebDevelopment />}
           />
           <Route
-            path="/services/mobile-app-development"
+            path="/what-we-do/mobile-app-development"
             element={<MobileAppDevelopment />}
           />
           <Route
-            path="/services/cloud-solutions"
+            path="/what-we-do/cloud-solutions"
             element={<CloudSolution />}
           />
           <Route
-            path="/services/infrastructure"
+            path="/what-we-do/infrastructure"
             element={<ITInfrastructure />}
           />
           <Route
-            path="/services/cybersecurity"
+            path="/what-we-do/cybersecurity"
             element={<Cybersecurity />}
           />
           <Route
-            path="/services/technical-support"
+            path="/what-we-do/technical-support"
             element={<TechnicalSupport />}
+          />
+          <Route path="/what-we-do/hardware" element={<Hardware />} />
+          <Route
+            path="/what-we-do/hardware/categories"
+            element={<HardwareCategories />}
+          />
+          <Route
+            path="/what-we-do/hardware/products"
+            element={<HardwareProducts />}
+          />
+          <Route
+            path="/what-we-do/hardware/solutions"
+            element={<HardwareSolutions />}
+          />
+          <Route
+            path="/what-we-do/hardware/support"
+            element={<HardwareSupport />}
           />
 
           {/* Industries */}
-          <Route path="/industries" element={<Industries />} />
+          <Route path="/industries-we-serve" element={<Industries />} />
           <Route
-            path="/industries/healthcare"
+            path="/industries-we-serve/healthcare"
             element={<Healthcare />}
           />
           <Route
-            path="/industries/education"
+            path="/industries-we-serve/education"
             element={<Education />}
           />
           <Route
-            path="/industries/banking-finance"
+            path="/industries-we-serve/banking-finance"
             element={<BankingFinance />}
           />
           <Route
-            path="/industries/retail"
+            path="/industries-we-serve/retail"
             element={<Retail />}
           />
           <Route
-            path="/industries/manufacturing"
+            path="/industries-we-serve/manufacturing"
             element={<Manufacturing />}
           />
           <Route
-            path="/industries/enterprise"
+            path="/industries-we-serve/enterprise"
             element={<Enterprise />}
           />
 
           {/* Products */}
-          <Route path="/products" element={<Products />} />
+          <Route path="/technology-portfolio" element={<Products />} />
           <Route
-            path="/products/software"
+            path="/technology-portfolio/software"
             element={<SoftwareProducts />}
           />
           <Route
-            path="/products/hardware"
+            path="/technology-portfolio/hardware"
             element={<PortfolioHardwareProducts />}
-          />
-
-          {/* Hardware */}
-          <Route path="/hardware" element={<Hardware />} />
-          <Route
-            path="/hardware/categories"
-            element={<HardwareCategories />}
-          />
-          <Route
-            path="/hardware/products"
-            element={<HardwareProducts />}
-          />
-          <Route
-            path="/hardware/solutions"
-            element={<HardwareSolutions />}
-          />
-          <Route
-            path="/hardware/support"
-            element={<HardwareSupport />}
           />
 
           {/* Contact */}

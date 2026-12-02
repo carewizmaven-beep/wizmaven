@@ -58,7 +58,7 @@ export default function MissionVision() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button to="/about/company" showArrow>
+              <Button to="/our-story/company" showArrow>
                 Explore Company Overview
               </Button>
               <Button

@@ -31,7 +31,7 @@ export const services: Service[] = [
     overview:
       "We help organizations evaluate their technology landscape, identify operational gaps, and define practical IT strategies. From technology planning to digital transformation roadmaps, our approach focuses on aligning technology investments with business priorities.",
     icon: "brain-circuit",
-    route: "/services/consulting",
+    route: "/what-we-do/consulting",
     features: [
       "IT strategy and technology planning",
       "Technology assessment and gap analysis",
@@ -88,7 +88,7 @@ export const services: Service[] = [
     overview:
       "We approach software development with a focus on functionality, scalability, usability, and maintainability. From requirement analysis to application development, we create software solutions that support business operations and evolving organizational needs.",
     icon: "code-2",
-    route: "/services/software-development",
+    route: "/what-we-do/software-development",
     features: [
       "Custom business applications",
       "Enterprise software development",
@@ -145,7 +145,7 @@ export const services: Service[] = [
     overview:
       "We develop digital experiences that unite thoughtful interface design, functional architecture and responsive technology. We craft websites and web applications that communicate clearly, advance business objectives and deliver consistent experiences across devices.",
     icon: "monitor-smartphone",
-    route: "/services/web-development",
+    route: "/what-we-do/web-development",
     features: [
       "Corporate website development",
       "Custom web application development",
@@ -202,7 +202,7 @@ export const services: Service[] = [
     overview:
       "We develop mobile applications with a focus on usability, functionality and performance. From planning and integration through deployment, our solutions support customer engagement and business operations.",
     icon: "smartphone",
-    route: "/services/mobile-app-development",
+    route: "/what-we-do/mobile-app-development",
     features: [
       "Android application development",
       "iOS application development",
@@ -259,7 +259,7 @@ export const services: Service[] = [
     overview:
       "We help businesses explore cloud technologies for hosting, infrastructure modernization, application deployment, and system integration. Our approach considers business requirements, performance, security, and long-term operational needs.",
     icon: "cloud",
-    route: "/services/cloud-solutions",
+    route: "/what-we-do/cloud-solutions",
     features: [
       "Cloud infrastructure planning",
       "Private, public and hybrid cloud solutions",
@@ -317,7 +317,7 @@ export const services: Service[] = [
     overview:
       "We support organizations in planning, deploying, and maintaining IT infrastructure. From network environments to computing systems and infrastructure integration, our approach emphasizes reliability, connectivity, and operational continuity.",
     icon: "network",
-    route: "/services/infrastructure",
+    route: "/what-we-do/infrastructure",
     features: [
       "IT infrastructure planning",
       "Data centre setup and business continuity planning",
@@ -377,7 +377,7 @@ export const services: Service[] = [
     overview:
       "We approach cybersecurity through infrastructure awareness, security assessment, access management, and data protection practices. Our focus is to help businesses identify potential vulnerabilities and strengthen their overall security posture.",
     icon: "shield-check",
-    route: "/services/cybersecurity",
+    route: "/what-we-do/cybersecurity",
     features: [
       "Security assessment and consultation",
       "Network security planning",
@@ -436,7 +436,7 @@ export const services: Service[] = [
     overview:
       "We deliver an industry best-practice, SLA-driven service model with mission-critical 24x7 support on demand and remote management. Skilled resources cover server, storage, networking and switching across OEM brands, with pre-emptive maintenance and continuous monitoring to help minimise downtime.",
     icon: "headset",
-    route: "/services/technical-support",
+    route: "/what-we-do/technical-support",
     features: [
       "Annual Maintenance Contract planning",
       "Network, server and storage management",

@@ -186,7 +186,7 @@ export default function Industries() {
               </p>
 
               <Link
-                to="/services"
+                to="/what-we-do"
                 className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-slate-950 transition hover:text-cyan-600"
               >
                 Explore Our Services

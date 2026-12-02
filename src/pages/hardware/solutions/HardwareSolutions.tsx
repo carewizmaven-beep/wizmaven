@@ -119,7 +119,7 @@ export default function HardwareSolutions() {
             className="max-w-4xl"
           >
             <Link
-              to="/hardware"
+              to="/what-we-do/hardware"
               className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 transition hover:text-white"
             >
               <ArrowRight className="rotate-180" size={16} />
@@ -180,7 +180,7 @@ export default function HardwareSolutions() {
               </p>
 
               <Link
-                to="/hardware/categories"
+                to="/what-we-do/hardware/categories"
                 className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-600 transition hover:text-cyan-800"
               >
                 Explore Hardware Categories
@@ -339,7 +339,7 @@ export default function HardwareSolutions() {
                 </p>
 
                 <Link
-                  to="/hardware/products"
+                  to="/what-we-do/hardware/products"
                   className="mt-8 inline-flex items-center gap-2 font-semibold text-cyan-300 transition hover:text-white"
                 >
                   Explore Hardware Products
@@ -369,7 +369,7 @@ export default function HardwareSolutions() {
             </div>
 
             <Link
-              to="/hardware/support"
+              to="/what-we-do/hardware/support"
               className="mt-8 inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-cyan-600 px-7 py-4 font-semibold text-white transition hover:bg-cyan-500 md:mt-0"
             >
               Explore Hardware Support
