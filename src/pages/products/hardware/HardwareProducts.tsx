@@ -1,49 +1,35 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
 import RequestQuoteButton from "../../../components/RequestQuoteButton";
 
 import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
-  Boxes,
-  Cpu,
   HardDrive,
   Monitor,
   Network,
-  Server,
   ShieldCheck,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { hardwareCategories } from "../../../data/hardware";
 
-const categoryIcons: Record<string, LucideIcon> = {
-  computing: Monitor,
-  computer: Monitor,
-  networking: Network,
-  network: Network,
-  storage: HardDrive,
-  security: ShieldCheck,
-  peripherals: Cpu,
-  infrastructure: Server,
-  "it infrastructure": Server,
-};
-
-function getCategoryIcon(value: string): LucideIcon {
-  return categoryIcons[value.toLowerCase()] ?? Boxes;
-}
-
 export default function HardwareProducts() {
   return (
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-28 text-white md:py-36 page-hero">
-        <PageHeroArtwork variant="hardware" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.2),transparent_50%)]" />
-
+         <img
+          src="/images/hardware_products_banner (1).png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div>
@@ -109,7 +95,7 @@ export default function HardwareProducts() {
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {hardwareCategories.map((category, index) => {
-              const Icon = getCategoryIcon(category.icon);
+              const Icon = category.icon;
 
               return (
                 <motion.article

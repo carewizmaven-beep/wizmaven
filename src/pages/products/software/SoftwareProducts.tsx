@@ -1,4 +1,3 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
 
 import { motion } from "framer-motion";
 import {
@@ -53,11 +52,16 @@ const SoftwareProducts = () => {
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-32 page-hero">
-        <PageHeroArtwork variant="software" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
-
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
+        <img
+          src="/images/software_products_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">

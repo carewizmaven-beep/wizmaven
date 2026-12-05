@@ -2,32 +2,9 @@
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
-  Code2,
-  Cloud,
-  Database,
-  Headphones,
-  Laptop,
-  Network,
-  ShieldCheck,
-  Smartphone,
-  type LucideIcon,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { Service } from "../data/services";
-
-const iconMap: Record<string, LucideIcon> = {
-  code: Code2,
-  "code-2": Code2,
-  laptop: Laptop,
-  smartphone: Smartphone,
-  cloud: Cloud,
-  database: Database,
-  network: Network,
-  shield: ShieldCheck,
-  "shield-check": ShieldCheck,
-  support: Headphones,
-  headphones: Headphones,
-};
 
 interface ServiceCardProps {
   service: Service;
@@ -38,7 +15,7 @@ export default function ServiceCard({
   service,
   index = 0,
 }: ServiceCardProps) {
-  const Icon = iconMap[service.icon] || Code2;
+  const Icon = service.icon;
 
   return (
     <motion.article

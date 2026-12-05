@@ -1,18 +1,18 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
   BadgeCheck,
-  Blocks,
   BrainCircuit,
+  BriefcaseBusiness,
   CheckCircle2,
-  Compass,
-  Layers3,
-  ShieldCheck,
-  Target,
-  Workflow,
-  Zap,
+  CircleDollarSign,
+  ClipboardCheck,
+  Eye,
+  Headphones,
+  RefreshCw,
+  UserRound,
+  Wrench,
+  type LucideIcon,
 } from "lucide-react";
 
 import Container from "../../../components/Container";
@@ -21,42 +21,42 @@ import { company } from "../../../data/company";
 
 const reasons = [
   {
-    icon: BrainCircuit,
+    icon: BadgeCheck,
     number: "01",
     title: "Accountability",
     description:
       "One accountable partner from design through support, with a clear escalation path.",
   },
   {
-    icon: Blocks,
+    icon: BriefcaseBusiness,
     number: "02",
     title: "Technology Advice",
     description:
       "Vendor-neutral advice backed by multi-OEM alliances, not a single-brand sales pitch.",
   },
   {
-    icon: Target,
+    icon: RefreshCw,
     number: "03",
     title: "Transition",
     description:
       "Phased handover with shadowing, handholding and sign-offs helps reduce downtime risk.",
   },
   {
-    icon: Workflow,
+    icon: Headphones,
     number: "04",
     title: "Support",
     description:
       "24x7x365 helpdesk on demand, supported by SLAs and an escalation matrix.",
   },
   {
-    icon: ShieldCheck,
+    icon: Wrench,
     number: "05",
     title: "Maintenance",
     description:
       "Pre-emptive maintenance and continuous monitoring instead of break-fix after a failure.",
   },
   {
-    icon: Zap,
+    icon: CircleDollarSign,
     number: "06",
     title: "Cost & Value",
     description:
@@ -64,14 +64,28 @@ const reasons = [
   },
 ];
 
+const commitmentIcons: Record<string, LucideIcon> = {
+  "One Owner": UserRound,
+  "No Surprises": ClipboardCheck,
+  "No Disruption": RefreshCw,
+  "Full Visibility": Eye,
+};
+
 export default function WhyChooseUs() {
   return (
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="why-us" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
-
+        <img
+          src="/images/why_choose_us_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 28 }}
@@ -241,8 +255,7 @@ export default function WhyChooseUs() {
 
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {company.commitments.map((item, index) => {
-              const Icon =
-                [Compass, Layers3, Workflow, BadgeCheck][index] ?? BadgeCheck;
+              const Icon = commitmentIcons[item.title] ?? BadgeCheck;
 
               return (
                 <motion.div

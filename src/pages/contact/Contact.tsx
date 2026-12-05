@@ -28,16 +28,16 @@ const contactDetails = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 120 654 6094",
-    description: "+91 120 654 6094",
+    value:
+      "+91 120 654 6094\n+91 120 6546094\n99111581333\n9718922333",
+    description: "Speak with our team.",
     href: "tel:+911206546094",
   },
   {
     icon: MapPin,
-    title: "Visit Our Office",
-    value:
-      "Office No. 722, Galaxy Diamond Plaza,\nSector 4, Greater Noida West,\nUttar Pradesh, India.",
-    description: "Let's Meet & Connect.",
+    title: "Our Locations",
+    value: "NCR, CHANDIGARH, JAIPUR, INDORE, PUNE, MUMBAI, BANGLURU, CHENNAI, KOLKATA",
+    description: "We serve clients across these locations.",
     href: "",
   },
 ];
@@ -213,7 +213,7 @@ ${message}`
             align="center"
           />
 
-          <div className="mt-14 grid items-start gap-6 md:grid-cols-3">
+          <div className="mt-14 grid items-stretch gap-6 md:grid-cols-3">
             {contactDetails.map((item, index) => {
               const Icon = item.icon;
 
@@ -224,7 +224,7 @@ ${message}`
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
+                  className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#A9EFFF] hover:shadow-xl"
                 >
                   <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EFFAFF] text-[#0052C2] transition-colors group-hover:bg-[#020617] group-hover:text-[#00BFFF]">
                     <Icon size={25} />
@@ -234,7 +234,7 @@ ${message}`
                     {item.title}
                   </h3>
 
-                  {item.title === "Visit Our Office" ? (
+                  {item.title === "Our Locations" ? (
                     <>
                       <p className="mt-2 font-semibold text-[#0052C2]">
                         {item.description}
@@ -252,11 +252,10 @@ ${message}`
                         />
                         <span className="whitespace-pre-line">{item.value}</span>
                       </p>
-
                     </>
                   ) : (
                     <>
-                      <p className="mt-2 font-semibold text-[#0052C2]">
+                      <p className="mt-2 whitespace-pre-line font-semibold leading-7 text-[#0052C2]">
                         {item.value}
                       </p>
 
@@ -269,7 +268,7 @@ ${message}`
                   {item.href && (
                     <a
                       href={item.href}
-                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-slate-900 transition-colors hover:text-[#0052C2]"
+                      className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-slate-900 transition-colors hover:text-[#0052C2]"
                     >
                       Get in touch <ArrowUpRight size={16} />
                     </a>
@@ -279,20 +278,21 @@ ${message}`
             })}
           </div>
 
-          <div className="mt-8 w-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <iframe
-              title="Map showing Galaxy Diamond Plaza, Sector 4, Greater Noida West"
-              src="https://www.google.com/maps?q=Galaxy+Diamond+Plaza%2C+Sector+4%2C+Greater+Noida+West%2C+Uttar+Pradesh%2C+India&output=embed"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-              className="block h-64 w-full border-0 sm:h-80"
-            />
-          </div>
-
-          <p className="mt-2 text-xs leading-5 text-slate-500">
-            Map shows the location of Galaxy Diamond Plaza.
-          </p>
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="mt-10"
+          >
+            <div className="flex items-center justify-center px-2 py-6">
+              <img
+                src="/images/map_blue_arrows.png"
+                alt="Map of India showing WIZMAVEN locations: Chandigarh, NCR, Jaipur, Indore, Pune, Mumbai, Bengaluru, Chennai, and Kolkata"
+                className="h-auto w-full max-w-5xl rounded-2xl border border-slate-200 bg-white object-contain shadow-sm"
+              />
+            </div>
+          </motion.div>
         </Container>
       </section>
 
@@ -311,8 +311,6 @@ ${message}`
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              
-
               <h2 className="text-3xl font-bold leading-tight text-slate-900 md:text-5xl">
                 Let's Turn Your
                 <span className="block text-[#0052C2]">Ideas Into Impact.</span>
@@ -617,8 +615,6 @@ ${message}`
           </div>
         </Container>
       </section>
-
-      
     </main>
   );
 };

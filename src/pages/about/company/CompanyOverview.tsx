@@ -1,5 +1,3 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
   Building2,
@@ -53,8 +51,16 @@ export default function CompanyOverview() {
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="company" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
+        <img
+          src="/images/company_overview_hq_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
 
         <Container className="relative z-10">
           <motion.div
@@ -63,8 +69,6 @@ export default function CompanyOverview() {
             transition={{ duration: 0.7 }}
             className="max-w-4xl"
           >
-            
-
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
               Technology
               <span className="block text-white">

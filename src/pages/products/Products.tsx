@@ -3,12 +3,12 @@ import {
   ArrowRight,
   ArrowUpRight,
   Code2,
-  Cpu,
+  Monitor,
   Layers3,
   Package,
+  Target,
   ShieldCheck,
-  Sparkles,
-  Workflow,
+  TrendingUp,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -18,7 +18,7 @@ import { productCategories, products, productsSection } from "../../data/product
 
 const categoryIcons: Record<string, typeof Code2> = {
   software: Code2,
-  hardware: Cpu,
+  hardware: Monitor,
 };
 
 const Products = () => {
@@ -166,7 +166,11 @@ const Products = () => {
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-lg"
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF]">
-                    <Package size={24} />
+                    {product.category === "software" ? (
+                      <Code2 size={24} />
+                    ) : (
+                      <Monitor size={24} />
+                    )}
                   </div>
 
                   <h3 className="mt-6 text-xl font-semibold text-slate-900">
@@ -244,7 +248,7 @@ const Products = () => {
             <div className="grid gap-5 sm:grid-cols-2">
               {[
                 {
-                  icon: Workflow,
+                  icon: Target,
                   title: "Business Alignment",
                   description:
                     "Technology choices guided by operational priorities and business objectives.",
@@ -262,7 +266,7 @@ const Products = () => {
                     "Software and hardware capabilities that work together across environments.",
                 },
                 {
-                  icon: Sparkles,
+                  icon: TrendingUp,
                   title: "Future Readiness",
                   description:
                     "Technology foundations designed to adapt as business needs evolve.",

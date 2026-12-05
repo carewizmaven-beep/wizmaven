@@ -1,4 +1,3 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
 import RequestQuoteButton from "../../../components/RequestQuoteButton";
 
 import { motion } from "framer-motion";
@@ -7,20 +6,14 @@ import {
   ArrowUpRight,
   Boxes,
   CheckCircle2,
-  Cpu,
-  HardDrive,
-  Monitor,
   Network,
   Search,
-  ShieldCheck,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { hardwareCategories } from "../../../data/hardware";
-
-const productIcons = [Cpu, Network, HardDrive, ShieldCheck, Monitor, Boxes];
 
 const productBenefits = [
   "Explore hardware options across different technology categories",
@@ -34,11 +27,16 @@ export default function HardwareProucts() {
     <main className="overflow-hidden">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="hardware-products" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
-
+         <img
+          src="/images/hardware_products_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -119,7 +117,7 @@ export default function HardwareProucts() {
 
           <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
             {hardwareCategories.map((category, index) => {
-              const Icon = productIcons[index % productIcons.length];
+              const Icon = category.icon;
 
               return (
                 <motion.article

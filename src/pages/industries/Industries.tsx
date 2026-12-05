@@ -2,17 +2,11 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
-  Activity,
-  GraduationCap,
-  Landmark,
-  ShoppingBag,
-  Factory,
-  Building2,
-  Layers3,
+  Search,
+  Target,
+  RefreshCw,
   Network,
-  ShieldCheck,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import Container from "../../components/Container";
@@ -21,22 +15,6 @@ import {
   additionalIndustryVerticals,
   industries,
 } from "../../data/industries";
-
-const industryIcons: Record<string, LucideIcon> = {
-  healthcare: Activity,
-  education: GraduationCap,
-  "banking-finance": Landmark,
-  banking: Landmark,
-  finance: Landmark,
-  retail: ShoppingBag,
-  manufacturing: Factory,
-  enterprise: Building2,
-  corporate: Building2,
-};
-
-function getIndustryIcon(id: string): LucideIcon {
-  return industryIcons[id.toLowerCase()] ?? Layers3;
-}
 
 export default function Industries() {
   return (
@@ -97,7 +75,7 @@ export default function Industries() {
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {industries.map((industry, index) => {
-              const Icon = getIndustryIcon(industry.id);
+              const Icon = industry.icon;
 
               return (
                 <motion.article
@@ -197,12 +175,12 @@ export default function Industries() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 {
-                  icon: Activity,
+                  icon: Search,
                   title: "Understand",
                   description: "Identify industry needs and business challenges.",
                 },
                 {
-                  icon: Layers3,
+                  icon: Target,
                   title: "Strategize",
                   description: "Align technology with operational priorities.",
                 },
@@ -212,7 +190,7 @@ export default function Industries() {
                   description: "Connect systems, processes, and capabilities.",
                 },
                 {
-                  icon: ShieldCheck,
+                  icon: RefreshCw,
                   title: "Evolve",
                   description: "Adaptable, dependable environments designed for evolving needs.",
                 },

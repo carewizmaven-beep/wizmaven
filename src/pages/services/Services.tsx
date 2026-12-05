@@ -4,31 +4,14 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
-  Cloud,
-  Code2,
-  CodeXml,
-  Headphones,
-  Network,
+  Lightbulb,
   ShieldCheck,
-  Smartphone,
-  Sparkles,
   Target,
 } from "lucide-react";
 
 import Container from "../../components/Container";
 import SectionHeading from "../../components/SectionHeading";
 import { services } from "../../data/services";
-
-const iconMap: Record<string, React.ElementType> = {
-  consulting: Target,
-  "software-development": Code2,
-  "web-development": CodeXml,
-  "mobile-app-development": Smartphone,
-  "cloud-solutions": Cloud,
-  infrastructure: Network,
-  cybersecurity: ShieldCheck,
-  "technical-support": Headphones,
-};
 
 const serviceBenefits = [
   {
@@ -38,7 +21,7 @@ const serviceBenefits = [
       "Technology decisions aligned with your business goals and operational needs.",
   },
   {
-    icon: Sparkles,
+    icon: Lightbulb,
     title: "Purposeful Innovation",
     description:
       "Modern digital solutions designed to address real-world challenges.",
@@ -156,8 +139,7 @@ const Services = () => {
 
             <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {services.map((service, index) => {
-                const Icon =
-                  iconMap[service.id] ?? Code2;
+                const Icon = service.icon;
 
                 return (
                   <motion.a

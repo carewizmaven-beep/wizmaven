@@ -1,16 +1,12 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
 
 import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
   Activity,
-  Database,
-  Server,
   ShieldCheck,
   CheckCircle2,
   HeartPulse,
-  Stethoscope,
   Workflow,
 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -18,13 +14,6 @@ import { Link } from "react-router-dom";
 import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { industries } from "../../../data/industries";
-
-const solutionIcons = [
-  Stethoscope,
-  Database,
-  Server,
-  ShieldCheck,
-];
 
 const healthcare = industries.find(
   (industry) => industry.id === "healthcare"
@@ -39,11 +28,16 @@ const Healthcare = () => {
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-28 lg:py-36 page-hero">
-        <PageHeroArtwork variant="healthcare" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
-
+         <img
+          src="/images/healthcare_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
         <Container className="relative">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -187,7 +181,7 @@ const Healthcare = () => {
 
           <div className="mt-14 grid gap-6 md:grid-cols-2">
             {healthcare.solutions.map((solution, index) => {
-              const Icon = solutionIcons[index % solutionIcons.length];
+              const Icon = solution.icon;
 
               return (
                 <motion.div

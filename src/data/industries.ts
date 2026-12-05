@@ -1,4 +1,31 @@
 
+import {
+  Blocks,
+  Bot,
+  BookOpen,
+  Building2,
+  ChartNoAxesCombined,
+  ClipboardList,
+  Cloud,
+  Database,
+  Factory,
+  GraduationCap,
+  HeartPulse,
+  Landmark,
+  MessagesSquare,
+  Network,
+  Package,
+  RefreshCw,
+  Settings,
+  ShieldCheck,
+  ShoppingBag,
+  ShoppingCart,
+  Users,
+  Wifi,
+  Workflow,
+  type LucideIcon,
+} from "lucide-react";
+
 export interface Industry {
   id: string;
   title: string;
@@ -6,13 +33,13 @@ export interface Industry {
   tagline: string;
   description: string;
   overview: string;
-  icon: string;
+  icon: LucideIcon;
   route: string;
   challenges: string[];
   solutions: {
     title: string;
     description: string;
-    icon: string;
+    icon: LucideIcon;
   }[];
   benefits: string[];
   applications: string[];
@@ -29,7 +56,7 @@ export const industries: Industry[] = [
       "From connected systems to secure digital environments, we help healthcare organisations strengthen operational efficiency and embrace technology-driven progress.",
     overview:
       "Healthcare organizations require reliable systems, secure information management, and efficient digital workflows. We focus on technology solutions that support healthcare administration, information accessibility, infrastructure, and operational coordination.",
-    icon: "heart-pulse",
+    icon: HeartPulse,
     route: "/industries-we-serve/healthcare",
     challenges: [
       "Fragmented information systems",
@@ -42,25 +69,25 @@ export const industries: Industry[] = [
         title: "Healthcare Management Systems",
         description:
           "Digital platforms supporting administrative and operational workflows.",
-        icon: "clipboard-list",
+        icon: ClipboardList,
       },
       {
         title: "Data Management & Integration",
         description:
           "Organized information systems and connected digital environments.",
-        icon: "database",
+        icon: Database,
       },
       {
         title: "IT Infrastructure",
         description:
           "Technology infrastructure supporting reliable healthcare operations.",
-        icon: "network",
+        icon: Network,
       },
       {
         title: "Security & Data Protection",
         description:
           "Security-focused practices for sensitive digital environments.",
-        icon: "shield-check",
+        icon: ShieldCheck,
       },
     ],
     benefits: [
@@ -87,7 +114,7 @@ export const industries: Industry[] = [
       "Our solutions help institutions embrace digital transformation, strengthen campus infrastructure and enable seamless learning experiences through reliable and integrated technology.",
     overview:
       "Educational institutions increasingly depend on digital platforms, connected infrastructure, and efficient administrative systems. We focus on enabling technology environments that support learning management, institutional workflows, and digital accessibility.",
-    icon: "graduation-cap",
+    icon: GraduationCap,
     route: "/industries-we-serve/education",
     challenges: [
       "Disconnected institutional systems",
@@ -100,25 +127,25 @@ export const industries: Industry[] = [
         title: "Learning Management Platforms",
         description:
           "Digital environments supporting structured learning activities.",
-        icon: "book-open",
+        icon: BookOpen,
       },
       {
         title: "Student Management Systems",
         description:
           "Technology-enabled student information and administrative workflows.",
-        icon: "users",
+        icon: Users,
       },
       {
         title: "Smart Campus Infrastructure",
         description:
           "Connected networking and IT infrastructure for educational institutions.",
-        icon: "wifi",
+        icon: Wifi,
       },
       {
         title: "Digital Collaboration",
         description:
           "Technology platforms that support communication and collaboration.",
-        icon: "messages-square",
+        icon: MessagesSquare,
       },
     ],
     benefits: [
@@ -145,7 +172,7 @@ export const industries: Industry[] = [
       "We help create connected and secure IT environments through modern infrastructure, integrated systems and technology solutions that strengthen operational capabilities and support the evolving financial landscape.",
     overview:
       "Financial organizations operate in technology-intensive environments where system reliability, information security, and efficient processes are essential. We focus on supporting digital infrastructure, business applications, integration, and security-oriented technology practices.",
-    icon: "landmark",
+    icon: Landmark,
     route: "/industries-we-serve/banking-finance",
     challenges: [
       "Complex technology infrastructure",
@@ -158,25 +185,25 @@ export const industries: Industry[] = [
         title: "Business Application Integration",
         description:
           "Connected applications and structured business technology workflows.",
-        icon: "workflow",
+        icon: Workflow,
       },
       {
         title: "Secure IT Infrastructure",
         description:
           "Infrastructure planning with security and reliability considerations.",
-        icon: "shield-check",
+        icon: ShieldCheck,
       },
       {
         title: "Data Management",
         description:
           "Organized data environments supporting business information needs.",
-        icon: "database",
+        icon: Database,
       },
       {
         title: "Process Automation",
         description:
           "Automation opportunities for repetitive operational workflows.",
-        icon: "bot",
+        icon: Bot,
       },
     ],
     benefits: [
@@ -203,7 +230,7 @@ export const industries: Industry[] = [
       "We help retail businesses streamline operations, strengthen connectivity, integrate essential business technologies and create seamless experiences that support evolving customer expectations and business growth.",
     overview:
       "Retail and e-commerce businesses depend on connected digital platforms, efficient inventory workflows, and reliable customer-facing systems. We focus on technology solutions that support digital commerce, operational coordination, and business scalability.",
-    icon: "shopping-bag",
+    icon: ShoppingBag,
     route: "/industries-we-serve/retail",
     challenges: [
       "Disconnected sales channels",
@@ -216,25 +243,25 @@ export const industries: Industry[] = [
         title: "E-Commerce Development",
         description:
           "Digital storefronts and commerce platforms for online business operations.",
-        icon: "shopping-cart",
+        icon: ShoppingCart,
       },
       {
         title: "Inventory Management Systems",
         description:
           "Technology-supported inventory tracking and operational workflows.",
-        icon: "package",
+        icon: Package,
       },
       {
         title: "Business Integration",
         description:
           "Connected systems supporting sales, operations, and information flow.",
-        icon: "workflow",
+        icon: Workflow,
       },
       {
         title: "Customer Experience Platforms",
         description:
           "Digital experiences designed to support customer interactions.",
-        icon: "users",
+        icon: Users,
       },
     ],
     benefits: [
@@ -261,7 +288,7 @@ export const industries: Industry[] = [
       "We help industries integrate essential systems, strengthen operational connectivity and create technology-enabled environments that improve coordination, simplify processes and support evolving production demands.",
     overview:
       "Manufacturing environments require coordinated systems, reliable infrastructure, and effective information flow. We focus on digital platforms and technology integration that support production-related workflows, business operations, and industrial connectivity.",
-    icon: "factory",
+    icon: Factory,
     route: "/industries-we-serve/manufacturing",
     challenges: [
       "Disconnected operational systems",
@@ -274,25 +301,25 @@ export const industries: Industry[] = [
         title: "Industrial IT Infrastructure",
         description:
           "Reliable technology environments supporting industrial operations.",
-        icon: "network",
+        icon: Network,
       },
       {
         title: "Process Management Systems",
         description:
           "Digital platforms for organizing and managing business workflows.",
-        icon: "settings",
+        icon: Settings,
       },
       {
         title: "Data & Reporting Solutions",
         description:
           "Structured information systems for operational visibility.",
-        icon: "chart-no-axes-combined",
+        icon: ChartNoAxesCombined,
       },
       {
         title: "System Integration",
         description:
           "Connected technology environments supporting information exchange.",
-        icon: "workflow",
+        icon: Workflow,
       },
     ],
     benefits: [
@@ -319,7 +346,7 @@ export const industries: Industry[] = [
       "From enterprise networking and infrastructure modernisation to system integration and managed services, we help organisations build efficient, reliable and adaptable technology ecosystems.",
     overview:
       "Enterprises manage complex operations across departments, systems, infrastructure, and digital platforms. We focus on technology solutions that improve connectivity, support operational efficiency, and align digital capabilities with organizational objectives.",
-    icon: "building-2",
+    icon: Building2,
     route: "/industries-we-serve/enterprise",
     challenges: [
       "Complex multi-system environments",
@@ -332,25 +359,25 @@ export const industries: Industry[] = [
         title: "Enterprise Software Solutions",
         description:
           "Custom applications designed around organizational requirements.",
-        icon: "blocks",
+        icon: Blocks,
       },
       {
         title: "Infrastructure & Networking",
         description:
           "Connected technology environments supporting business operations.",
-        icon: "network",
+        icon: Network,
       },
       {
         title: "Cloud & System Integration",
         description:
           "Scalable infrastructure and integrated business applications.",
-        icon: "cloud",
+        icon: Cloud,
       },
       {
         title: "Digital Transformation",
         description:
           "Technology modernization aligned with business objectives.",
-        icon: "refresh-cw",
+        icon: RefreshCw,
       },
     ],
     benefits: [

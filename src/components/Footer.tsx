@@ -119,7 +119,7 @@ export default function Footer() {
                   method.icon === "mail"
                     ? `mailto:${method.value}`
                     : method.icon === "phone"
-                      ? `tel:${method.value.replace(/[^\d+]/g, "")}`
+                      ? "tel:+911206546094"
                       : undefined;
 
                 return (
@@ -128,7 +128,7 @@ export default function Footer() {
                     {href ? (
                       <a
                         href={href}
-                        className="inline-block text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-[#00BFFF] visited:text-slate-400 active:text-[#006DFA] focus-visible:text-[#00BFFF]"
+                        className="inline-block whitespace-pre-line text-xs leading-5 text-slate-400 transition-all duration-200 hover:translate-x-1 hover:text-[#00BFFF] visited:text-slate-400 active:text-[#006DFA] focus-visible:text-[#00BFFF]"
                       >
                         {method.value}
                       </a>

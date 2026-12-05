@@ -62,7 +62,7 @@ export const company = {
       title: "Accountability",
       description:
         "Take ownership of the quality of our solutions, services and commitments.",
-      icon: "target",
+      icon: "badge-check",
     },
     {
       title: "People First",

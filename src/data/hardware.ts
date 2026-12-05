@@ -1,9 +1,21 @@
 
+import {
+  Camera,
+  HardDrive,
+  Monitor,
+  Network,
+  Printer,
+  ScanBarcode,
+  Server,
+  Video,
+  type LucideIcon,
+} from "lucide-react";
+
 export interface HardwareCategory {
   id: string;
   title: string;
   description: string;
-  icon: string;
+  icon: LucideIcon;
   examples: string[];
 }
 
@@ -26,7 +38,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "Computing Devices",
     description:
       "Reliable desktops, laptops, and technical or product-design workstations for business productivity and performance.",
-    icon: "computing",
+    icon: Monitor,
     examples: [
       "Business Laptops",
       "Desktop Computers",
@@ -38,7 +50,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "Networking Solutions",
     description:
       "Network equipment that enables secure connectivity, efficient communication, and dependable business operations.",
-    icon: "networking",
+    icon: Network,
     examples: ["Routers", "Network Switches", "Wireless Access Points"],
   },
   {
@@ -46,7 +58,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "Storage Solutions",
     description:
       "Scalable storage technologies that help businesses manage, access, and protect their valuable data.",
-    icon: "storage",
+    icon: HardDrive,
     examples: ["NAS Storage", "External Drives", "Storage Systems"],
   },
   {
@@ -54,7 +66,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "Security Devices",
     description:
       "Hardware solutions that support physical security, monitoring, and protection across business environments.",
-    icon: "security",
+    icon: Camera,
     examples: ["CCTV Cameras", "NVR Systems", "Access Control Devices"],
   },
   {
@@ -62,7 +74,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "IT Peripherals",
     description:
       "Essential accessories and connected devices that improve workplace functionality and user productivity.",
-    icon: "peripherals",
+    icon: Printer,
     examples: ["Printers", "Scanners", "Monitors", "Keyboards"],
   },
   {
@@ -70,7 +82,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "IT Infrastructure",
     description:
       "Core infrastructure hardware that supports reliable, scalable, and efficient IT environments.",
-    icon: "infrastructure",
+    icon: Server,
     examples: ["Servers", "Racks", "UPS Systems", "Data Centre Equipment"],
   },
   {
@@ -78,7 +90,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "Display & Collaboration Systems",
     description:
       "Communication and display technology for connected workplaces and collaborative business environments.",
-    icon: "collaboration",
+    icon: Video,
     examples: [
       "EPABX Systems",
       "Telepresence",
@@ -91,7 +103,7 @@ export const hardwareCategories: HardwareCategory[] = [
     title: "POS & IoT Solutions",
     description:
       "Point-of-sale and IoT-based solutions with ongoing support for connected business operations.",
-    icon: "pos-iot",
+    icon: ScanBarcode,
     examples: ["Point-of-Sale Systems", "IoT Devices", "Smart Displays"],
   },
 ];

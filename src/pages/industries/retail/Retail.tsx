@@ -1,20 +1,13 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
 
 import { motion } from "framer-motion";
 import {
-  ShoppingBag,
+  ArrowRight,
   Store,
-  CreditCard,
-  Database,
-  Network,
-  ShieldCheck,
-  BarChart3,
+  ShoppingCart,
   Package,
   Truck,
-  Workflow,
-  Smartphone,
-  TrendingUp,
   CheckCircle2,
+  type LucideIcon,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -22,23 +15,12 @@ import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { industries } from "../../../data/industries";
 
-const solutionIcons = [
-  ShoppingBag,
-  Database,
-  CreditCard,
-  Network,
-  BarChart3,
-  ShieldCheck,
-];
-
-const applicationIcons = [
-  Store,
-  Smartphone,
-  Package,
-  Truck,
-  TrendingUp,
-  Workflow,
-];
+const applicationIcons: Record<string, LucideIcon> = {
+  "Retail businesses": Store,
+  "Online marketplaces": ShoppingCart,
+  "D2C brands": Package,
+  "Wholesale and distribution": Truck,
+};
 
 const Retail = () => {
   const industry = industries.find(
@@ -59,12 +41,16 @@ const Retail = () => {
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white sm:py-32 page-hero">
-        <PageHeroArtwork variant="retail" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
-
-        <div className="absolute -right-32 top-10 -z-10 h-96 w-96 rounded-full border border-[#00BFFF]/10" />
-        <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
-
+ <img
+          src="/images/retail_ecommerce_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
             <motion.div
@@ -91,7 +77,7 @@ const Retail = () => {
                   className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 font-semibold text-[#020617] transition hover:brightness-110"
                 >
                   Discuss Your Project
-                  <TrendingUp size={18} />
+                  <ArrowRight size={18} />
                 </Link>
 
                 <Link
@@ -175,7 +161,7 @@ const Retail = () => {
 
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {industry.solutions.map((solution, index) => {
-              const Icon = solutionIcons[index % solutionIcons.length];
+              const Icon = solution.icon;
 
               return (
                 <motion.div
@@ -251,8 +237,7 @@ const Retail = () => {
 
           <div className="mt-14 flex flex-wrap justify-center gap-4">
             {industry.applications.map((application, index) => {
-              const Icon =
-                applicationIcons[index % applicationIcons.length];
+              const Icon = applicationIcons[application] ?? Store;
 
               return (
                 <motion.div

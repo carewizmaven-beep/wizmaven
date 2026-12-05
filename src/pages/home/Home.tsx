@@ -2,16 +2,18 @@
 import {
   ArrowUpRight,
   BrainCircuit,
+  ChartNoAxesCombined,
+  Cloud,
   Code2,
   Cpu,
-  Database,
   Gauge,
-  Network,
   Lightbulb,
+  RefreshCw,
   ShieldCheck,
-  Sparkles,
   Target,
   Users,
+  Workflow,
+  type LucideIcon,
 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -28,14 +30,15 @@ import { services } from "../../data/services";
 import { industries } from "../../data/industries";
 import { useTalkModal } from "../../components/TalkModalContext";
 
-const capabilityIcons = [
-  BrainCircuit,
-  Code2,
-  Database,
-  Network,
-  ShieldCheck,
-  Cpu,
-];
+const capabilityIcons: Record<string, LucideIcon> = {
+  "Software Development": Code2,
+  "Artificial Intelligence": BrainCircuit,
+  "Data Intelligence": ChartNoAxesCombined,
+  "Intelligent Automation": Workflow,
+  "Cloud & IT Infrastructure": Cloud,
+  Cybersecurity: ShieldCheck,
+  "Digital Transformation": RefreshCw,
+};
 
 export default function Home() {
   const reduceMotion = useReducedMotion();
@@ -229,7 +232,7 @@ export default function Home() {
             <AnimatedSection direction="right">
               <div className="relative rounded-[2rem] border border-slate-200 bg-slate-50 p-8 sm:p-12">
                 <div className="absolute right-8 top-8 text-[#006DFA]/20">
-                  <Sparkles size={64} />
+                  <Cpu size={64} />
                 </div>
 
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#0052C2]">
@@ -237,8 +240,8 @@ export default function Home() {
                 </p>
 
                 <div className="mt-10 space-y-7">
-                  {company.capabilities.slice(0, 4).map((item, index) => {
-                    const Icon = capabilityIcons[index];
+                  {company.capabilities.slice(0, 4).map((item) => {
+                    const Icon = capabilityIcons[item.title] ?? Cpu;
 
                     return (
                       <div key={item.title} className="flex gap-5">
@@ -326,7 +329,7 @@ export default function Home() {
 
           <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
             {capabilities.map((item, index) => {
-              const Icon = capabilityIcons[index];
+              const Icon = capabilityIcons[item.title] ?? Cpu;
 
               return (
                 <AnimatedSection

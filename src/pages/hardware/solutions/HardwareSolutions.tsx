@@ -1,5 +1,3 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -106,10 +104,16 @@ export default function HardwareSolutions() {
     <main className="overflow-hidden">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="hardware-solutions" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
+         <img
+          src="/images/hardware_solutions_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
 
         <Container>
           <motion.div

@@ -1,14 +1,14 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
   Headphones,
+  Search,
+  ShoppingCart,
   Settings,
   ShieldCheck,
+  type LucideIcon,
   Wrench,
-  ClipboardCheck,
   MonitorCheck,
   LifeBuoy,
 } from "lucide-react";
@@ -18,12 +18,12 @@ import Container from "../../../components/Container";
 import SectionHeading from "../../../components/SectionHeading";
 import { hardwareSupportItems } from "../../../data/hardware";
 
-const supportIcons = [
-  Headphones,
-  ClipboardCheck,
-  Settings,
-  Wrench,
-];
+const supportIcons: Record<string, LucideIcon> = {
+  "hardware-consultation": Search,
+  "hardware-procurement": ShoppingCart,
+  "installation-setup": Wrench,
+  "maintenance-support": Settings,
+};
 
 const supportFeatures = [
   {
@@ -51,10 +51,16 @@ export default function HardwareSupport() {
     <div className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-slate-950 py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="hardware-support" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(6,182,212,0.3),transparent_55%)]" />
-        <div className="absolute -right-32 top-10 -z-10 h-80 w-80 rounded-full bg-[#0060DF]/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-20 -z-10 h-80 w-80 rounded-full bg-[#EFFAFF]/10 blur-3xl" />
+          <img
+          src="/images/hardware_support_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
 
         <Container>
           <div className="grid items-center gap-14 lg:grid-cols-2">
@@ -120,7 +126,7 @@ export default function HardwareSupport() {
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {hardwareSupportItems.map((item, index) => {
-              const Icon = supportIcons[index % supportIcons.length];
+              const Icon = supportIcons[item.id] ?? Headphones;
 
               return (
                 <motion.article

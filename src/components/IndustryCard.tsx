@@ -2,27 +2,9 @@
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
-  Building2,
-  GraduationCap,
-  HeartPulse,
-  Landmark,
-  ShoppingCart,
-  Factory,
-  type LucideIcon,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { Industry } from "../data/industries"
-
-const iconMap: Record<string, LucideIcon> = {
-  healthcare: HeartPulse,
-  education: GraduationCap,
-  banking: Landmark,
-  finance: Landmark,
-  retail: ShoppingCart,
-  manufacturing: Factory,
-  enterprise: Building2,
-  building: Building2,
-};
 
 interface IndustryCardProps {
   industry: Industry;
@@ -33,8 +15,7 @@ export default function IndustryCard({
   industry,
   index = 0,
 }: IndustryCardProps) {
-  const normalizedIcon = industry.icon.toLowerCase();
-  const Icon = iconMap[normalizedIcon] || Building2;
+  const Icon = industry.icon;
 
   return (
     <motion.article

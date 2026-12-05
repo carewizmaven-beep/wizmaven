@@ -1,4 +1,16 @@
 
+import {
+  BriefcaseBusiness,
+  Cloud,
+  Code2,
+  Headset,
+  MonitorSmartphone,
+  Network,
+  ShieldCheck,
+  Smartphone,
+  type LucideIcon,
+} from "lucide-react";
+
 export interface Service {
   id: string;
   title: string;
@@ -7,7 +19,7 @@ export interface Service {
   tagline: string;
   description: string;
   overview: string;
-  icon: string;
+  icon: LucideIcon;
   route: string;
   features: string[];
   benefits: string[];
@@ -30,7 +42,7 @@ export const services: Service[] = [
       "Strategic IT consulting that connects business objectives with the right technology decisions.",
     overview:
       "We help organizations evaluate their technology landscape, identify operational gaps, and define practical IT strategies. From technology planning to digital transformation roadmaps, our approach focuses on aligning technology investments with business priorities.",
-    icon: "brain-circuit",
+    icon: BriefcaseBusiness,
     route: "/what-we-do/consulting",
     features: [
       "IT strategy and technology planning",
@@ -87,7 +99,7 @@ export const services: Service[] = [
       "Tailored software applications designed around specific business requirements and workflows.",
     overview:
       "We approach software development with a focus on functionality, scalability, usability, and maintainability. From requirement analysis to application development, we create software solutions that support business operations and evolving organizational needs.",
-    icon: "code-2",
+    icon: Code2,
     route: "/what-we-do/software-development",
     features: [
       "Custom business applications",
@@ -144,7 +156,7 @@ export const services: Service[] = [
       "Modern, responsive, and performance-focused websites and web applications for growing businesses.",
     overview:
       "We develop digital experiences that unite thoughtful interface design, functional architecture and responsive technology. We craft websites and web applications that communicate clearly, advance business objectives and deliver consistent experiences across devices.",
-    icon: "monitor-smartphone",
+    icon: MonitorSmartphone,
     route: "/what-we-do/web-development",
     features: [
       "Corporate website development",
@@ -201,7 +213,7 @@ export const services: Service[] = [
       "User-focused mobile applications designed to extend digital services and improve accessibility.",
     overview:
       "We develop mobile applications with a focus on usability, functionality and performance. From planning and integration through deployment, our solutions support customer engagement and business operations.",
-    icon: "smartphone",
+    icon: Smartphone,
     route: "/what-we-do/mobile-app-development",
     features: [
       "Android application development",
@@ -258,7 +270,7 @@ export const services: Service[] = [
       "Cloud-focused solutions that support application deployment, infrastructure flexibility, and digital scalability.",
     overview:
       "We help businesses explore cloud technologies for hosting, infrastructure modernization, application deployment, and system integration. Our approach considers business requirements, performance, security, and long-term operational needs.",
-    icon: "cloud",
+    icon: Cloud,
     route: "/what-we-do/cloud-solutions",
     features: [
       "Cloud infrastructure planning",
@@ -316,7 +328,7 @@ export const services: Service[] = [
       "Infrastructure and networking solutions designed to support stable, connected, and efficient IT environments.",
     overview:
       "We support organizations in planning, deploying, and maintaining IT infrastructure. From network environments to computing systems and infrastructure integration, our approach emphasizes reliability, connectivity, and operational continuity.",
-    icon: "network",
+    icon: Network,
     route: "/what-we-do/infrastructure",
     features: [
       "IT infrastructure planning",
@@ -376,7 +388,7 @@ export const services: Service[] = [
       "Security-focused technology practices that help organizations protect systems, manage risks, and safeguard digital information.",
     overview:
       "We approach cybersecurity through infrastructure awareness, security assessment, access management, and data protection practices. Our focus is to help businesses identify potential vulnerabilities and strengthen their overall security posture.",
-    icon: "shield-check",
+    icon: ShieldCheck,
     route: "/what-we-do/cybersecurity",
     features: [
       "Security assessment and consultation",
@@ -435,7 +447,7 @@ export const services: Service[] = [
       "Managed infrastructure, proactive maintenance and on-demand support for business technology environments.",
     overview:
       "We deliver an industry best-practice, SLA-driven service model with mission-critical 24x7 support on demand and remote management. Skilled resources cover server, storage, networking and switching across OEM brands, with pre-emptive maintenance and continuous monitoring to help minimise downtime.",
-    icon: "headset",
+    icon: Headset,
     route: "/what-we-do/technical-support",
     features: [
       "Annual Maintenance Contract planning",

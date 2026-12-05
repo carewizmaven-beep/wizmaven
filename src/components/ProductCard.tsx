@@ -1,6 +1,6 @@
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Box } from "lucide-react";
+import { ArrowUpRight, Code2, Monitor } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { Product } from "../data/products";
 
@@ -45,11 +45,19 @@ export default function ProductCard({
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-100 via-[#EFFAFF] to-slate-200">
-            <Box
-              size={64}
-              strokeWidth={1}
-              className="text-[#0052C2]/50 transition-transform duration-500 group-hover:scale-110"
-            />
+            {product.category === "software" ? (
+              <Code2
+                size={64}
+                strokeWidth={1}
+                className="text-[#0052C2]/50 transition-transform duration-500 group-hover:scale-110"
+              />
+            ) : (
+              <Monitor
+                size={64}
+                strokeWidth={1}
+                className="text-[#0052C2]/50 transition-transform duration-500 group-hover:scale-110"
+              />
+            )}
           </div>
         )}
 

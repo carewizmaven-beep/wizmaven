@@ -1,13 +1,14 @@
-import PageHeroArtwork from "../../../components/PageHeroArtwork";
-
 import { motion } from "framer-motion";
 import {
-  BrainCircuit,
   Code2,
   Handshake,
   Lightbulb,
   Network,
+  ShieldCheck,
+  Star,
+  UserRound,
   Users,
+  type LucideIcon,
 } from "lucide-react";
 
 import Container from "../../../components/Container";
@@ -15,30 +16,58 @@ import SectionHeading from "../../../components/SectionHeading";
 import Button from "../../../components/Button";
 import { useTalkModal } from "../../../components/TalkModalContext";
 
-const teamPillars = [
-  {
-    icon: BrainCircuit,
-    title: "Technical Thinking",
+interface TeamProfile {
+  name: string;
+  role?: string;
+  image: string;
+}
+
+const teamSectionContent = {
+  leadership: {
+    title: "Leadership",
+    accent: "Team",
     description:
-      "A problem-solving mindset focused on understanding challenges and developing effective technology solutions.",
+      "Guided by experienced leaders, Our leadership team brings together strategic vision, business expertise and financial insight to guide WIZMAVEN’s growth. Through informed decisions, strong business relationships and a commitment to excellence, they provide the direction and leadership that shape our future and strengthen our organisational capabilities. leadership team drives innovation, builds strategic partnerships and steers WIZMAVEN towards a future of growth and excellence.",
   },
+  team: {
+    title: "Core",
+    accent: "Team",
+    description:
+      "Our strength lies in the people behind our work. Bringing together diverse expertise, technical knowledge and fresh perspectives, our team works collaboratively to understand challenges, develop effective solutions and deliver meaningful value. United by a shared commitment to innovation, quality and continuous growth, we turn ideas into possibilities and business goals into progress.",
+  },
+  principles: {
+    title: "The Principles Behind",
+    accent: "Our Team.",
+    description:
+      "The qualities that shape our working approach and influence the solutions we aim to deliver.",
+  },
+};
+
+const leadershipMembers: TeamProfile[] = [
+  { name: "MAHENDRA PRATAP SINGH", role: "Chairperson of the Board", image: "/images/mpimage.png" },
+  { name: "INDERJEET SINGH", role: "Finance Director & Business Consultant", image: "/images/inderjeetphoto.png" },
+];
+
+const teamMembers: TeamProfile[] = [
+  { name: "WIZMAVEN Team", image: "/images/teamimage.png" },
+];
+
+const teamPrinciples: { icon: LucideIcon; title: string }[] = [
   {
     icon: Lightbulb,
-    title: "Continuous Innovation",
-    description:
-      "Embracing new ideas, continuous learning and adapting to evolving technology.",
+    title: "Innovation",
   },
   {
     icon: Handshake,
-    title: "Collaborative Approach",
-    description:
-      "Working across disciplines to align technical decisions with business requirements.",
+    title: "Collaboration",
   },
   {
-    icon: Network,
-    title: "Connected Expertise",
-    description:
-      "Bringing software, hardware, infrastructure and digital capabilities together to address diverse needs.",
+    icon: Star,
+    title: "Excellence",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Integrity",
   },
 ];
 
@@ -70,8 +99,16 @@ export default function OurTeam() {
     <main className="overflow-hidden bg-white">
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#020617] py-24 text-white md:py-32 page-hero">
-        <PageHeroArtwork variant="team" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_15%,rgba(6,182,212,0.25),transparent_35%),radial-gradient(circle_at_10%_90%,rgba(6,182,212,0.16),transparent_35%)]" />
+        <img
+          src="/images/our_team_banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#020617]/80 via-[#020617]/50 to-transparent"
+        />
 
         <Container className="relative z-10">
           <motion.div
@@ -80,8 +117,6 @@ export default function OurTeam() {
             transition={{ duration: 0.7 }}
             className="max-w-4xl"
           >
-            
-
             <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
               People Ideas
               <span className="block text-white">
@@ -114,104 +149,164 @@ export default function OurTeam() {
         <div className="absolute -right-20 top-24 -z-10 h-72 w-72 rounded-full border border-[#00BFFF]/10" />
       </section>
 
-      {/* Team Introduction */}
-      <section className="py-20 md:py-28">
+      {/* Leadership Team */}
+      <section id="leadership-team" className="bg-white py-14 md:py-20">
         <Container>
-          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+          <div className="grid items-center gap-10 lg:grid-cols-[0.85fr_1.75fr] lg:gap-14">
             <div>
-              <SectionHeading
-                title="Different Perspectives. One Shared Direction."
-                description={
-                  <>
-                    At <strong className="font-bold">WIZMAVEN</strong>, we
-                    believe meaningful technology solutions begin with people
-                    who understand challenges, exchange ideas and work towards
-                    a common objective.
-                  </>
-                }
-              />
-
-              <p className="mt-6 text-base leading-8 text-slate-600">
-                Our team brings together IT and business-process experience
-                from varied industry verticals to improve efficiency,
-                productivity and cost.
+              <h2 className="text-3xl font-bold leading-tight tracking-tight text-slate-950 md:text-4xl">
+                {teamSectionContent.leadership.title}{" "}
+                <span className="text-[#009FE3]">
+                  {teamSectionContent.leadership.accent}
+                </span>
+              </h2>
+              <p className="mt-5 max-w-md text-sm leading-6 text-slate-600 md:text-base">
+                {teamSectionContent.leadership.description}
               </p>
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.7 }}
-              className="relative overflow-hidden rounded-3xl bg-slate-950 p-8 text-white md:p-12"
+            <div
+              id="leadership-members"
+              className="grid gap-4 sm:grid-cols-2"
             >
-              <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[#EFFAFF]/20 blur-3xl" />
+              {leadershipMembers.map((member, index) => (
+                <motion.article
+                  key={member.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.45, delay: index * 0.08 }}
+                  className="overflow-hidden rounded-2xl border border-slate-200 bg-white text-center shadow-sm"
+                >
+                  <div className="flex aspect-[3/4] items-center justify-center overflow-hidden rounded-t-2xl bg-[#EAF7FC] p-2">
+                    {member.image ? (
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        loading="lazy"
+                        className="h-full w-full rounded-xl object-contain object-center"
+                      />
+                    ) : (
+                      <UserRound
+                        size={64}
+                        strokeWidth={1.3}
+                        aria-label={`Add a portrait for ${member.name}`}
+                        className="text-[#0060DF]/50"
+                      />
+                    )}
+                  </div>
+                  <div className="px-3 py-3">
+                    <h3 className="text-sm font-semibold text-slate-900">
+                      {member.name}
+                    </h3>
+                    <p className="mt-1 text-xs font-medium text-[#007DB8]">
+                      {member.role}
+                    </p>
+                    <span className="mx-auto mt-3 block h-0.5 w-10 bg-[#00BFFF]" />
+                  </div>
+                </motion.article>
+              ))}
+            </div>
+          </div>
+        </Container>
+      </section>
 
-              <div className="relative z-10">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#00BFFF]/10 text-[#00BFFF]">
-                  <Users size={28} />
-                </div>
+      {/* Core Team */}
+      <section id="team-members" className="bg-[#F4F8FC] py-14 md:py-20">
+        <Container>
+          <div className="grid items-center gap-10 lg:grid-cols-[0.85fr_1.75fr] lg:gap-14">
+            <div>
+              <h2 className="text-3xl font-bold leading-tight tracking-tight text-slate-950 md:text-4xl">
+                {teamSectionContent.team.title}{" "}
+                <span className="text-[#009FE3]">
+                  {teamSectionContent.team.accent}
+                </span>
+              </h2>
+              <p className="mt-5 max-w-md text-sm leading-6 text-slate-600 md:text-base">
+                {teamSectionContent.team.description}
+              </p>
+            </div>
 
-                
-
-                <h2 className="text-3xl font-semibold leading-tight md:text-4xl">
-                  Great technology starts with shared ideas.
-                </h2>
-
-                <p className="mt-6 leading-8 text-slate-300">
-                  We value clear communication, continuous learning and
-                  collaboration that connects technical capabilities with
-                  real-world requirements.
-                </p>
-              </div>
-            </motion.div>
+            <div className="grid gap-4 sm:grid-cols-1">
+              {teamMembers.map((member, index) => (
+                <motion.div
+                  key={member.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.45, delay: index * 0.08 }}
+                  className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
+                >
+                  <div className="flex aspect-[16/9] min-h-[280px] items-center justify-center overflow-hidden bg-[#EAF7FC] md:min-h-[380px]">
+                    {member.image ? (
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover"
+                      />
+                    ) : (
+                      <UserRound
+                        size={64}
+                        strokeWidth={1.3}
+                        aria-label={`Add a portrait for ${member.name}`}
+                        className="text-[#0060DF]/50"
+                      />
+                    )}
+                  </div>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </Container>
       </section>
 
       {/* Team Principles */}
-      <section className="bg-slate-50 py-20 md:py-28">
+      <section className="bg-white py-12 md:py-16">
         <Container>
-          <SectionHeading
-            title="The Principles Behind Our Team."
-            description="The qualities that shape our working approach and influence the solutions we aim to deliver."
-            align="center"
-          />
+          <div className="grid items-center gap-8 rounded-2xl bg-slate-950 px-6 py-8 text-white shadow-xl shadow-slate-950/10 sm:px-9 md:px-10 lg:grid-cols-[1.1fr_1.9fr]">
+            <div>
+              <h2 className="text-2xl font-bold leading-tight md:text-3xl">
+                {teamSectionContent.principles.title}{" "}
+                <span className="text-[#00BFFF]">
+                  {teamSectionContent.principles.accent}
+                </span>
+              </h2>
+              <p className="mt-3 max-w-lg text-sm leading-6 text-slate-300">
+                {teamSectionContent.principles.description}
+              </p>
+            </div>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-2">
-            {teamPillars.map((item, index) => {
-              const Icon = item.icon;
-
-              return (
-                <motion.article
-                  key={item.title}
-                  initial={{ opacity: 0, y: 25 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.08 }}
-                  whileHover={{ y: -6 }}
-                  className="rounded-2xl border border-slate-200 bg-white p-8 transition-shadow hover:shadow-xl md:p-9"
+            <div className="grid grid-cols-2 md:grid-cols-4">
+              {teamPrinciples.map(({ icon: Icon, title }, index) => (
+                <div
+                  key={title}
+                  className={`flex flex-col items-center justify-center gap-2 px-3 py-4 text-center ${
+                    index % 2 === 1 ? "border-l border-white/15" : ""
+                  } ${
+                    index > 1 ? "border-t border-white/15 md:border-t-0" : ""
+                  } ${
+                    index > 0 ? "md:border-l md:border-white/15" : ""
+                  }`}
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0052C2]">
-                    <Icon size={24} />
-                  </div>
-
-                  <h3 className="mt-6 text-xl font-semibold text-slate-950">
-                    {item.title}
-                  </h3>
-
-                  <p className="mt-4 text-sm leading-7 text-slate-600">
-                    {item.description}
-                  </p>
-                </motion.article>
-              );
-            })}
+                  <Icon
+                    size={28}
+                    strokeWidth={1.8}
+                    className="text-[#00BFFF]"
+                    aria-hidden="true"
+                  />
+                  <span className="text-xs font-medium text-white sm:text-sm">
+                    {title}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         </Container>
       </section>
 
       {/* Areas of Expertise */}
-      <section className="py-20 md:py-28">
+      <section id="areas-of-expertise" className="py-20 md:py-28">
         <Container>
           <SectionHeading
             title="Connected Capabilities. Comprehensive Thinking."
@@ -250,8 +345,6 @@ export default function OurTeam() {
           </div>
         </Container>
       </section>
-
-      
     </main>
   );
 }

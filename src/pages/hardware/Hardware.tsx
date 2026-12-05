@@ -174,7 +174,10 @@ export default function Hardware() {
           />
 
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {hardwareCategories.map((category, index) => (
+            {hardwareCategories.map((category, index) => {
+              const Icon = category.icon;
+
+              return (
               <motion.div
                 key={category.id}
                 initial={{ opacity: 0, y: 25 }}
@@ -184,7 +187,7 @@ export default function Hardware() {
                 className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#A9EFFF] hover:shadow-xl hover:shadow-[#020617]/5"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#EFFAFF] text-[#0060DF] transition group-hover:bg-[#0060DF] group-hover:text-[#00BFFF]">
-                  <Boxes size={27} />
+                  <Icon size={27} />
                 </div>
 
                 <h3 className="mt-6 text-xl font-bold text-slate-900">
@@ -206,7 +209,8 @@ export default function Hardware() {
                   />
                 </Link>
               </motion.div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="mt-10 text-center">
