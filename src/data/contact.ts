@@ -36,14 +36,14 @@ export const contactMethods: ContactMethod[] = [
     title: "Call Us",
     description: "Speak with our team",
     value:
-      "+91 120 654 6094\n+91 120 6546094\n99111581333\n9718922333",
+      "+91 120 654 6094\n99111581333\n9718922333",
     icon: "phone",
   },
   {
     id: "location",
     title: "Our Locations",
     description: "We serve clients across",
-    value: "NCR, CHANDIGARH,JAIPUR,INDORE,PUNE,MUMBAI,BANGLURU,CHENNAI,KOLKATA",
+     value: "NCR\nCHANDIGARH\nJAIPUR\nINDORE\nPUNE\nMUMBAI\nBANGLURU\nCHENNAI\nKOLKATA",
     icon: "map-pin",
   },
 ];

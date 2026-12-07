@@ -33,7 +33,7 @@ const teamSectionContent = {
     title: "Core",
     accent: "Team",
     description:
-      "Our strength lies in the people behind our work. Bringing together diverse expertise, technical knowledge and fresh perspectives, our team works collaboratively to understand challenges, develop effective solutions and deliver meaningful value. United by a shared commitment to innovation, quality and continuous growth, we turn ideas into possibilities and business goals into progress.",
+      "Our strength lies in the people behind our work. At WIZMAVEN, our diverse teams bring together expertise across Software Development, IT Infrastructure & Networking, Hardware & System Integration, AI & Intelligent Automation, Cloud & Cybersecurity, Technical Support & Managed Services. Each team works collaboratively to understand business requirements, develop effective technology solutions, manage projects and deliver reliable results. United by a shared commitment to innovation, quality and continuous growth, we transform ideas into possibilities and business goals into progress.",
   },
   principles: {
     title: "The Principles Behind",

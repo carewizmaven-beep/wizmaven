@@ -51,8 +51,8 @@ export default function Home() {
     <div className="overflow-hidden bg-white">
 
       {/* HERO SECTION */}
-      <section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:aspect-[2/1] lg:min-h-[560px]">
-        <img
+<section className="relative isolate min-h-[500px] w-full overflow-hidden bg-[#020617] text-white sm:min-h-[560px] lg:min-h-[680px]">        
+  <img
           src="/images/wizmaven-engineering-intelligence-banner.png"
           alt=""
           aria-hidden="true"
@@ -89,7 +89,7 @@ export default function Home() {
           initial={reduceMotion ? false : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: reduceMotion ? 0 : 0.7 }}
-          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:h-full lg:min-h-0 lg:pb-0 lg:pt-28"
+          className="relative z-10 mx-auto flex min-h-[500px] max-w-7xl items-start px-6 pb-12 pt-24 sm:min-h-[560px] sm:px-8 sm:pt-28 lg:min-h-[680px] lg:pb-16 lg:pt-24"
         >
           <div className="max-w-2xl">
             <h1

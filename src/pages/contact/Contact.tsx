@@ -29,7 +29,7 @@ const contactDetails = [
     icon: Phone,
     title: "Call Us",
     value:
-      "+91 120 654 6094\n+91 120 6546094\n99111581333\n9718922333",
+      "+91 120 6546094\n99111581333\n9718922333",
     description: "Speak with our team.",
     href: "tel:+911206546094",
   },
