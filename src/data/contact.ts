@@ -36,7 +36,7 @@ export const contactMethods: ContactMethod[] = [
     title: "Call Us",
     description: "Speak with our team",
     value:
-      "+91 120 654 6094\n99111581333\n9718922333",
+      "+91 120 654 6094\n9911581333\n9718922333",
     icon: "phone",
   },
   {
