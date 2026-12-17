@@ -218,11 +218,13 @@ export const company = {
       description:
         "Simplifying workflows and improving operational efficiency through automation.",
     },
-    {
-      title: "Cloud & IT Infrastructure",
-      description:
-        "Supporting scalable digital environments and reliable technology infrastructure.",
-    },
+    
+{
+  title: "IT Infrastructure & System Integration",
+  description:
+    "Building reliable, secure and scalable IT environments through end-to-end infrastructure solutions, including servers, storage, data centres, networking, structured cabling and system integration.",
+},
+
     {
       title: "Cybersecurity",
       description:
