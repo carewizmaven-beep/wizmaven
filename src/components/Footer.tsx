@@ -57,7 +57,7 @@ export default function Footer() {
               className="inline-flex items-center transition-transform duration-300 hover:scale-[1.03]"
             >
               <img
-                src="/images/wizmaven-logo.png"
+                src="\images\WIZMAVEN Blue Triangle Logo.png"
                 alt=""
                 width={1583}
                 height={344}

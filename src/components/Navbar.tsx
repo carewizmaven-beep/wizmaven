@@ -84,7 +84,7 @@ export default function Navbar() {
           className="flex shrink-0 items-center transition-transform duration-300 hover:scale-[1.04]"
         >
           <img
-            src="/images/wizmaven-logo.png"
+            src="\images\WIZMAVEN Blue Triangle Logo.png"
             alt=""
             width={1583}
             height={344}
