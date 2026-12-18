@@ -454,7 +454,69 @@ export default function OurTeam() {
         </Container>
       </section>
 
-      {/* Core Team section remains commented out */}
+            {/* Our Team Section */}
+      <section id="our-team" className="bg-[#F8FAFC] py-16 md:py-20">
+        <Container>
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+            {/* Team Image */}
+            <motion.div
+              initial={{ opacity: 0, x: -25 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="relative"
+            >
+              <div className="absolute -bottom-4 -right-4 -z-10 h-full w-full rounded-2xl border-2 border-[#00BFFF]/40" />
+
+              <img
+                src="\images\teamimage (2).png"
+                alt="WIZMAVEN Technologies Team"
+                loading="lazy"
+                className="relative h-full max-h-[480px] w-full rounded-2xl object-cover shadow-xl"
+              />
+            </motion.div>
+
+            {/* Team Introduction */}
+            <motion.div
+              initial={{ opacity: 0, x: 25 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#007DB8]">
+                The People Behind Our Progress
+              </span>
+
+              <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-slate-950 md:text-4xl">
+                Our Team.{" "}
+                <span className="text-[#006DFA]">
+                  Our Strength.
+                </span>
+              </h2>
+
+              <p className="mt-6 text-sm leading-7 text-slate-600 md:text-base md:leading-8">
+                {teamSectionContent.team.description}
+              </p>
+
+              <div className="mt-7 flex flex-wrap gap-3">
+                {[
+                  "Software Development",
+                  "IT Infrastructure",
+                  "Cloud & Cybersecurity",
+                  "AI & Automation",
+                ].map((item) => (
+                  <span
+                    key={item}
+                    className="rounded-full border border-[#BDEBFA] bg-white px-4 py-2 text-xs font-semibold text-slate-700 sm:text-sm"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          </div>
+        </Container>
+      </section>
 
       {/* Wizmaven Approach & Team Principles */}
       <section className="bg-white py-12 md:py-16">
