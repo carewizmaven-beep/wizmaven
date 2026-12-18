@@ -338,7 +338,7 @@ export default function Home() {
                     description:
                       "Bringing together young, skilled professionals driven by innovation and customer success.",
                   },
-                ].map(({ Icon, title, description }, index) => (
+                ].map(({ Icon, title, description }) => (
                   <div
                     key={title}
                     className="group relative flex gap-4 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/60 p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#006DFA]/40 hover:shadow-lg hover:shadow-blue-900/5"
@@ -396,7 +396,7 @@ export default function Home() {
                   <div className="absolute bottom-8 left-[23px] top-8 w-px bg-gradient-to-b from-[#006DFA] via-[#00BFFF]/60 to-transparent sm:left-[27px]" />
 
                   <div className="space-y-3">
-                    {coreCapabilities.map((item, index) => {
+                    {coreCapabilities.map((item) => {
                       const Icon = capabilityIcons[item.title] ?? Cpu;
 
                       return (
